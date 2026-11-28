@@ -1,0 +1,3243 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "menelaus",
+    "repo_name": "menelaus",
+    "title": "Menelaus of Alexandria",
+    "base_url": "https://geometor.github.io/menelaus",
+    "github_url": "https://github.com/geometor/menelaus",
+    "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/menelaus/about/",
+      "description": "geometor.menelaus establishes a definitive Digital Scriptorium edition of Menelaus of Alexandria’s (c. 70–140 CE) groundbreaking three-book treatise Sphaerica (Sphaericorum Libri III). Menelaus marks a pivotal turning point in Hellenistic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index"
+      ]
+    },
+    "about/intrinsic-spherical-geometry": {
+      "id": "about/intrinsic-spherical-geometry",
+      "docname": "about/intrinsic-spherical-geometry",
+      "type": "article",
+      "title": "Intrinsic Spherical Geometry vs. Euclid’s Planar Elements",
+      "url": "https://geometor.github.io/menelaus/about/intrinsic-spherical-geometry.html",
+      "description": "Prior to Menelaus, Greek treatises on the sphere—such as Autolycus’s On the Moving Sphere and Theodosius’s Sphaerica—studied great and parallel circles exclusively as three-dimensional Euclidean sections of a solid ball. Neither Autolycus…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Intrinsic Spherical Geometry vs. Euclid’s Planar Elements",
+      "labels": [
+        "about-intrinsic-spherical"
+      ]
+    },
+    "about/menelaus-of-alexandria": {
+      "id": "about/menelaus-of-alexandria",
+      "docname": "about/menelaus-of-alexandria",
+      "type": "article",
+      "title": "Menelaus of Alexandria (c. 70–140 CE): Life, Works & Roman Observations",
+      "url": "https://geometor.github.io/menelaus/about/menelaus-of-alexandria.html",
+      "description": "Menelaus of Alexandria (Μενέλαος ὁ Ἀλεξανδρεύς, as Pappus of Alexandria styles him in Synagoge VI) stands at the watershed between Hellenistic pure geometry and Imperial mathematical astronomy. Our firmest chronological anchor comes…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria (c. 70–140 CE): Life, Works & Roman Observations",
+      "labels": [
+        "about-menelaus"
+      ]
+    },
+    "about/transmission-history": {
+      "id": "about/transmission-history",
+      "docname": "about/transmission-history",
+      "type": "article",
+      "title": "Textual Transmission: Greek, Arabic, Hebrew, Maurolico (1558), Halley (1758) & Björnbo (1902)",
+      "url": "https://geometor.github.io/menelaus/about/transmission-history.html",
+      "description": "Although the continuous three-book Greek manuscript of Menelaus’s Sphaerica perished in late antiquity, two decisive polytonic Greek witnesses survive in public-domain critical editions:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Textual Transmission: Greek, Arabic, Hebrew, Maurolico (1558), Halley (1758) & Björnbo (1902)",
+      "labels": [
+        "about-transmission"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://geometor.github.io/menelaus/changelog.html",
+      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/menelaus/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Symbolic Demonstrations",
+      "url": "https://geometor.github.io/menelaus/demos/",
+      "description": "Every construction in geometor.menelaus executes with zero floating-point approximations over \\mathbb{Q} and closed-form quadratic radical extensions, rendering interactive .euclid-graphic SVGs via scripts/build_figures.py. Hover or click…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/menelaus-planar-parallel.svg",
+      "image_alt": "Planar Menelaus Theorem with Euclidean parallel auxiliary segment CH || DF",
+      "labels": [
+        "demos-index"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Menelaus of Alexandria",
+      "url": "https://geometor.github.io/menelaus/",
+      "description": "Menelaus of Alexandria (c. 70–140 CE) founded intrinsic spherical geometry by treating the spherical triangle—bounded by arcs of great circles—as a primary object in its own right. His three-book Sphaerica proved that the angle sum of a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria Medallion",
+      "labels": [
+        "menelaus-home"
+      ]
+    },
+    "log/26.316-initial-codex/index": {
+      "id": "log/26.316-initial-codex/index",
+      "docname": "log/26.316-initial-codex/index",
+      "type": "log",
+      "title": "Initial Release: Menelai Sphaericorum Libri III Codex & Exact Symbolic Transversals",
+      "url": "https://geometor.github.io/menelaus/log/26.316-initial-codex/",
+      "description": "Initial release of geometor-menelaus v0.1.0 — 4-track synchronized Book Codex of Menelaus’s Sphaerica (Halley 1758 Latin & Heiberg 1898 Greek witnesses), 10 interactive .euclid-graphic SVGs, and exact SymPy / geometor.model proofs of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Initial Release: Menelai Sphaericorum Libri III Codex & Exact Symbolic Transversals",
+      "facets": {
+        "date": "2026-11-12"
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/menelaus/log/",
+      "description": "Chronological research and development log for geometor.menelaus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/menelaus/__main__/index": {
+      "id": "modules/api/geometor/menelaus/__main__/index",
+      "docname": "modules/api/geometor/menelaus/__main__/index",
+      "type": "article",
+      "title": "geometor.menelaus.__main__",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/__main__/",
+      "description": "Rich CLI summary runner for geometor-menelaus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.__main__"
+    },
+    "modules/api/geometor/menelaus/concordance/index": {
+      "id": "modules/api/geometor/menelaus/concordance/index",
+      "docname": "modules/api/geometor/menelaus/concordance/index",
+      "type": "article",
+      "title": "geometor.menelaus.concordance",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/concordance/",
+      "description": "Concordance and scholarly apparatus registry loader for geometor-menelaus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.concordance"
+    },
+    "modules/api/geometor/menelaus/duality_ceva/index": {
+      "id": "modules/api/geometor/menelaus/duality_ceva/index",
+      "docname": "modules/api/geometor/menelaus/duality_ceva/index",
+      "type": "article",
+      "title": "geometor.menelaus.duality_ceva",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/duality_ceva/",
+      "description": "Exact projective Menelaus–Ceva point-line duality and trilinear polar constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.duality_ceva"
+    },
+    "modules/api/geometor/menelaus/planar_transversal/index": {
+      "id": "modules/api/geometor/menelaus/planar_transversal/index",
+      "docname": "modules/api/geometor/menelaus/planar_transversal/index",
+      "type": "article",
+      "title": "geometor.menelaus.planar_transversal",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/planar_transversal/",
+      "description": "Exact symbolic Planar Menelaus constructions, Converse theorems, and Rational Trigonometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.planar_transversal"
+    },
+    "modules/api/geometor/menelaus/render/index": {
+      "id": "modules/api/geometor/menelaus/render/index",
+      "docname": "modules/api/geometor/menelaus/render/index",
+      "type": "article",
+      "title": "geometor.menelaus.render",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/render/",
+      "description": "Publication-grade .euclid-graphic SVG renderer for 2D planar and 3D spherical Menelaus models.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.render"
+    },
+    "modules/api/geometor/menelaus/spherical/index": {
+      "id": "modules/api/geometor/menelaus/spherical/index",
+      "docname": "modules/api/geometor/menelaus/spherical/index",
+      "type": "article",
+      "title": "geometor.menelaus.spherical",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/spherical/",
+      "description": "Exact 3D unit-sphere solver, intrinsic spherical invariants, and Spherical Menelaus Theorem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.spherical"
+    },
+    "modules/api/geometor/menelaus/sphinx_ext/index": {
+      "id": "modules/api/geometor/menelaus/sphinx_ext/index",
+      "docname": "modules/api/geometor/menelaus/sphinx_ext/index",
+      "type": "article",
+      "title": "geometor.menelaus.sphinx_ext",
+      "url": "https://geometor.github.io/menelaus/modules/api/geometor/menelaus/sphinx_ext/",
+      "description": "Runtime Sphinx & photon-platform/publish integration for GEOMETOR Menelaus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "geometor.menelaus.sphinx_ext"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/menelaus/modules/",
+      "description": "The geometor.menelaus Python package provides 100% exact symbolic SymPy and geometor.model demonstrations of the Planar and Spherical Menelaus Transversal Theorems, Ceva-Menelaus projective duality, and master concordances across Halley…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Modules",
+      "labels": [
+        "menelaus-modules"
+      ]
+    },
+    "sources/bjornbo-1902-menelaus": {
+      "id": "sources/bjornbo-1902-menelaus",
+      "docname": "sources/bjornbo-1902-menelaus",
+      "type": "source_record",
+      "title": "Studien über Menelaos’ Sphärik (1902)",
+      "url": "https://geometor.github.io/menelaus/sources/bjornbo-1902-menelaus.html",
+      "description": "1902 Teubner historical/mathematical study, 353 pp., Google Books.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Studien über Menelaos’ Sphärik (1902)",
+      "facets": {
+        "author": "Axel Anthon Björnbo",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "era": "Google Books",
+        "site_url": "https://books.google.com/books?q=Studien+uber+Menelaos+Spharik+Bjornbo+1902",
+        "languages": [
+          "German"
+        ]
+      },
+      "labels": [
+        "source-bjornbo-1902-menelaus"
+      ]
+    },
+    "sources/halley-1758-menelaus": {
+      "id": "sources/halley-1758-menelaus",
+      "docname": "sources/halley-1758-menelaus",
+      "type": "source_record",
+      "title": "Menelai Sphaericorum Libri III (ed. Edmond Halley, 1758)",
+      "url": "https://geometor.github.io/menelaus/sources/halley-1758-menelaus.html",
+      "description": "1758 Oxford Latin edition of Menelaus’s Spherics, 129 pp., Google Books.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelai Sphaericorum Libri III (ed. Edmond Halley, 1758)",
+      "facets": {
+        "author": "Edmond Halley (ed.)",
+        "year": "1758",
+        "year_sort": 1758,
+        "year_display": "1758",
+        "era": "Google Books",
+        "site_url": "https://books.google.com/books?q=Menelai+Sphaericorum+Halley+1758",
+        "languages": [
+          "Latin"
+        ]
+      },
+      "labels": [
+        "source-halley-1758-menelaus"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/menelaus/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sphaerica/bibliography": {
+      "id": "sphaerica/bibliography",
+      "docname": "sphaerica/bibliography",
+      "type": "article",
+      "title": "Bibliography — Systematic Public-Domain Bibliography",
+      "url": "https://geometor.github.io/menelaus/sphaerica/bibliography.html",
+      "description": "This registry catalogues all 18 primary editions and foundational treatises cited across geometor-menelaus. Every inline :cite: tag resolves directly to its #cite-<slug> anchor below and displays hover metadata automatically. All primary…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Bibliography — Systematic Public-Domain Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-halley-1758",
+        "cite-costard-1758",
+        "cite-ptolemy-almagest-i-13",
+        "cite-ptolemy-almagest-vii-3",
+        "cite-bjornbo-1902",
+        "cite-maurolico-1558",
+        "cite-mersenne-1644",
+        "cite-pappus-hultsch-1877",
+        "cite-proclus-friedlein-1873",
+        "cite-theodosius-hunt-1707",
+        "cite-euclid-heath-1908",
+        "cite-heath-greek-math-1921",
+        "cite-ceva-1678",
+        "cite-carnot-1806",
+        "cite-poncelet-1822",
+        "cite-chasles-1837",
+        "cite-altshiller-court-1925",
+        "cite-wildberger-2005"
+      ]
+    },
+    "sphaerica/concordance": {
+      "id": "sphaerica/concordance",
+      "docname": "sphaerica/concordance",
+      "type": "article",
+      "title": "Concordance — Cross-Tradition Proposition & Ecosystem Concordance",
+      "url": "https://geometor.github.io/menelaus/sphaerica/concordance.html",
+      "description": "This master concordance aligns the principal definitions, lemmas, and propositions of Menelaus of Alexandria’s Sphaerica across Edmond Halley’s Oxford Latin edition (1758), Francesco Maurolico’s Messina editio princeps (1558), Axel Anthon…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Concordance — Cross-Tradition Proposition & Ecosystem Concordance",
+      "labels": [
+        "concordance"
+      ]
+    },
+    "sphaerica/glossary": {
+      "id": "sphaerica/glossary",
+      "docname": "sphaerica/glossary",
+      "type": "article",
+      "title": "Glossary — Greek, Latin & Projective Lexicon",
+      "url": "https://geometor.github.io/menelaus/sphaerica/glossary.html",
+      "description": "This lexicon defines 15 foundational technical terms across the Greek, Latin, Arabic, Hebrew, and modern projective traditions of Menelaus’s Sphaerica. Every inline :term: tag resolves directly to its #term-<slug> anchor below.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Glossary — Greek, Latin & Projective Lexicon",
+      "labels": [
+        "glossary",
+        "term-triangulum-sphaericum",
+        "term-circulus-magnus",
+        "term-angulus-sphaericus",
+        "term-polus",
+        "term-excessus-sphaericus",
+        "term-triangulum-polare",
+        "term-subtensa-dupli-arcus",
+        "term-sinus",
+        "term-figura-catha",
+        "term-ratio-composita",
+        "term-compositio-et-divisio-rationis",
+        "term-transversalis",
+        "term-sectio-harmonica",
+        "term-polaris-trilinearis",
+        "term-quadrantia-et-extensio"
+      ]
+    },
+    "sphaerica/index": {
+      "id": "sphaerica/index",
+      "docname": "sphaerica/index",
+      "type": "book",
+      "title": "Spherics",
+      "url": "https://geometor.github.io/menelaus/sphaerica/",
+      "subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
+      "description": "Menelaus of Alexandria’s foundational treatise on spherical geometry, introducing intrinsic spherical triangles, the Menelaus transversal theorem, and harmonic cross-ratios.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "edition_year": "1758",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex"
+      },
+      "bib": {
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex"
+      },
+      "labels": [
+        "menelaus-index",
+        "sphaerica-index"
+      ]
+    },
+    "sphaerica/liber_i/definitiones/index": {
+      "id": "sphaerica/liber_i/definitiones/index",
+      "docname": "sphaerica/liber_i/definitiones/index",
+      "type": "section",
+      "title": "Book I — Definitions (Definitiones I–VI)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/definitiones/",
+      "description": "Definition I. A spherical triangle is the space comprehended under arcs of great circles upon the surface of a sphere.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-excess-polar.svg",
+      "image_alt": "Intrinsic spherical triangle ABC on unit sphere S^2 alongside its polar supplementary triangle A*B*C*",
+      "labels": [
+        "liber-i-definitiones",
+        "definitiones-lib-i"
+      ]
+    },
+    "sphaerica/liber_i/definitiones/la": {
+      "id": "sphaerica/liber_i/definitiones/la",
+      "docname": "sphaerica/liber_i/definitiones/la",
+      "type": "section",
+      "title": "Lib. I — Definitiones (Halley 1758, p. 1)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/definitiones/la.html",
+      "description": "I. Triangulum Sphaericum est spatium comprehensum sub arcubus circulorum magnorum in superficie Sphaerae.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-excess-polar.svg",
+      "image_alt": "Intrinsic spherical triangle ABC on unit sphere S^2 alongside its polar supplementary triangle A*B*C*",
+      "labels": [
+        "definitiones-lib-i-la"
+      ]
+    },
+    "sphaerica/liber_i/definitiones/notes": {
+      "id": "sphaerica/liber_i/definitiones/notes",
+      "docname": "sphaerica/liber_i/definitiones/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Intrinsic Sphere Representation",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/definitiones/notes.html",
+      "description": "In GreatCircle, every great circle C on the unit sphere S^2 \\subset \\mathbb{R}^3 is uniquely defined by its unit pole normal \\mathbf{n} = (n_x, n_y, n_z) \\in S^2, satisfying the diametral plane equation:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-excess-polar.svg",
+      "image_alt": "Intrinsic spherical triangle ABC on unit sphere S^2 alongside its polar supplementary triangle A*B*C*",
+      "labels": [
+        "definitiones-lib-i-notes"
+      ]
+    },
+    "sphaerica/liber_i/definitiones/summary": {
+      "id": "sphaerica/liber_i/definitiones/summary",
+      "docname": "sphaerica/liber_i/definitiones/summary",
+      "type": "section",
+      "title": "Analytical Summary: The Intrinsic Axiomatic Shift",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/definitiones/summary.html",
+      "description": "Intrinsic vs. Extrinsic Geometry: Before Menelaus, Greek treatises on the sphere—notably Autolycus of Pitane (On the Moving Sphere) and Theodosius of Bithynia (Sphaerica)—treated geometric configurations on a sphere purely from an…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-excess-polar.svg",
+      "image_alt": "Intrinsic spherical triangle ABC on unit sphere S^2 alongside its polar supplementary triangle A*B*C*",
+      "labels": [
+        "definitiones-lib-i-summary"
+      ]
+    },
+    "sphaerica/liber_i/index": {
+      "id": "sphaerica/liber_i/index",
+      "docname": "sphaerica/liber_i/index",
+      "type": "section",
+      "title": "Book I: Intrinsic Spherical Triangles, Congruence & Excess",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/",
+      "description": "Intrinsic axiomatic geometry of spherical triangles on S^2, spherical congruence theorems (SAS, SSS, ASA, AAA), and the discovery of positive spherical excess.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-excess-polar.svg",
+      "image_alt": "Intrinsic spherical triangle ABC on unit sphere S^2 alongside its polar supplementary triangle A*B*C*",
+      "labels": [
+        "unit-1",
+        "unit-1-en",
+        "unit-1-la",
+        "unit-1-summary",
+        "unit-1-notes",
+        "liber-i",
+        "liber-i-index"
+      ]
+    },
+    "sphaerica/liber_i/praefatio/index": {
+      "id": "sphaerica/liber_i/praefatio/index",
+      "docname": "sphaerica/liber_i/praefatio/index",
+      "type": "section",
+      "title": "Preface to the Kind Reader (Praefatio Costardi)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/praefatio/",
+      "description": "[§1.1 · Halley 1758, pp. i–ii] Euclid, who leads the column of mathematicians—edited in 1703 by the most learned David Gregory, Savilian Professor of Astronomy—was followed in 1706 by the books of Apollonius of Perga On Cutting Off a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Preface to the Kind Reader (Praefatio Costardi)",
+      "labels": [
+        "liber-i-praefatio",
+        "praefatio-costardi"
+      ]
+    },
+    "sphaerica/liber_i/praefatio/la": {
+      "id": "sphaerica/liber_i/praefatio/la",
+      "docname": "sphaerica/liber_i/praefatio/la",
+      "type": "section",
+      "title": "Benevolo Lectori (Praefatio Costardi, Halley 1758)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/praefatio/la.html",
+      "description": "[§1.1 · Halley 1758, p. i] EUCLIDEM, qui Mathematicorum Agmen ducit, à Viro Doctissimo Davide Gregorio, Astronomiae Professore Saviliano longe Celeberrimo A.D. 1703 editum, sequebantur Apollonii Pergaei Libri de Sectione Rationis &…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Benevolo Lectori (Praefatio Costardi, Halley 1758)",
+      "labels": [
+        "praefatio-costardi-la"
+      ]
+    },
+    "sphaerica/liber_i/praefatio/notes": {
+      "id": "sphaerica/liber_i/praefatio/notes",
+      "docname": "sphaerica/liber_i/praefatio/notes",
+      "type": "section",
+      "title": "Scholarly Notes: Manuscript Stemma & Philological Witnesses",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/praefatio/notes.html",
+      "description": "In Syntaxis Mathematica VII.3 (Heiberg II, 30, 34), Claudius Ptolemy records two lunar occultations of fixed stars observed by Menelaus at Rome in the first year of the reign of Emperor Trajan:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Scholarly Notes: Manuscript Stemma & Philological Witnesses",
+      "labels": [
+        "praefatio-costardi-notes"
+      ]
+    },
+    "sphaerica/liber_i/praefatio/summary": {
+      "id": "sphaerica/liber_i/praefatio/summary",
+      "docname": "sphaerica/liber_i/praefatio/summary",
+      "type": "section",
+      "title": "Analytical Summary: Costard’s Preface & Oxford Philology",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/praefatio/summary.html",
+      "description": "The Oxford Editorial Programme (1703–1758): George Costard locates Halley’s edition within Oxford’s systematic revival of classical Greek mathematics under David Gregory and Edmond Halley: Euclid (Opera, 1703), Apollonius (De Sectione…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Analytical Summary: Costard’s Preface & Oxford Philology",
+      "labels": [
+        "praefatio-costardi-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_01/index": {
+      "id": "sphaerica/liber_i/prop_01/index",
+      "docname": "sphaerica/liber_i/prop_01/index",
+      "type": "section",
+      "title": "Proposition I.1 — Problem: Constructing an Equal Spherical Angle",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/",
+      "description": "[§1.3 · Construction & Demonstration] Let the given point be \\mathrm{B} on the given surface, and let the given arc of a great circle be arc \\mathrm{AB}, and let the given angle be \\angle \\mathrm{\\Gamma A E}: and let it be required to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/0018.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0018.g1",
+      "labels": [
+        "liber-i-prop-1",
+        "sphaerica-i-1"
+      ]
+    },
+    "sphaerica/liber_i/prop_01/la": {
+      "id": "sphaerica/liber_i/prop_01/la",
+      "docname": "sphaerica/liber_i/prop_01/la",
+      "type": "section",
+      "title": "Prop. I. Probl. (Halley 1758, p. 2)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/la.html",
+      "description": "[§1.3 · Demonstratio, p. 2] Sit punctum datum Β in superficie data, arcus autem circuli magni dati sit arcus ΑΒ, & angulus datus ΓΑΕ: & oporteat construere ad punctum Β angulum aequalem angulo ΓΑΕ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/0018.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0018.g1",
+      "labels": [
+        "sphaerica-i-1-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_01/notes": {
+      "id": "sphaerica/liber_i/prop_01/notes",
+      "docname": "sphaerica/liber_i/prop_01/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Angle Transfer on S^2",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/notes.html",
+      "description": "In planar geometry, Euclid’s proof of SAS (Elements I.4) relied on placing one triangle upon another—an operation critiqued in modern axiomatic geometry from Hilbert to Bertrand Russell. On curved manifolds like S^2, rigid bodily…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/0018.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0018.g1",
+      "labels": [
+        "sphaerica-i-1-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_01/summary": {
+      "id": "sphaerica/liber_i/prop_01/summary",
+      "docname": "sphaerica/liber_i/prop_01/summary",
+      "type": "section",
+      "title": "Analytical Summary: Constructive Spherical Angle Transfer",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/summary.html",
+      "description": "Enunciation & Classical Parallel: Proposition I.1 provides the spherical constructive analogue of Euclid Elements I.23 (At a given point on a given straight line, to construct a rectilinear angle equal to a given rectilinear angle).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_01/0018.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0018.g1",
+      "labels": [
+        "sphaerica-i-1-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_04/index": {
+      "id": "sphaerica/liber_i/prop_04/index",
+      "docname": "sphaerica/liber_i/prop_04/index",
+      "type": "section",
+      "title": "Proposition I.4 — Theorem: SAS Spherical Congruence",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} and \\triangle \\mathrm{\\Delta EZ} be two spherical triangles, and let angle \\angle \\mathrm{B} of triangle \\triangle \\mathrm{AB\\Gamma} be equal to angle \\angle \\mathrm{E} of triangle \\triangle \\mathrm{\\Delta…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/0021.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0021.g1",
+      "labels": [
+        "liber-i-prop-4-5",
+        "liber-i-prop-04",
+        "sphaerica-i-4"
+      ]
+    },
+    "sphaerica/liber_i/prop_04/la": {
+      "id": "sphaerica/liber_i/prop_04/la",
+      "docname": "sphaerica/liber_i/prop_04/la",
+      "type": "section",
+      "title": "Prop. IV. Theor. (Halley 1758, pp. 5–6)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/la.html",
+      "description": "Sint duo triangula Sphaerica ΑΒΓ, ΔΕΖ; sitque angulus Β trianguli ΑΒΓ aequalis angulo Ε trianguli ΔΕΖ, & arcus ΑΒ aequalis arcui ΔΕ, arcusque ΒΓ arcui ΕΖ: dico arcum ΑΓ aequalem esse arcui ΔΖ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/0021.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0021.g1",
+      "labels": [
+        "sphaerica-i-4-la",
+        "liber-i-prop-04-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_04/notes": {
+      "id": "sphaerica/liber_i/prop_04/notes",
+      "docname": "sphaerica/liber_i/prop_04/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Polar-Circle Congruence & Theodosius II.11–12",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/notes.html",
+      "description": "In Halley’s Oxford text (pp. 5–6), Menelaus constructs I.4 purely intrinsically on S^2 using polar circles and Theodosius Sphaerica II.11–12, rather than appealing to central solid angles. Both the direct SAS theorem and its converse…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/0021.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0021.g1",
+      "labels": [
+        "sphaerica-i-4-notes",
+        "sphaerica-i-4-5-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_04/summary": {
+      "id": "sphaerica/liber_i/prop_04/summary",
+      "docname": "sphaerica/liber_i/prop_04/summary",
+      "type": "section",
+      "title": "Analytical Summary: SAS Spherical Congruence Without Superposition",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/summary.html",
+      "description": "Enunciation & Scope: Proposition I.4 establishes both the direct Side-Angle-Side (SAS) congruence theorem for spherical triangles and its immediate Side-Side-Side (SSS) angle converse.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_04/0021.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0021.g1",
+      "labels": [
+        "sphaerica-i-4-summary",
+        "sphaerica-i-4-5-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_05/index": {
+      "id": "sphaerica/liber_i/prop_05/index",
+      "docname": "sphaerica/liber_i/prop_05/index",
+      "type": "section",
+      "title": "Proposition I.5 — Theorem: Spherical Triangle Inequality",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle: I say that any two arcs of the three \\mathrm{AB}, \\mathrm{B\\Gamma}, \\mathrm{\\Gamma A} comprehending it, taken together, are greater than the remaining arc.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/0022.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0022.g1",
+      "labels": [
+        "liber-i-prop-05",
+        "sphaerica-i-5"
+      ]
+    },
+    "sphaerica/liber_i/prop_05/la": {
+      "id": "sphaerica/liber_i/prop_05/la",
+      "docname": "sphaerica/liber_i/prop_05/la",
+      "type": "section",
+      "title": "Prop. V. Theor. (Halley 1758, pp. 6–7)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/la.html",
+      "description": "Sit ΑΒΓ triangulum Sphaericum: dico quod duo quilibet arcus, è tribus ΑΒ, ΒΓ, ΓΑ ipsum comprehendentibus, simul sumpti sunt majores reliquo.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/0022.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0022.g1",
+      "labels": [
+        "sphaerica-i-5-la",
+        "liber-i-prop-05-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_05/notes": {
+      "id": "sphaerica/liber_i/prop_05/notes",
+      "docname": "sphaerica/liber_i/prop_05/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Geodesic Metric Space on S^2",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/notes.html",
+      "description": "On the unit sphere S^2, the intrinsic distance d_{S^2}(\\mathbf{x}, \\mathbf{y}) = \\arccos(\\mathbf{x} \\cdot \\mathbf{y}) defines a bona fide metric space on any open hemisphere:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/0022.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0022.g1",
+      "labels": [
+        "sphaerica-i-5-notes",
+        "liber-i-prop-05-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_05/summary": {
+      "id": "sphaerica/liber_i/prop_05/summary",
+      "docname": "sphaerica/liber_i/prop_05/summary",
+      "type": "section",
+      "title": "Analytical Summary: Spherical Triangle Inequality",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/summary.html",
+      "description": "Enunciation & Scope: Proposition I.5 proves the spherical triangle inequality: for any spherical triangle \\triangle AB\\Gamma, any two great-circle sides taken together exceed the remaining side (\\widehat{BA} + \\widehat{A\\Gamma} >…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_05/0022.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0022.g1",
+      "labels": [
+        "sphaerica-i-5-summary",
+        "liber-i-prop-05-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_08/index": {
+      "id": "sphaerica/liber_i/prop_08/index",
+      "docname": "sphaerica/liber_i/prop_08/index",
+      "type": "section",
+      "title": "Proposition I.8 — Theorem: Spherical Hinge & Greater Base",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/",
+      "description": "The proof of this is the same as in rectilinear triangles. Yet a demonstration of the same is also accomplished in another way. Let \\triangle \\mathrm{AB\\Gamma} and \\triangle \\mathrm{\\Delta EZ} be two spherical triangles, and let arc…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/0024.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0024.g1",
+      "labels": [
+        "liber-i-prop-8-10",
+        "liber-i-prop-08",
+        "sphaerica-i-8"
+      ]
+    },
+    "sphaerica/liber_i/prop_08/la": {
+      "id": "sphaerica/liber_i/prop_08/la",
+      "docname": "sphaerica/liber_i/prop_08/la",
+      "type": "section",
+      "title": "Prop. VIII. Theor. (Halley 1758, pp. 8–9)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/la.html",
+      "description": "Hujus probatio eadem est ac in triangulis rectilineis. Sed & alio modo conficitur ejusdem demonstratio. Sint duo triangula Sphaerica ΑΒΓ, ΔΕΖ, sitque arcus ΑΒ aequalis arcui ΔΕ, & arcus ΒΓ arcui ΕΖ: dico quod, si fuerit angulus Β major…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/0024.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0024.g1",
+      "labels": [
+        "sphaerica-i-8-la",
+        "liber-i-prop-08-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_08/notes": {
+      "id": "sphaerica/liber_i/prop_08/notes",
+      "docname": "sphaerica/liber_i/prop_08/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Proclus on Menelaus’s Direct Proof",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/notes.html",
+      "description": "In his Commentary on Euclid Book I (p. 345, ed. Friedlein), Proclus explicitly commends Menelaus for giving a direct constructive demonstration of the converse Hinge Theorem (Euclid Elements I.25), avoiding Euclid’s indirect reductio ad…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/0024.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0024.g1",
+      "labels": [
+        "sphaerica-i-8-notes",
+        "sphaerica-i-8-10-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_08/summary": {
+      "id": "sphaerica/liber_i/prop_08/summary",
+      "docname": "sphaerica/liber_i/prop_08/summary",
+      "type": "section",
+      "title": "Analytical Summary: Spherical Hinge Theorem & Direct Converse",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/summary.html",
+      "description": "Enunciation & Scope: Proposition I.8 is the spherical counterpart of Euclid’s Hinge Theorem (Elements I.24 and I.25): in two spherical triangles with two pairs of sides equal, the greater included angle subtends the greater third side…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_08/0024.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0024.g1",
+      "labels": [
+        "sphaerica-i-8-summary",
+        "sphaerica-i-8-10-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_09/index": {
+      "id": "sphaerica/liber_i/prop_09/index",
+      "docname": "sphaerica/liber_i/prop_09/index",
+      "type": "section",
+      "title": "Proposition I.9 — Theorem: Greater Side Subtends Greater Angle",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, and let arc \\widehat{\\mathrm{B\\Gamma}} be greater than arc \\widehat{\\mathrm{BA}}: I say that angle \\angle \\mathrm{A} is greater than angle \\angle \\mathrm{\\Gamma}.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/0025.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0025.g1",
+      "labels": [
+        "liber-i-prop-09",
+        "sphaerica-i-9"
+      ]
+    },
+    "sphaerica/liber_i/prop_09/la": {
+      "id": "sphaerica/liber_i/prop_09/la",
+      "docname": "sphaerica/liber_i/prop_09/la",
+      "type": "section",
+      "title": "Prop. IX. Theor. (Halley 1758, p. 9)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/la.html",
+      "description": "Sit ΑΒΓ triangulum Sphaericum, sitque arcus ΒΓ major arcu ΒΑ: dico quod angulus Α major est angulo Γ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/0025.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0025.g1",
+      "labels": [
+        "sphaerica-i-9-la",
+        "liber-i-prop-09-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_09/notes": {
+      "id": "sphaerica/liber_i/prop_09/notes",
+      "docname": "sphaerica/liber_i/prop_09/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Avoiding Euclid I.16",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/notes.html",
+      "description": "In Euclid’s Elements, Proposition I.18 relies on the Exterior Angle Theorem (I.16). On the sphere, however, the Exterior Angle Theorem holds only conditionally (depending on whether the sum of two sides is less than, equal to, or greater…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/0025.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0025.g1",
+      "labels": [
+        "sphaerica-i-9-notes",
+        "liber-i-prop-09-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_09/summary": {
+      "id": "sphaerica/liber_i/prop_09/summary",
+      "docname": "sphaerica/liber_i/prop_09/summary",
+      "type": "section",
+      "title": "Analytical Summary: Greater Side Subtends Greater Angle",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/summary.html",
+      "description": "Enunciation & Scope: Proposition I.9 proves the spherical counterpart of Euclid Elements I.18: in any spherical triangle, the greater side subtends the greater angle.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_09/0025.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0025.g1",
+      "labels": [
+        "sphaerica-i-9-summary",
+        "liber-i-prop-09-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_10/index": {
+      "id": "sphaerica/liber_i/prop_10/index",
+      "docname": "sphaerica/liber_i/prop_10/index",
+      "type": "section",
+      "title": "Proposition I.10 — Theorem: Semicircle Exterior-Angle Criterion",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, and let its two sides \\widehat{\\mathrm{AB}}, \\widehat{\\mathrm{B\\Gamma}} taken together be equal to a semicircle, and let arc \\mathrm{A\\Gamma} be produced: I say that the exterior…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/0026.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0026.g1",
+      "labels": [
+        "liber-i-prop-10",
+        "sphaerica-i-10"
+      ]
+    },
+    "sphaerica/liber_i/prop_10/la": {
+      "id": "sphaerica/liber_i/prop_10/la",
+      "docname": "sphaerica/liber_i/prop_10/la",
+      "type": "section",
+      "title": "Prop. X. Theor. (Halley 1758, pp. 9–10)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/la.html",
+      "description": "Sit ΑΒΓ triangulum Sphaericum, & duo latera ejus ΑΒ, ΒΓ simul sumpta sint aequalia semicirculo, & producatur arcus ΑΓ: dico angulum ΒΓΔ exteriorem aequalem esse angulo Α interiori eidemque opposito. Ac si fuerint duo arcus ΑΒ, ΒΓ minores…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/0026.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0026.g1",
+      "labels": [
+        "sphaerica-i-10-la",
+        "liber-i-prop-10-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_10/notes": {
+      "id": "sphaerica/liber_i/prop_10/notes",
+      "docname": "sphaerica/liber_i/prop_10/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Neutral Geometry Boundaries",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/notes.html",
+      "description": "In David Hilbert’s Grundlagen der Geometrie (1899), Euclid Elements I.16 is derived purely from Axioms of Incidence, Order, and Congruence (Axioms I–IV), without invoking Archimedes’ Axiom (V.1) or the Parallel Postulate (IV).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/0026.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0026.g1",
+      "labels": [
+        "sphaerica-i-10-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_10/summary": {
+      "id": "sphaerica/liber_i/prop_10/summary",
+      "docname": "sphaerica/liber_i/prop_10/summary",
+      "type": "section",
+      "title": "Analytical Summary: Semicircle Curvature Threshold",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/summary.html",
+      "description": "Euclidean Exterior Angle Failure (Elements I.16): In Euclidean planar geometry, the exterior angle is unconditionally strictly greater than either remote interior angle (Elements I.16: \\angle_{\\text{ext}} > \\angle_{\\text{int}}). On the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_10/0026.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0026.g1",
+      "labels": [
+        "sphaerica-i-10-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_11/index": {
+      "id": "sphaerica/liber_i/prop_11/index",
+      "docname": "sphaerica/liber_i/prop_11/index",
+      "type": "section",
+      "title": "Proposition I.11 — Theorem: Spherical Angle-Sum Excess",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/",
+      "description": "[§1.4 · Demonstration] Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle: I say that the exterior angle contained by arcs \\mathrm{B\\Gamma} and \\mathrm{\\Gamma\\Delta} is less than angles \\mathrm{A} and \\mathrm{B} opposite to it; and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/0027.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0027.g1",
+      "labels": [
+        "liber-i-prop-11",
+        "sphaerica-i-11"
+      ]
+    },
+    "sphaerica/liber_i/prop_11/la": {
+      "id": "sphaerica/liber_i/prop_11/la",
+      "docname": "sphaerica/liber_i/prop_11/la",
+      "type": "section",
+      "title": "Prop. XI. Theor. — De Excessu Trium Angulorum (Halley 1758, p. 11)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/la.html",
+      "description": "[§1.4 · Demonstratio, p. 11] Sit ΑΒΓ triangulum Sphaericum: dico quod angulus exterior, arcubus ΒΓ, ΓΔ contentus, minor est angulis Α, Β eidem oppositis: quodque tres anguli trianguli Α, Β, Γ simul sumpti excedunt duos angulos rectos.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/0027.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0027.g1",
+      "labels": [
+        "sphaerica-i-11-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_11/notes": {
+      "id": "sphaerica/liber_i/prop_11/notes",
+      "docname": "sphaerica/liber_i/prop_11/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Exact Rational Excess",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/notes.html",
+      "description": "In spherical_excess_report(), for any three rational vertices \\mathbf{A}, \\mathbf{B}, \\mathbf{C} \\in S^2(\\mathbb{Q}) lying in an open hemisphere, the Euler–Eriksson formula expresses the tangent of half the spherical excess E = A + B + C…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/0027.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0027.g1",
+      "labels": [
+        "sphaerica-i-11-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_11/summary": {
+      "id": "sphaerica/liber_i/prop_11/summary",
+      "docname": "sphaerica/liber_i/prop_11/summary",
+      "type": "section",
+      "title": "Analytical Summary: Spherical Angle-Sum Excess",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/summary.html",
+      "description": "Overturning Euclid Elements I.32: In Euclidean plane geometry, the sum of the three angles of any triangle equals exactly two right angles (A + B + C = \\pi). Menelaus proves the foundational theorem of elliptic/spherical non-Euclidean…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_11/0027.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0027.g1",
+      "labels": [
+        "sphaerica-i-11-summary"
+      ]
+    },
+    "sphaerica/liber_i/prop_17/index": {
+      "id": "sphaerica/liber_i/prop_17/index",
+      "docname": "sphaerica/liber_i/prop_17/index",
+      "type": "section",
+      "title": "Proposition I.17 — Theorem: AAA Spherical Congruence",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/",
+      "description": "[§1.5 · Menelaus’s Direct Intrinsic Demonstration] Let \\triangle \\mathrm{AB\\Gamma} and \\triangle \\mathrm{\\Delta EZ} be two spherical triangles in which angle \\angle \\mathrm{A} is equal to angle \\angle \\mathrm{\\Delta}, angle \\angle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/0035.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0035.g1",
+      "labels": [
+        "liber-i-prop-17",
+        "sphaerica-i-17"
+      ]
+    },
+    "sphaerica/liber_i/prop_17/la": {
+      "id": "sphaerica/liber_i/prop_17/la",
+      "docname": "sphaerica/liber_i/prop_17/la",
+      "type": "section",
+      "title": "Prop. XVII. Theor. — De Aequalitate Triangulorum Aequiangulorum (Halley 1758, pp. 18–19)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/la.html",
+      "description": "[§1.5 · Demonstratio, pp. 18–19] Sint ΑΒΓ, ΔΕΖ duo triangula Sphaerica, in quibus angulus Α sit aequalis angulo Δ, & angulus Β angulo Ε, sicut angulus Γ angulo Ζ: dico arcum ΑΒ aequalem esse arcui ΔΕ, & arcum ΒΓ arcui ΕΖ, arcumque ΑΓ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/0035.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0035.g1",
+      "labels": [
+        "sphaerica-i-17-la"
+      ]
+    },
+    "sphaerica/liber_i/prop_17/notes": {
+      "id": "sphaerica/liber_i/prop_17/notes",
+      "docname": "sphaerica/liber_i/prop_17/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Absolute Unit of Length",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/notes.html",
+      "description": "Modern textbooks prove AAA spherical congruence by passing to the polar triangle \\triangle A^B^C^ (polar_triangle()), where the vertices of the polar triangle are the poles of the sides of the original triangle. By the fundamental polar…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/0035.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0035.g1",
+      "labels": [
+        "sphaerica-i-17-notes"
+      ]
+    },
+    "sphaerica/liber_i/prop_17/summary": {
+      "id": "sphaerica/liber_i/prop_17/summary",
+      "docname": "sphaerica/liber_i/prop_17/summary",
+      "type": "section",
+      "title": "Analytical Summary: AAA Congruence & Scale Invariance Failure",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/summary.html",
+      "description": "Failure of Planar Similarity (Contrast Euclid Elements VI.4): In Euclidean planar geometry, two equiangular triangles are similar (\\triangle ABC \\sim \\triangle DEF), but not necessarily congruent: their sides are merely proportional…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_i/prop_17/0035.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0035.g1",
+      "labels": [
+        "sphaerica-i-17-summary"
+      ]
+    },
+    "sphaerica/liber_ii/index": {
+      "id": "sphaerica/liber_ii/index",
+      "docname": "sphaerica/liber_ii/index",
+      "type": "section",
+      "title": "Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/",
+      "description": "Cevian transversals across spherical triangles, monotonic arc-difference inequalities, and the universal critique and supersession of Theodosius’s Sphaerica Book III.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "labels": [
+        "unit-2",
+        "unit-2-en",
+        "unit-2-la",
+        "unit-2-summary",
+        "unit-2-notes",
+        "liber-ii",
+        "liber-ii-index"
+      ]
+    },
+    "sphaerica/liber_ii/prop_01/index": {
+      "id": "sphaerica/liber_ii/prop_01/index",
+      "docname": "sphaerica/liber_ii/prop_01/index",
+      "type": "section",
+      "title": "Proposition II.1 — Problem: Oblique Spherical Angle Construction",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/",
+      "description": "[§2.1 · Construction & Demonstration, Halley pp. 48–49] Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle such as we have described, so that \\widehat{\\mathrm{AB}}, \\widehat{\\mathrm{B\\Gamma}} are less than a semicircle; and let point…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "labels": [
+        "liber-ii-prop-1",
+        "sphaerica-ii-1"
+      ]
+    },
+    "sphaerica/liber_ii/prop_01/la": {
+      "id": "sphaerica/liber_ii/prop_01/la",
+      "docname": "sphaerica/liber_ii/prop_01/la",
+      "type": "section",
+      "title": "Prop. I. Probl. (Halley 1758, p. 48)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/la.html",
+      "description": "[§2.1 · Constructio, p. 48] Sit triangulum ΑΒΓ quale descripsimus; ita ut ΑΒ, ΒΓ sint minores semicirculo; & capiatur in arcu ΒΓ punctum Δ: oporteat ducere ad arcum ΑΓ à puncto Δ arcum circuli magni, continentem cum ipso ΑΓ angulum…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "labels": [
+        "sphaerica-ii-1-la"
+      ]
+    },
+    "sphaerica/liber_ii/prop_01/notes": {
+      "id": "sphaerica/liber_ii/prop_01/notes",
+      "docname": "sphaerica/liber_ii/prop_01/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Book II Numbering & Stemmatics",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/notes.html",
+      "description": "As documented by Axel Anthon Björnbo (1902, §§6–8), medieval manuscript traditions vary considerably in how they count propositions across Book II:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "labels": [
+        "sphaerica-ii-1-notes"
+      ]
+    },
+    "sphaerica/liber_ii/prop_01/summary": {
+      "id": "sphaerica/liber_ii/prop_01/summary",
+      "docname": "sphaerica/liber_ii/prop_01/summary",
+      "type": "section",
+      "title": "Analytical Summary: Cevian Transversals in Obtuse Spherical Triangles",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/summary.html",
+      "description": "The Transversal Gateway: Book II bridges the metric properties of a single triangle (Book I) and the quantitative six-arc transversal product of Book III. Proposition II.1 opens this transition by constructing a great-circle arc through…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_01/0064.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0064.g1",
+      "labels": [
+        "sphaerica-ii-1-summary"
+      ]
+    },
+    "sphaerica/liber_ii/prop_10/index": {
+      "id": "sphaerica/liber_ii/prop_10/index",
+      "docname": "sphaerica/liber_ii/prop_10/index",
+      "type": "section",
+      "title": "Proposition II.10 — Universal Theorem Superseding Theodosius III",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/",
+      "description": "“Having therefore premised these demonstrations, we have subjoined what follows in order to verify the propositions contained in the book of Theodosius On the Sphere, together with their converses—yet in a manner more universal and such…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/0091.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0091.g1",
+      "labels": [
+        "liber-ii-prop-10",
+        "sphaerica-ii-10"
+      ]
+    },
+    "sphaerica/liber_ii/prop_10/la": {
+      "id": "sphaerica/liber_ii/prop_10/la",
+      "docname": "sphaerica/liber_ii/prop_10/la",
+      "type": "section",
+      "title": "Proposition II.10 — Censura Theodosii & Theorema Universale (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/la.html",
+      "description": "[§2.2 · Halley 1758, p. 75] His igitur praemonstratis, sequentia subjunximus ad verificanda ea quae habentur in libro Theodosii de Sphaera (ed. Hunt, 1707), cum eorundem conversis: sed modo magis universali & qui assensum extorqueat, tam…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/0091.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0091.g1",
+      "labels": [
+        "sphaerica-ii-10-la"
+      ]
+    },
+    "sphaerica/liber_ii/prop_10/notes": {
+      "id": "sphaerica/liber_ii/prop_10/notes",
+      "docname": "sphaerica/liber_ii/prop_10/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Theodosius III.5, 6, 9 & the Arabic Transmission",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/notes.html",
+      "description": "On page 76, Edmond Halley appends his concise note:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/0091.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0091.g1",
+      "labels": [
+        "sphaerica-ii-10-notes"
+      ]
+    },
+    "sphaerica/liber_ii/prop_10/summary": {
+      "id": "sphaerica/liber_ii/prop_10/summary",
+      "docname": "sphaerica/liber_ii/prop_10/summary",
+      "type": "section",
+      "title": "Analytical Summary: Universal Rising-Time Theorem & Theodosian Critique",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/summary.html",
+      "description": "In the prefatory note to Proposition II.10 (Halley p. 75), Menelaus explicitly articulates his deductive programme:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_10/0091.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0091.g1",
+      "labels": [
+        "sphaerica-ii-10-summary"
+      ]
+    },
+    "sphaerica/liber_ii/prop_11/index": {
+      "id": "sphaerica/liber_ii/prop_11/index",
+      "docname": "sphaerica/liber_ii/prop_11/index",
+      "type": "section",
+      "title": "Proposition II.11 — Theorem: Symmetry of Polar Interceptions",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/",
+      "description": "Let \\mathrm{ABE}, \\mathrm{H\\Theta\\Lambda} be two great circles of the sphere intersecting one another at point \\mathrm{\\Gamma}, and on one of them let arcs \\mathrm{AB}, \\mathrm{\\Delta E} be taken equidistant from point \\mathrm{\\Gamma}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/0092.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0092.g1",
+      "labels": [
+        "liber-ii-prop-11-12",
+        "liber-ii-prop-11",
+        "sphaerica-ii-11"
+      ]
+    },
+    "sphaerica/liber_ii/prop_11/la": {
+      "id": "sphaerica/liber_ii/prop_11/la",
+      "docname": "sphaerica/liber_ii/prop_11/la",
+      "type": "section",
+      "title": "Prop. XI. (Halley 1758, pp. 76–77)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/la.html",
+      "description": "Sint ΑΒΕ, ΗΘΛ duo circuli magni Sphaerae, sese intersecantes in puncto Γ, & in uno illorum capiantur arcus ΑΒ, ΔΕ aequaliter distantes à puncto Γ; & ducantur arcus circulorum magnorum transeuntes per puncta Α, Β, Δ, Ε, & per Ζ polum…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/0092.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0092.g1",
+      "labels": [
+        "sphaerica-ii-11-la",
+        "liber-ii-prop-11-la"
+      ]
+    },
+    "sphaerica/liber_ii/prop_11/notes": {
+      "id": "sphaerica/liber_ii/prop_11/notes",
+      "docname": "sphaerica/liber_ii/prop_11/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Equinoctial Symmetry & Theodosius III.13",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/notes.html",
+      "description": "As Edmond Halley notes at the conclusion of Proposition II.11 (p. 77), “Haec est 13a III. Sphaericorum Theodosii.” By grounding the proof directly in Book I congruence (including Prop. I.16 for the second pole case), Menelaus removes…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/0092.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0092.g1",
+      "labels": [
+        "sphaerica-ii-11-notes",
+        "liber-ii-prop-11-notes"
+      ]
+    },
+    "sphaerica/liber_ii/prop_11/summary": {
+      "id": "sphaerica/liber_ii/prop_11/summary",
+      "docname": "sphaerica/liber_ii/prop_11/summary",
+      "type": "section",
+      "title": "Analytical Summary: Polar Interception Symmetry",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/summary.html",
+      "description": "Core Principle: Great circles passing through the pole of either of two intersecting great circles project congruent intervals from equal arcs symmetrically situated about their common node \\Gamma.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_11/0092.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0092.g1",
+      "labels": [
+        "sphaerica-ii-11-summary",
+        "liber-ii-prop-11-summary"
+      ]
+    },
+    "sphaerica/liber_ii/prop_12/index": {
+      "id": "sphaerica/liber_ii/prop_12/index",
+      "docname": "sphaerica/liber_ii/prop_12/index",
+      "type": "section",
+      "title": "Proposition II.12 — Theorem: Oblique Arcs Touching a Smaller Parallel",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/",
+      "description": "Let \\mathrm{AMB} be a great circle of the sphere touched by one of the parallel circles \\mathrm{A\\Delta E}, and let the greatest of the parallels be \\mathrm{\\Gamma XP\\Xi TB}; and on circle \\mathrm{AMB} let two equal arcs…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/0094.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0094.g1",
+      "labels": [
+        "liber-ii-prop-12",
+        "sphaerica-ii-12",
+        "sphaerica-ii-11-12"
+      ]
+    },
+    "sphaerica/liber_ii/prop_12/la": {
+      "id": "sphaerica/liber_ii/prop_12/la",
+      "docname": "sphaerica/liber_ii/prop_12/la",
+      "type": "section",
+      "title": "Prop. XII. (Halley 1758, pp. 77–78)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/la.html",
+      "description": "Sit circulus Sphaerae magnus ΑΜΒ, quem contingat aliquis è circulis parallelis ΑΔΕ, & sit maximus parallelorum ΓΧΡΞΤΒ; & in circulo ΑΜΒ capiantur duo arcus aequales ΘΚ, ΛΜ; & describantur circulorum arcus transeuntes per horum terminos, è…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/0094.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0094.g1",
+      "labels": [
+        "sphaerica-ii-12-la",
+        "liber-ii-prop-12-la",
+        "sphaerica-ii-11-12-la"
+      ]
+    },
+    "sphaerica/liber_ii/prop_12/notes": {
+      "id": "sphaerica/liber_ii/prop_12/notes",
+      "docname": "sphaerica/liber_ii/prop_12/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Superseding Theodosius III.7–8",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/notes.html",
+      "description": "Edmond Halley notes at the end of Proposition II.12 (p. 78): “Hae VIIma & VIIIva Libri III. Theodosii.” By invoking Book I Prop. 21 (proving \\angle B\\Theta X \\le \\pi/2) and Book II Prop. 7, Menelaus handles oblique ascensions…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/0094.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0094.g1",
+      "labels": [
+        "sphaerica-ii-12-notes",
+        "sphaerica-ii-11-12-notes"
+      ]
+    },
+    "sphaerica/liber_ii/prop_12/summary": {
+      "id": "sphaerica/liber_ii/prop_12/summary",
+      "docname": "sphaerica/liber_ii/prop_12/summary",
+      "type": "section",
+      "title": "Analytical Summary: Oblique Horizons Touching a Smaller Parallel",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/summary.html",
+      "description": "Geometric Scope: Proposition II.12 generalizes Proposition II.10 from right ascensions (meridian circles through the equator’s poles) to oblique horizons touching a parallel circle smaller than the tropic A\\Delta E (higher terrestrial…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_12/0094.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0094.g1",
+      "labels": [
+        "sphaerica-ii-12-summary",
+        "sphaerica-ii-11-12-summary"
+      ]
+    },
+    "sphaerica/liber_ii/prop_13/index": {
+      "id": "sphaerica/liber_ii/prop_13/index",
+      "docname": "sphaerica/liber_ii/prop_13/index",
+      "type": "section",
+      "title": "Proposition II.13 — Theorem: Oblique Arcs Touching a Larger Parallel",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/",
+      "description": "Let one of the parallel circles, namely \\mathrm{A\\Delta E}, touch great circle \\mathrm{AB}; and let the greatest of the parallels be \\mathrm{B\\Xi X}; and on arc \\mathrm{AB} let two equal arcs \\widehat{\\mathrm{\\Theta K}}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/0095.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0095.g1",
+      "labels": [
+        "liber-ii-prop-13",
+        "sphaerica-ii-13"
+      ]
+    },
+    "sphaerica/liber_ii/prop_13/la": {
+      "id": "sphaerica/liber_ii/prop_13/la",
+      "docname": "sphaerica/liber_ii/prop_13/la",
+      "type": "section",
+      "title": "Prop. XIII. (Halley 1758, pp. 78–79)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/la.html",
+      "description": "Tangat enim circulum maximum ΑΒ circulus aliquis è parallelis unus, qui sit ΑΔΕ; maximus autem parallelorum sit ΒΞΧ, & in arcu ΑΒ capiantur duo arcus aequales ΘΚ, ΛΜ; per quorum terminos describantur circuli paralleli ΚΣ, ΛΟ, ΜΠ, aliique…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/0095.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0095.g1",
+      "labels": [
+        "sphaerica-ii-13-la",
+        "liber-ii-prop-13-la"
+      ]
+    },
+    "sphaerica/liber_ii/prop_13/notes": {
+      "id": "sphaerica/liber_ii/prop_13/notes",
+      "docname": "sphaerica/liber_ii/prop_13/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Closure of Book II & Manuscript Witnesses",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/notes.html",
+      "description": "In Halley’s Oxford edition (pp. 78–79), this closing theorem of Book II is numbered Prop. XIII (whereas some Arabic/Björnbo summaries group Propositions II.12–13 together as the two cases of Prop. II.12). Halley prints the catchword…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/0095.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0095.g1",
+      "labels": [
+        "sphaerica-ii-13-notes",
+        "liber-ii-prop-13-notes"
+      ]
+    },
+    "sphaerica/liber_ii/prop_13/summary": {
+      "id": "sphaerica/liber_ii/prop_13/summary",
+      "docname": "sphaerica/liber_ii/prop_13/summary",
+      "type": "section",
+      "title": "Analytical Summary: Oblique Horizons Touching a Larger Parallel & Conclusion of Book II",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/summary.html",
+      "description": "Geometric Scope: Proposition II.13 completes Book II by reversing the latitude relation of Proposition II.12: the oblique horizons touch a parallel circle larger than the tropic A\\Delta E (lower terrestrial latitude), without requiring…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_ii/prop_13/0095.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0095.g1",
+      "labels": [
+        "sphaerica-ii-13-summary",
+        "liber-ii-prop-13-summary"
+      ]
+    },
+    "sphaerica/liber_iii/index": {
+      "id": "sphaerica/liber_iii/index",
+      "docname": "sphaerica/liber_iii/index",
+      "type": "section",
+      "title": "Book III: The Transversal Theorem, Sines & Harmonic Pencils",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/",
+      "description": "The foundational quantitative treatise of spherical trigonometry: the Menelaus Transversal Theorem (Figura Catha), the Spherical Law of Sines, harmonic cross-ratio pencils, and the concurrency of spherical altitudes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/0096.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0096.g1",
+      "labels": [
+        "unit-3",
+        "unit-3-en",
+        "unit-3-la",
+        "unit-3-summary",
+        "unit-3-notes",
+        "unit-4",
+        "unit-4-en",
+        "unit-4-la",
+        "unit-4-summary",
+        "unit-4-notes",
+        "liber-iii",
+        "liber-iii-index"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_01/index": {
+      "id": "sphaerica/liber_iii/lemma_01/index",
+      "docname": "sphaerica/liber_iii/lemma_01/index",
+      "type": "section",
+      "title": "Lemma I — The Planar Menelaus Transversal Theorem",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/",
+      "description": "For through \\mathrm{A} let \\mathrm{AH} be drawn parallel to \\mathrm{BE}, meeting \\mathrm{\\Delta\\Gamma} produced at \\mathrm{H}. Now since \\mathrm{AH} is parallel to \\mathrm{EZ}, as \\mathrm{AE} is to \\mathrm{E\\Gamma}, so is \\mathrm{HZ} to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/0099.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0099.g1",
+      "labels": [
+        "liber-iii-lemmata",
+        "sphaerica-iii-lemmata",
+        "liber-iii-lemma-01",
+        "sphaerica-iii-lemma-1"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_01/la": {
+      "id": "sphaerica/liber_iii/lemma_01/la",
+      "docname": "sphaerica/liber_iii/lemma_01/la",
+      "type": "section",
+      "title": "Lemma I. (Halley 1758, p. 83)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/la.html",
+      "description": "Per Α enim ipsi ΒΕ parallela ducatur ΑΗ, occurrens ipsi ΔΓ productae in Η. Jam quoniam ΑΗ parallela est ipsi ΕΖ, erit ut ΑΕ ad ΕΓ ita ΗΖ ad ΖΓ. Sumptâ autem mediâ recta ΖΔ, ratio ΗΖ ad ΖΓ componetur ex ratione quam habet ΗΖ ad ΖΔ, & ex ea…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/0099.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0099.g1",
+      "labels": [
+        "sphaerica-iii-lemmata-la",
+        "sphaerica-iii-lemma-1-la",
+        "liber-iii-lemma-01-la"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_01/notes": {
+      "id": "sphaerica/liber_iii/lemma_01/notes",
+      "docname": "sphaerica/liber_iii/lemma_01/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Planar Transversal & Rational Trigonometry",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/notes.html",
+      "description": "In geometor.menelaus.planar_transversal (construct_menelaus_planar()), triangle A = (3, 6), B = (0, 0), C = (9, 0) is cut by transversal DF through D = (12, 0) (external on BC) and F = (2, 4) (internal on AB), meeting CA at E = (7, 2)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/menelaus-rational-trig.svg",
+      "image_alt": "Rational Trigonometry quadrance and spread invariants of Planar Menelaus",
+      "labels": [
+        "sphaerica-iii-lemmata-notes",
+        "sphaerica-iii-lemma-1-notes",
+        "liber-iii-lemma-01-notes"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_01/summary": {
+      "id": "sphaerica/liber_iii/lemma_01/summary",
+      "docname": "sphaerica/liber_iii/lemma_01/summary",
+      "type": "section",
+      "title": "Analytical Summary: Planar Menelaus Transversal Theorem",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/summary.html",
+      "description": "Deductive Function: Lemma I establishes the Planar Menelaus Transversal Theorem for a complete quadrilateral in the Euclidean plane. By drawing a single auxiliary parallel line through A (AH \\parallel BE) for division (katà diaíresin), or…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_01/0099.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0099.g1",
+      "labels": [
+        "sphaerica-iii-lemmata-summary",
+        "sphaerica-iii-lemma-1-summary",
+        "liber-iii-lemma-01-summary"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_02/index": {
+      "id": "sphaerica/liber_iii/lemma_02/index",
+      "docname": "sphaerica/liber_iii/lemma_02/index",
+      "type": "section",
+      "title": "Lemma II — The Chord-Sine Projection Lemma",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/",
+      "description": "For let there be circle \\mathrm{AB\\Gamma\\Delta}, in which let straight line \\mathrm{A\\Gamma} subtend some arc, and from center \\mathrm{\\Delta} let straight line \\mathrm{\\Delta B} be drawn in any manner meeting the subtending chord at…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/0100.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0100.g1",
+      "labels": [
+        "liber-iii-lemma-02",
+        "sphaerica-iii-lemma-2"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_02/la": {
+      "id": "sphaerica/liber_iii/lemma_02/la",
+      "docname": "sphaerica/liber_iii/lemma_02/la",
+      "type": "section",
+      "title": "Lemma II. (Halley 1758, pp. 83–84)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/la.html",
+      "description": "Sit enim circulus ΑΒΓΔ, in quo subtendat arcum aliquem recta ΑΓ, & de centro Δ ducatur utcunque recta ΔΒ occurrens subtensae in Ε, arcui vero in Β; & demittantur normales",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/0100.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0100.g1",
+      "labels": [
+        "sphaerica-iii-lemma-2-la",
+        "liber-iii-lemma-02-la"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_02/notes": {
+      "id": "sphaerica/liber_iii/lemma_02/notes",
+      "docname": "sphaerica/liber_iii/lemma_02/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Chord-Sine Equivalence & Ptolemy’s Almagest I.13",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/notes.html",
+      "description": "Halley’s Lemma II covers both the internal intersection case (proved via similar triangles \\triangle AEZ \\sim \\triangle \\Gamma EH) and the external intersection case (“si recta è centro circuli occurrat subtensae extra circulum…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/0100.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0100.g1",
+      "labels": [
+        "sphaerica-iii-lemma-2-notes",
+        "liber-iii-lemma-02-notes"
+      ]
+    },
+    "sphaerica/liber_iii/lemma_02/summary": {
+      "id": "sphaerica/liber_iii/lemma_02/summary",
+      "docname": "sphaerica/liber_iii/lemma_02/summary",
+      "type": "section",
+      "title": "Analytical Summary: Chord-Sine Projection Lemma",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/summary.html",
+      "description": "Chord-to-Sine Bridge: Lemma II translates any internal or external division of a chord A\\Gamma by a central ray \\Delta B into the exact ratio of the perpendicular sines dropped onto that ray from the arc endpoints:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/lemma_02/0100.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0100.g1",
+      "labels": [
+        "sphaerica-iii-lemma-2-summary",
+        "liber-iii-lemma-02-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_01/index": {
+      "id": "sphaerica/liber_iii/prop_01/index",
+      "docname": "sphaerica/liber_iii/prop_01/index",
+      "type": "section",
+      "title": "Proposition III.1 — The Spherical Menelaus Transversal Theorem",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/",
+      "description": "On the unit sphere S², great-circle transversal DF cuts the sides of spherical triangle A, B, C (AB, BC, CA) at D (external on BC), E, and F, satisfying:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/0096.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0096.g1",
+      "labels": [
+        "liber-iii-prop-01",
+        "sphaerica-iii-1"
+      ]
+    },
+    "sphaerica/liber_iii/prop_01/la": {
+      "id": "sphaerica/liber_iii/prop_01/la",
+      "docname": "sphaerica/liber_iii/prop_01/la",
+      "type": "section",
+      "title": "Proposition III.1 — Prop. I. Theor. (Latin, Halley 1758)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/la.html",
+      "description": "[§3.1 · Demonstratio, pp. 80–81] Ponatur punctum Β centrum esse Sphaerae, & jungantur rectae ΛΝ, ΛΜ, ΜΝ, ΕΒ, & ΘΒ occurrens subtensae ΜΛ in Δ, & ΑΒ occurrens ipsi ΝΛ in Σ, & ducta ΔΣ producatur usque dum conveniat cum recta ΜΝ producta in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/0096.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0096.g1",
+      "labels": [
+        "sphaerica-iii-1-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_01/notes": {
+      "id": "sphaerica/liber_iii/prop_01/notes",
+      "docname": "sphaerica/liber_iii/prop_01/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Exact 3D S² Verification & Radical Cancellation",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/notes.html",
+      "description": "Menelaus’s chordal proof ([§3.1], Halley p. 80) and Ptolemy’s proof (Syntaxis I.13, Heiberg pp. 74–75) both operate by intersecting rays from the sphere center O = (0, 0, 0) with a secant or tangent plane. In modern differential geometry…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/0096.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0096.g1",
+      "labels": [
+        "sphaerica-iii-1-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_01/summary": {
+      "id": "sphaerica/liber_iii/prop_01/summary",
+      "docname": "sphaerica/liber_iii/prop_01/summary",
+      "type": "section",
+      "title": "Analytical Summary: Gnomonic Reduction & the Transversal Metric",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/summary.html",
+      "description": "Given: - Unit sphere S^2 centered at B. - Two great-circle arcs NME and NA\\Lambda meeting at N. - Two transversal great-circle arcs E\\Theta A and \\Lambda\\Theta M meeting at \\Theta.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_01/0096.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0096.g1",
+      "labels": [
+        "sphaerica-iii-1-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_02/index": {
+      "id": "sphaerica/liber_iii/prop_02/index",
+      "docname": "sphaerica/liber_iii/prop_02/index",
+      "type": "section",
+      "title": "Proposition III.2 — Theorem: The Spherical Law of Sines",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} and \\triangle \\mathrm{\\Delta EZ} be two spherical triangles, and let angle \\angle \\mathrm{A} of the one be equal to angle \\angle \\mathrm{\\Delta} of the other; and let the two angles \\angle \\mathrm{\\Gamma}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/0102.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0102.g1",
+      "labels": [
+        "liber-iii-prop-02-03",
+        "sphaerica-iii-2-3",
+        "liber-iii-prop-02",
+        "sphaerica-iii-2"
+      ]
+    },
+    "sphaerica/liber_iii/prop_02/la": {
+      "id": "sphaerica/liber_iii/prop_02/la",
+      "docname": "sphaerica/liber_iii/prop_02/la",
+      "type": "section",
+      "title": "Prop. II. Theor. (Halley 1758, pp. 86–87)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/la.html",
+      "description": "Sint duo triangula Sphaerica ΑΒΓ, ΔΕΖ, sitque angulus Α unius aequalis angulo Δ alterius; duo vero anguli Γ & Ζ vel sint aequales inter se, vel simul duobus rectis aequales: dico sinum arcus ΑΒ esse ad sinum arcus ΒΓ sicut sinus arcus ΔΕ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/0102.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0102.g1",
+      "labels": [
+        "sphaerica-iii-2-3-la",
+        "sphaerica-iii-2-la",
+        "liber-iii-prop-02-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_02/notes": {
+      "id": "sphaerica/liber_iii/prop_02/notes",
+      "docname": "sphaerica/liber_iii/prop_02/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Abū Naṣr Manṣūr & Halley’s Corollaries",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/notes.html",
+      "description": "At the top of page 86 (folio 0102), immediately preceding Proposition III.2, Edmond Halley appends Coroll. 2 to the preceding transversal theorem: when \\Gamma is the pole of AB and B is the pole of A\\Gamma, angles A, E, \\Delta are right…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/0102.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0102.g1",
+      "labels": [
+        "sphaerica-iii-2-notes",
+        "sphaerica-iii-2-3-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_02/summary": {
+      "id": "sphaerica/liber_iii/prop_02/summary",
+      "docname": "sphaerica/liber_iii/prop_02/summary",
+      "type": "section",
+      "title": "Analytical Summary: The Spherical Law of Sines",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/summary.html",
+      "description": "Enunciation & Converse: Two spherical triangles \\triangle AB\\Gamma and \\triangle \\Delta EZ with \\angle A = \\angle \\Delta and \\angle \\Gamma = \\angle Z (or \\angle \\Gamma + \\angle Z = \\pi) satisfy \\sin \\widehat{AB} : \\sin \\widehat{B\\Gamma} =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_02/0102.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0102.g1",
+      "labels": [
+        "sphaerica-iii-2-summary",
+        "sphaerica-iii-2-3-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_03/index": {
+      "id": "sphaerica/liber_iii/prop_03/index",
+      "docname": "sphaerica/liber_iii/prop_03/index",
+      "type": "section",
+      "title": "Proposition III.3 — Theorem: Rule of Four Quantities & Tangents",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} and \\triangle \\mathrm{\\Delta EZ} be two spherical triangles, of which the two angles",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/0104.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0104.g1",
+      "labels": [
+        "liber-iii-prop-03",
+        "sphaerica-iii-3"
+      ]
+    },
+    "sphaerica/liber_iii/prop_03/la": {
+      "id": "sphaerica/liber_iii/prop_03/la",
+      "docname": "sphaerica/liber_iii/prop_03/la",
+      "type": "section",
+      "title": "Prop. III. Theor. (Halley 1758, pp. 87–88)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/la.html",
+      "description": "Sint duo triangula Sphaerica ΑΒΓ, ΔΕΖ, quorum duo anguli",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/0104.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0104.g1",
+      "labels": [
+        "sphaerica-iii-3-la",
+        "liber-iii-prop-03-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_03/notes": {
+      "id": "sphaerica/liber_iii/prop_03/notes",
+      "docname": "sphaerica/liber_iii/prop_03/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: The Rule of Tangents in Spherical Astronomy",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/notes.html",
+      "description": "Because ancient Greek chord geometry did not isolate the tangent function \\tan \\theta as a single primitive, Menelaus expresses \\tan \\widehat{AB} cleanly as the ratio \\sin \\widehat{AB} : \\sin \\widehat{BH}, where H is the pole of the base…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/0104.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0104.g1",
+      "labels": [
+        "sphaerica-iii-3-notes",
+        "liber-iii-prop-03-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_03/summary": {
+      "id": "sphaerica/liber_iii/prop_03/summary",
+      "docname": "sphaerica/liber_iii/prop_03/summary",
+      "type": "section",
+      "title": "Analytical Summary: Rule of Four Quantities & Spherical Tangents",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/summary.html",
+      "description": "Right-Triangle Proportion: In two right-angled spherical triangles \\triangle AB\\Gamma (right at A) and \\triangle \\Delta EZ (right at \\Delta) with equal acute angle \\angle \\Gamma = \\angle Z, using the polar complements \\widehat{BH} =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_03/0104.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0104.g1",
+      "labels": [
+        "sphaerica-iii-3-summary",
+        "liber-iii-prop-03-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_06/index": {
+      "id": "sphaerica/liber_iii/prop_06/index",
+      "docname": "sphaerica/liber_iii/prop_06/index",
+      "type": "section",
+      "title": "Proposition III.6 — Spherical Internal & External Angle Bisectors",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/",
+      "description": "[§4.1 · Internal & External Bisectors, Halley p. 91] Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, and let arc \\mathrm{B\\Delta} bisect angle \\angle \\mathrm{AB\\Gamma}: I say that \\sin \\widehat{\\mathrm{AB}} : \\sin…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/0107.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0107.g1",
+      "labels": [
+        "liber-iii-prop-06",
+        "sphaerica-iii-6"
+      ]
+    },
+    "sphaerica/liber_iii/prop_06/la": {
+      "id": "sphaerica/liber_iii/prop_06/la",
+      "docname": "sphaerica/liber_iii/prop_06/la",
+      "type": "section",
+      "title": "Proposition III.6 — De Bisectione Anguli Sphaerici (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/la.html",
+      "description": "[§4.1 · Demonstratio, p. 91] Sit triangulum Sphaericum ΑΒΓ, & secet arcus ΒΔ angulum ΑΒΓ bifariam; dico sinum arcus ΑΒ esse ad sinum arcus ΑΔ sicut sinus arcus ΒΓ ad sinum arcus ΔΓ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/0107.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0107.g1",
+      "labels": [
+        "sphaerica-iii-6-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_06/notes": {
+      "id": "sphaerica/liber_iii/prop_06/notes",
+      "docname": "sphaerica/liber_iii/prop_06/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: External Bisector Axis & Trilinear Polarity",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/notes.html",
+      "description": "The planar version of Proposition III.6 states that the internal and external bisectors of a triangle divide the sides in the ratio of the adjacent sides (Euclid Elements VI.3).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/0107.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0107.g1",
+      "labels": [
+        "sphaerica-iii-6-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_06/summary": {
+      "id": "sphaerica/liber_iii/prop_06/summary",
+      "docname": "sphaerica/liber_iii/prop_06/summary",
+      "type": "section",
+      "title": "Analytical Summary: Spherical Angle Bisectors & Harmonic Pairs",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/summary.html",
+      "description": "Internal Bisector: - In spherical triangle \\triangle AB\\Gamma, arc B\\Delta bisects \\angle AB\\Gamma. - Applying the Spherical Law of Sines (Prop. III.2) to \\triangle AB\\Delta and \\triangle \\Gamma B\\Delta gives:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_06/0107.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0107.g1",
+      "labels": [
+        "sphaerica-iii-6-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_08/index": {
+      "id": "sphaerica/liber_iii/prop_08/index",
+      "docname": "sphaerica/liber_iii/prop_08/index",
+      "type": "section",
+      "title": "Proposition III.8 — Spherical Harmonic Division & Pencils",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_08/",
+      "description": "Four great circles concurrent at vertex V cut great circles X1X4 and Y1Y4 in four-tuples (X1, X2, X3, X4) and (Y1, Y2, Y3, Y4) having identical spherical sine cross-ratio -2 (and -1 in the harmonic right-angle bisector case).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-cross-ratio-pencil.svg",
+      "image_alt": "Pencil of four great circles concurrent at V cutting two oblique transversals with invariant sine cross-ratio",
+      "labels": [
+        "liber-iii-prop-08",
+        "sphaerica-iii-8"
+      ]
+    },
+    "sphaerica/liber_iii/prop_08/la": {
+      "id": "sphaerica/liber_iii/prop_08/la",
+      "docname": "sphaerica/liber_iii/prop_08/la",
+      "type": "section",
+      "title": "Proposition III.8 — De Sectione Harmonica Sphaerica (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_08/la.html",
+      "description": "[§4.2 · Demonstratio & Conversae, pp. 93–95] Sit ΑΒΓ triangulum Sphaericum habens angulum Β rectum, & de puncto Β ducantur duo arcus ad basim, ut ΒΔ, ΒΕ, qui contineant cum arcu ΑΒ angulos aequales: dico sinum arcus ΓΕ esse ad sinum arcus…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_08/0110.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0110.g1",
+      "labels": [
+        "sphaerica-iii-8-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_08/notes": {
+      "id": "sphaerica/liber_iii/prop_08/notes",
+      "docname": "sphaerica/liber_iii/prop_08/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Pappus’s Cross-Ratio Invariance & Modern Projective Geometry",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_08/notes.html",
+      "description": "In Book VII of the Mathematical Collection (Synagoge, c. 320 CE; ed. Hultsch, 1877), Pappus of Alexandria generalized Menelaus’s harmonic division into the universal invariance of the 4-point cross-ratio under central projection.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-cross-ratio-pencil.svg",
+      "image_alt": "Pencil of four great circles concurrent at V cutting two oblique transversals with invariant sine cross-ratio",
+      "labels": [
+        "sphaerica-iii-8-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_08/summary": {
+      "id": "sphaerica/liber_iii/prop_08/summary",
+      "docname": "sphaerica/liber_iii/prop_08/summary",
+      "type": "section",
+      "title": "Analytical Summary: Spherical Harmonic Division & Projective Invariance",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_08/summary.html",
+      "description": "Direct Theorem: - Right-angled spherical triangle \\triangle AB\\Gamma (\\angle B = 90^\\circ). - Two rays B\\Delta, BE making equal angles with leg BA (\\angle AB\\Delta = \\angle ABE). - By Prop. III.6 applied to internal and external…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/spherical-cross-ratio-pencil.svg",
+      "image_alt": "Pencil of four great circles concurrent at V cutting two oblique transversals with invariant sine cross-ratio",
+      "labels": [
+        "sphaerica-iii-8-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_09/index": {
+      "id": "sphaerica/liber_iii/prop_09/index",
+      "docname": "sphaerica/liber_iii/prop_09/index",
+      "type": "section",
+      "title": "Proposition III.9 — Concurrency of Spherical Angle Bisectors",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/",
+      "description": "[§4.3 · Demonstration, Halley p. 95] In \\triangle \\mathrm{AB\\Gamma}, let the angle bisectors \\mathrm{A\\Delta} and \\mathrm{\\Gamma\\Delta} of \\angle \\mathrm{A} and \\angle \\mathrm{\\Gamma} meet at \\mathrm{\\Delta}, and join \\mathrm{B\\Delta}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/0111.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0111.g1",
+      "labels": [
+        "liber-iii-prop-09",
+        "sphaerica-iii-9"
+      ]
+    },
+    "sphaerica/liber_iii/prop_09/la": {
+      "id": "sphaerica/liber_iii/prop_09/la",
+      "docname": "sphaerica/liber_iii/prop_09/la",
+      "type": "section",
+      "title": "Proposition III.9 — De Concursu Bisectorum (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/la.html",
+      "description": "[§4.3 · Demonstratio, p. 95] Trianguli Sphaerici ΑΒΓ dividantur duo anguli qui ad Α & Γ bifariam, ductis arcubus ΑΔ, ΔΓ coeuntibus ad Δ; & jungantur puncta Β, Δ, ducto arcu ΒΔ: dico arcum ΒΔ bisecare angulum ΑΒΓ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/0111.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0111.g1",
+      "labels": [
+        "sphaerica-iii-9-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_09/notes": {
+      "id": "sphaerica/liber_iii/prop_09/notes",
+      "docname": "sphaerica/liber_iii/prop_09/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Spherical Incenter and Ceva’s Concurrency",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/notes.html",
+      "description": "Proposition III.9 proves that the three angle bisectors of a spherical triangle concur. Written around 100 CE, it is one of the earliest rigorous concurrence proofs for spherical cevians in the history of geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/0111.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0111.g1",
+      "labels": [
+        "sphaerica-iii-9-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_09/summary": {
+      "id": "sphaerica/liber_iii/prop_09/summary",
+      "docname": "sphaerica/liber_iii/prop_09/summary",
+      "type": "section",
+      "title": "Analytical Summary: Incenter Concurrency & Incircle Existence on S²",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/summary.html",
+      "description": "Given: Spherical triangle \\triangle AB\\Gamma with bisectors A\\Delta and \\Gamma\\Delta meeting at \\Delta. Arc B\\Delta E connects vertex B to opposite side A\\Gamma.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_09/0111.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0111.g1",
+      "labels": [
+        "sphaerica-iii-9-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_10/index": {
+      "id": "sphaerica/liber_iii/prop_10/index",
+      "docname": "sphaerica/liber_iii/prop_10/index",
+      "type": "section",
+      "title": "Proposition III.10 — Concurrency of Spherical Altitudes",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_10/",
+      "description": "[§4.4 · Demonstration via Triple Menelaus & Orthic Harmonic Polarity, pp. 95–97] Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, and from vertices \\mathrm{A} and \\mathrm{\\Gamma} drop perpendicular arcs \\mathrm{A\\Delta} \\perp…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/menelaus-ceva-trilinear-polar.svg",
+      "image_alt": "Complete quadrangle harmonic conjugation turning Ceva concurrence (+1) into Menelaus collinearity (-1)",
+      "labels": [
+        "liber-iii-prop-10",
+        "sphaerica-iii-10"
+      ]
+    },
+    "sphaerica/liber_iii/prop_10/la": {
+      "id": "sphaerica/liber_iii/prop_10/la",
+      "docname": "sphaerica/liber_iii/prop_10/la",
+      "type": "section",
+      "title": "Proposition III.10 — De Concursu Perpendicularium (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_10/la.html",
+      "description": "[§4.4 · Demonstratio Integra, pp. 95–97] Sit ΑΒΓ triangulum Sphaericum, & de duobus punctis angularibus Α & Γ ducantur ad latera opposita ΒΓ, ΑΒ arcus normales ΑΔ, ΓΕ, qui conveniant in puncto Ζ, & ducta ΒΖ producatur ad occursum ipsius…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_10/0112.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0112.g1",
+      "labels": [
+        "sphaerica-iii-10-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_10/notes": {
+      "id": "sphaerica/liber_iii/prop_10/notes",
+      "docname": "sphaerica/liber_iii/prop_10/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Orthocenter Concurrency & Projective Duality",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_10/notes.html",
+      "description": "In spherical_orthocenter_menelaus(), Menelaus’s three-transversal proof of Sphaerica III.10 ([§4.4], Halley pp. 95–97) is verified algebraically on S^2(\\mathbb{Q}) alongside the concise Lagrange vector-triple-product identity for altitude…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/menelaus-pascal-hexagram.svg",
+      "image_alt": "Pascal's Hexagrammum Mysticum proved via three applications of Planar Menelaus",
+      "labels": [
+        "sphaerica-iii-10-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_10/summary": {
+      "id": "sphaerica/liber_iii/prop_10/summary",
+      "docname": "sphaerica/liber_iii/prop_10/summary",
+      "type": "section",
+      "title": "Analytical Summary: The Orthic Axis & Triple Menelaus Proof",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_10/summary.html",
+      "description": "Proposition III.10 is widely regarded as one of the supreme technical summits of Hellenistic geometry:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/_static/figures/menelaus-ceva-trilinear-polar.svg",
+      "image_alt": "Complete quadrangle harmonic conjugation turning Ceva concurrence (+1) into Menelaus collinearity (-1)",
+      "labels": [
+        "sphaerica-iii-10-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_11/index": {
+      "id": "sphaerica/liber_iii/prop_11/index",
+      "docname": "sphaerica/liber_iii/prop_11/index",
+      "type": "section",
+      "title": "Proposition III.11 — Theorem: Base Arc Differences & Ratio Bounds",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, whose leg \\widehat{\\mathrm{B\\Gamma}} is greater than the remaining leg \\widehat{\\mathrm{\\Gamma A}}, yet not greater than a quadrant of a circle; and on \\mathrm{B\\Gamma} let arcs…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/0114.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0114.g1",
+      "labels": [
+        "liber-iii-prop-11-25",
+        "sphaerica-iii-11-25",
+        "liber-iii-prop-11",
+        "sphaerica-iii-11"
+      ]
+    },
+    "sphaerica/liber_iii/prop_11/la": {
+      "id": "sphaerica/liber_iii/prop_11/la",
+      "docname": "sphaerica/liber_iii/prop_11/la",
+      "type": "section",
+      "title": "Prop. XI. Theor. (Halley 1758, pp. 97–99)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/la.html",
+      "description": "Sit triangulum Sphaericum ΑΒΓ, cujus crus ΒΓ majus sit reliquo ΓΑ, sed non majus quadrante circuli; & capiantur in ΒΓ arcus ΓΔ, ΖΘ, & ducantur per terminos eorum arcus ΔΕ, ΖΗ, ΘΚ, continentes cum basi angulos aequales angulo Α: dico quod…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/0114.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0114.g1",
+      "labels": [
+        "sphaerica-iii-11-25-la",
+        "sphaerica-iii-11-la",
+        "liber-iii-prop-11-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_11/notes": {
+      "id": "sphaerica/liber_iii/prop_11/notes",
+      "docname": "sphaerica/liber_iii/prop_11/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: The Book of Cyclical Lemmas & Numbering Concordance",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/notes.html",
+      "description": "At the conclusion of Proposition III.11 (p. 98, folio 0114), Halley’s Latin text notes that the full demonstrations of the difference-ratio bounds depend upon “the first part of the Book of Cyclical Lemmas” (libri Lemmatum Cyclicorum), a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/0114.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0114.g1",
+      "labels": [
+        "sphaerica-iii-11-notes",
+        "sphaerica-iii-11-25-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_11/summary": {
+      "id": "sphaerica/liber_iii/prop_11/summary",
+      "docname": "sphaerica/liber_iii/prop_11/summary",
+      "type": "section",
+      "title": "Analytical Summary: Arc-Difference Bounds & Sine-Ratio Monotonicity",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/summary.html",
+      "description": "Shift from Triangle Centers to Monotonic Sine Bounds: After establishing the concurrency of spherical angle bisectors (Prop. III.9) and altitudes (Prop. III.10), Proposition III.11 initiates the closing astronomical section of Book III…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_11/0114.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0114.g1",
+      "labels": [
+        "sphaerica-iii-11-summary",
+        "sphaerica-iii-11-25-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_12/index": {
+      "id": "sphaerica/liber_iii/prop_12/index",
+      "docname": "sphaerica/liber_iii/prop_12/index",
+      "type": "section",
+      "title": "Proposition III.12 — Theorem: Right-Angled Triangle Side & Base Ratios",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, whose angle \\angle \\mathrm{B} is acute, and angle \\angle \\mathrm{A} right; and let side \\widehat{\\mathrm{B\\Gamma}} not be greater than a quadrant of a circle;",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/0116.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0116.g1",
+      "labels": [
+        "liber-iii-prop-12",
+        "sphaerica-iii-12"
+      ]
+    },
+    "sphaerica/liber_iii/prop_12/la": {
+      "id": "sphaerica/liber_iii/prop_12/la",
+      "docname": "sphaerica/liber_iii/prop_12/la",
+      "type": "section",
+      "title": "Prop. XII. (Halley 1758, pp. 99–101)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/la.html",
+      "description": "Sit triangulum Sphaericum ΑΒΓ, cujus angulus Β acutus, angulus vero Α rectus; nec sit latus ΒΓ majus quadrante circuli; & in latere ΒΓ sumantur duo arcus ΓΔ, ΖΘ, per quorum terminos,",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/0116.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0116.g1",
+      "labels": [
+        "sphaerica-iii-12-la",
+        "liber-iii-prop-12-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_12/notes": {
+      "id": "sphaerica/liber_iii/prop_12/notes",
+      "docname": "sphaerica/liber_iii/prop_12/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Halley’s Scholion on the Lost Treatise",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/notes.html",
+      "description": "On page 101 (folio 0117), Edmond Halley prints a sharp editorial scholion acknowledging that the Liber Propositionum Cyclicarum (Sefer ha-Temunot ha-Heqqeshiyot) cited in Props. III.11 and III.12 has left “brief and imperfect arguments”…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/0116.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0116.g1",
+      "labels": [
+        "sphaerica-iii-12-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_12/summary": {
+      "id": "sphaerica/liber_iii/prop_12/summary",
+      "docname": "sphaerica/liber_iii/prop_12/summary",
+      "type": "section",
+      "title": "Analytical Summary: Right-Ascension vs. Ecliptic-Longitude Ratios",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/summary.html",
+      "description": "Astronomical Meaning: When base \\mathrm{AB} is the celestial equator, hypotenuse \\mathrm{B\\Gamma} is the ecliptic (up to 90^\\circ), and the perpendiculars \\mathrm{\\Delta E}, \\mathrm{ZH}, \\mathrm{\\Theta K} are declination circles meeting…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_12/0116.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0116.g1",
+      "labels": [
+        "sphaerica-iii-12-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_13/index": {
+      "id": "sphaerica/liber_iii/prop_13/index",
+      "docname": "sphaerica/liber_iii/prop_13/index",
+      "type": "section",
+      "title": "Proposition III.13 — Theorem: Oblique-Ascension Differences",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, and let side \\widehat{\\mathrm{A\\Gamma}} be greater than \\widehat{\\mathrm{\\Gamma B}}, yet not greater than a quadrant of a circle; and on \\mathrm{B\\Gamma} let arcs…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/0118.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0118.g1",
+      "labels": [
+        "liber-iii-prop-13",
+        "sphaerica-iii-13"
+      ]
+    },
+    "sphaerica/liber_iii/prop_13/la": {
+      "id": "sphaerica/liber_iii/prop_13/la",
+      "docname": "sphaerica/liber_iii/prop_13/la",
+      "type": "section",
+      "title": "Prop. XIII. (Halley 1758, pp. 101–104)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/la.html",
+      "description": "Sit triangulum Sphaericum ΑΒΓ, ac sit latus ΑΓ majus quam ΓΒ, sed non majus quadrante circuli; ac capiantur in ΒΓ arcus ΓΔ, ΔΖ, à quorum terminis ducantur ad basim ΑΒ arcus continentes cum ea angulos aequales angulo ad Α iisdem relativo…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/0118.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0118.g1",
+      "labels": [
+        "sphaerica-iii-13-la",
+        "liber-iii-prop-13-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_13/notes": {
+      "id": "sphaerica/liber_iii/prop_13/notes",
+      "docname": "sphaerica/liber_iii/prop_13/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Acute/Obtuse Horizon Cases & Halley’s Scholion",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/notes.html",
+      "description": "Halley prints two horizon orientations on pp. 102–103 (corresponding to the two quadrants of the zodiac: Libra–Cancer vs. Aries–Gemini in Björnbo’s diagrams), followed on pp. 103–104 by an explanatory Scholion reconstructing the reduction…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/0118.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0118.g1",
+      "labels": [
+        "sphaerica-iii-13-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_13/summary": {
+      "id": "sphaerica/liber_iii/prop_13/summary",
+      "docname": "sphaerica/liber_iii/prop_13/summary",
+      "type": "section",
+      "title": "Analytical Summary: Oblique vs. Right Ascension Differences",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/summary.html",
+      "description": "Geometric Reduction via Prop. III.4: Given triangle \\triangle \\mathrm{AB\\Gamma} with side \\widehat{\\mathrm{A\\Gamma}} > \\widehat{\\mathrm{\\Gamma B}} (neither exceeding a quadrant), cevians \\mathrm{\\Delta E}, \\mathrm{ZH} parallel in equal…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_13/0118.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0118.g1",
+      "labels": [
+        "sphaerica-iii-13-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_14/index": {
+      "id": "sphaerica/liber_iii/prop_14/index",
+      "docname": "sphaerica/liber_iii/prop_14/index",
+      "type": "section",
+      "title": "Proposition III.14 — Theorem: General Oblique-Ascension Comparisons",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/",
+      "description": "Let \\triangle \\mathrm{AB\\Gamma} be a spherical triangle, whose side \\widehat{\\mathrm{A\\Gamma}} is greater than side \\widehat{\\mathrm{B\\Gamma}}, yet not greater than a quadrant of a circle, and from vertex \\mathrm{\\Gamma} let any arc…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/0121.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0121.g1",
+      "labels": [
+        "liber-iii-prop-14",
+        "sphaerica-iii-14"
+      ]
+    },
+    "sphaerica/liber_iii/prop_14/la": {
+      "id": "sphaerica/liber_iii/prop_14/la",
+      "docname": "sphaerica/liber_iii/prop_14/la",
+      "type": "section",
+      "title": "Prop. XIV. Theor. (Halley 1758, pp. 104–107)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/la.html",
+      "description": "Sit ΑΒΓ triangulum Sphaericum, cujus latus ΑΓ majus sit latere ΒΓ, sed non majus quadrante circuli, & à vertice Γ ducatur ad basim ΑΒ arcus quilibet ΓΔ, qui non minor sit quam ΒΓ; & in ΒΓ capiantur duo arcus ΓΕ, ΕΖ, & ducantur per eorum…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/0121.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0121.g1",
+      "labels": [
+        "sphaerica-iii-14-la",
+        "liber-iii-prop-14-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_14/notes": {
+      "id": "sphaerica/liber_iii/prop_14/notes",
+      "docname": "sphaerica/liber_iii/prop_14/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Astronomical Horizons & Fluxional Commentary",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/notes.html",
+      "description": "As Axel Anthon Björnbo explains (1902, pp. 109–111, folio bjornbo_1902_studien_menelaos:0123), Proposition III.14 compares rising-time ratios for two terrestrial latitudes (with angle \\angle \\mathrm{A} closer to the pole and \\angle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/0121.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0121.g1",
+      "labels": [
+        "sphaerica-iii-14-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_14/summary": {
+      "id": "sphaerica/liber_iii/prop_14/summary",
+      "docname": "sphaerica/liber_iii/prop_14/summary",
+      "type": "section",
+      "title": "Analytical Summary: Oblique Ascensions Across Latitudes",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/summary.html",
+      "description": "Generalization Beyond Right Triangles: While Prop. III.12 compares right ascensions against ecliptic longitudes and Prop. III.13 compares oblique ascensions against right ascensions, Proposition III.14 generalizes directly to two oblique…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_14/0121.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0121.g1",
+      "labels": [
+        "sphaerica-iii-14-summary"
+      ]
+    },
+    "sphaerica/liber_iii/prop_15/index": {
+      "id": "sphaerica/liber_iii/prop_15/index",
+      "docname": "sphaerica/liber_iii/prop_15/index",
+      "type": "section",
+      "title": "Proposition III.15 — Theorem: Final Arc-Sine & Small-Circle Bounds (Finis)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/",
+      "description": "Part I — Fundamental Rectangle of Semidiameters (p. 108). Let \\mathrm{AB}, \\mathrm{B\\Gamma} be two great circles inclined to one another, and on \\mathrm{AB} let two points \\mathrm{\\Delta}, \\mathrm{E} be taken, through which let…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/0124.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0124.g1",
+      "labels": [
+        "liber-iii-prop-15",
+        "sphaerica-iii-15"
+      ]
+    },
+    "sphaerica/liber_iii/prop_15/la": {
+      "id": "sphaerica/liber_iii/prop_15/la",
+      "docname": "sphaerica/liber_iii/prop_15/la",
+      "type": "section",
+      "title": "Prop. XV. Theor. (Halley 1758, pp. 107–112)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/la.html",
+      "description": "Sint duo circuli magni ΑΒ, ΒΓ inclinati inter se, & sumantur in ΑΒ duo puncta Δ, Ε, per quae ducantur ad arcum ΒΓ normales ΔΓ, ΕΗ: dico quod sinus arcus ΓΗ est ad sinum arcus ΕΔ, sicut rectangulum sub semidiametro sphaerae & semidiametro…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/0124.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0124.g1",
+      "labels": [
+        "sphaerica-iii-15-la",
+        "liber-iii-prop-15-la"
+      ]
+    },
+    "sphaerica/liber_iii/prop_15/notes": {
+      "id": "sphaerica/liber_iii/prop_15/notes",
+      "docname": "sphaerica/liber_iii/prop_15/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Apollonius’s Lost Treatise & Arabic III.21–25",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/notes.html",
+      "description": "On page 108 (folio 0124), Menelaus cites a lost treatise by Apollonius titled Liber הכללי (De Principiis universalibus) in connection with proving the principal proposition of Book III of Theodosius’s Sphaerica (III.11) universally. Both…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/0124.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0124.g1",
+      "labels": [
+        "sphaerica-iii-15-notes"
+      ]
+    },
+    "sphaerica/liber_iii/prop_15/summary": {
+      "id": "sphaerica/liber_iii/prop_15/summary",
+      "docname": "sphaerica/liber_iii/prop_15/summary",
+      "type": "section",
+      "title": "Analytical Summary: Exact Sine-Difference Formula & Apollonian Extremum",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/summary.html",
+      "description": "Exact Sine-to-Sine Product Ratio (Part I, p. 108): For ecliptic arc \\widehat{\\mathrm{\\Delta E}} projecting orthogonally via declination circles from pole \\mathrm{Z} onto equatorial arc \\widehat{\\mathrm{\\Gamma H}}:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/prop_15/0124.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0124.g1",
+      "labels": [
+        "sphaerica-iii-15-summary"
+      ]
+    },
+    "sphaerica/liber_iii/ptolemy_i_13/index": {
+      "id": "sphaerica/liber_iii/ptolemy_i_13/index",
+      "docname": "sphaerica/liber_iii/ptolemy_i_13/index",
+      "type": "section",
+      "title": "Ptolemy’s Almagest I.13 — The Surviving Greek Witness",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/",
+      "description": "[§3.5 · Original Translation from Heiberg’s Greek Text, pp. 68–69, 74–75]",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/0079.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0079.g1",
+      "labels": [
+        "liber-iii-ptolemy-i-13",
+        "ptolemy-syntaxis-i-13"
+      ]
+    },
+    "sphaerica/liber_iii/ptolemy_i_13/la": {
+      "id": "sphaerica/liber_iii/ptolemy_i_13/la",
+      "docname": "sphaerica/liber_iii/ptolemy_i_13/la",
+      "type": "section",
+      "title": "Cl. Ptolemaei Syntaxis Mathematica I.13 (Greek, Heiberg 1898)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/la.html",
+      "description": "[§3.5 · Heiberg 1898, pp. 68–69]",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/0079.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0079.g1",
+      "labels": [
+        "sphaerica-iii-ptolemy-i-13-la"
+      ]
+    },
+    "sphaerica/liber_iii/ptolemy_i_13/notes": {
+      "id": "sphaerica/liber_iii/ptolemy_i_13/notes",
+      "docname": "sphaerica/liber_iii/ptolemy_i_13/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: The Menelaus–Ptolemy Chronology & Witness",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/notes.html",
+      "description": "As noted by Edmond Halley (1758, p. 82) and Axel Anthon Björnbo (1902, §2):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/0079.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0079.g1",
+      "labels": [
+        "sphaerica-iii-ptolemy-i-13-notes"
+      ]
+    },
+    "sphaerica/liber_iii/ptolemy_i_13/summary": {
+      "id": "sphaerica/liber_iii/ptolemy_i_13/summary",
+      "docname": "sphaerica/liber_iii/ptolemy_i_13/summary",
+      "type": "section",
+      "title": "Analytical Summary: Ptolemy’s Chords vs. Menelaus’s Sines",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/summary.html",
+      "description": "In Almagest I.13, Ptolemy expresses the transversal theorem in terms of the chord of double the arc:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image": "https://geometor.github.io/menelaus/sphaerica/liber_iii/ptolemy_i_13/0079.g1.svg",
+      "image_alt": "Calibrated vector diagram for folio 0079.g1",
+      "labels": [
+        "sphaerica-iii-ptolemy-i-13-summary"
+      ]
+    },
+    "sphaerica/liber_iii/scholion/index": {
+      "id": "sphaerica/liber_iii/scholion/index",
+      "docname": "sphaerica/liber_iii/scholion/index",
+      "type": "section",
+      "title": "Halley’s Historical Scholion — Chords, Sines & Figura Catha",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/scholion/",
+      "description": "[§3.3 · Halley 1758, p. 82]",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Halley’s Historical Scholion — Chords, Sines & Figura Catha",
+      "labels": [
+        "liber-iii-scholion",
+        "sphaerica-iii-scholion"
+      ]
+    },
+    "sphaerica/liber_iii/scholion/la": {
+      "id": "sphaerica/liber_iii/scholion/la",
+      "docname": "sphaerica/liber_iii/scholion/la",
+      "type": "section",
+      "title": "Scholion Edm. Halleii — De Vocibus Sinus, Nekhohoth & Figura Catha (Latin)",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/scholion/la.html",
+      "description": "[§3.3 · Halley 1758, p. 82] Vocem נכחות, qua significat Hebraeus Interpres (Jacob ben Machir) subtensam dupli arcus, sive τὴν ὑπὸ τὴν διπλῆν τῆς περιφερείας apud Ptolemaeum, ubique Sinum reddimus, nostri aevi Mathematicis morem gerentes…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Scholion Edm. Halleii — De Vocibus Sinus, Nekhohoth & Figura Catha (Latin)",
+      "labels": [
+        "sphaerica-iii-scholion-la"
+      ]
+    },
+    "sphaerica/liber_iii/scholion/notes": {
+      "id": "sphaerica/liber_iii/scholion/notes",
+      "docname": "sphaerica/liber_iii/scholion/notes",
+      "type": "section",
+      "title": "Scholarly & GEOMETOR Notes: Simon Bredon and the Bodleian Manuscripts",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/scholion/notes.html",
+      "description": "Halley specifically singles out Simon Bredon (c. 1300–1372), Fellow of Merton College, Oxford, and one of the prominent Oxford Calculators:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Scholarly & GEOMETOR Notes: Simon Bredon and the Bodleian Manuscripts",
+      "labels": [
+        "sphaerica-iii-scholion-notes"
+      ]
+    },
+    "sphaerica/liber_iii/scholion/summary": {
+      "id": "sphaerica/liber_iii/scholion/summary",
+      "docname": "sphaerica/liber_iii/scholion/summary",
+      "type": "section",
+      "title": "Analytical Summary: The Philological Arc from Chord to Sine & Figura Catha",
+      "url": "https://geometor.github.io/menelaus/sphaerica/liber_iii/scholion/summary.html",
+      "description": "Greek Antiquity: Ptolemy and Menelaus operated with the chord subtending double the arc, \\operatorname{crd}(2\\theta) = 2R \\sin \\theta. All compound ratios involved ratios of chords.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Analytical Summary: The Philological Arc from Chord to Sine & Figura Catha",
+      "labels": [
+        "sphaerica-iii-scholion-summary"
+      ]
+    },
+    "sphaerica/people/abu-nasr-mansur": {
+      "id": "sphaerica/people/abu-nasr-mansur",
+      "docname": "sphaerica/people/abu-nasr-mansur",
+      "type": "person",
+      "title": "Abū Naṣr Manṣūr ibn ʿAlī ibn ʿIrāq",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/abu-nasr-mansur.html",
+      "description": "Role: Khwarazmian Geometer & Redactor of Menelaus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Abū Naṣr Manṣūr ibn ʿAlī ibn ʿIrāq",
+      "facets": {
+        "death_year": "1036",
+        "death_year_sort": 1036,
+        "death_label": "1036",
+        "lifespan": "c. 960 – 1036 CE"
+      },
+      "labels": [
+        "person-abu-nasr-mansur"
+      ]
+    },
+    "sphaerica/people/al-harawi": {
+      "id": "sphaerica/people/al-harawi",
+      "docname": "sphaerica/people/al-harawi",
+      "type": "person",
+      "title": "Ahmad ibn Abi Sa’id al-Harawī",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/al-harawi.html",
+      "description": "Role: Persian / Arabic Geometer & Redactor of Menelaus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Ahmad ibn Abi Sa’id al-Harawī",
+      "facets": {
+        "lifespan": "fl. 10th c. CE"
+      },
+      "labels": [
+        "person-al-harawi"
+      ]
+    },
+    "sphaerica/people/bjornbo": {
+      "id": "sphaerica/people/bjornbo",
+      "docname": "sphaerica/people/bjornbo",
+      "type": "person",
+      "title": "Axel Anthon Björnbo",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/bjornbo.html",
+      "description": "Role: Danish Historian of Mathematics & Philologist of Menelaus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Axel Anthon Björnbo",
+      "facets": {
+        "death_year": "1911",
+        "death_year_sort": 1911,
+        "death_label": "1911",
+        "lifespan": "1874 – 1911"
+      },
+      "labels": [
+        "person-bjornbo"
+      ]
+    },
+    "sphaerica/people/carnot": {
+      "id": "sphaerica/people/carnot",
+      "docname": "sphaerica/people/carnot",
+      "type": "person",
+      "title": "Lazare Carnot",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/carnot.html",
+      "description": "Role: French Geometer; Pioneer of Modern Projective Transversal Theory",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Lazare Carnot",
+      "facets": {
+        "death_year": "1823",
+        "death_year_sort": 1823,
+        "death_label": "1823",
+        "lifespan": "1753 – 1823"
+      },
+      "labels": [
+        "person-carnot"
+      ]
+    },
+    "sphaerica/people/ceva": {
+      "id": "sphaerica/people/ceva",
+      "docname": "sphaerica/people/ceva",
+      "type": "person",
+      "title": "Giovanni Ceva",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/ceva.html",
+      "description": "Role: Italian Geometer; Discoverer of Ceva’s Concurrency Theorem",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Giovanni Ceva",
+      "facets": {
+        "death_year": "1734",
+        "death_year_sort": 1734,
+        "death_label": "1734",
+        "lifespan": "1647 – 1734",
+        "site_url": "https://geometor.github.io/ceva/",
+        "github_url": "https://github.com/geometor/ceva"
+      },
+      "labels": [
+        "person-ceva"
+      ]
+    },
+    "sphaerica/people/costard": {
+      "id": "sphaerica/people/costard",
+      "docname": "sphaerica/people/costard",
+      "type": "person",
+      "title": "George Costard",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/costard.html",
+      "description": "Role: Oxford Orientalist, Historian of Astronomy & Author of the 1758 Preface",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "George Costard",
+      "facets": {
+        "death_year": "1782",
+        "death_year_sort": 1782,
+        "death_label": "1782",
+        "lifespan": "1710 – 1782"
+      },
+      "labels": [
+        "person-costard"
+      ]
+    },
+    "sphaerica/people/euclid": {
+      "id": "sphaerica/people/euclid",
+      "docname": "sphaerica/people/euclid",
+      "type": "person",
+      "title": "Euclid of Alexandria",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/euclid.html",
+      "description": "Role: Alexandrian Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BCE",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "sphaerica/people/gerard-of-cremona": {
+      "id": "sphaerica/people/gerard-of-cremona",
+      "docname": "sphaerica/people/gerard-of-cremona",
+      "type": "person",
+      "title": "Gerard of Cremona",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/gerard-of-cremona.html",
+      "description": "Role: Toledan Translator of Arabic Science into Latin",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Gerard of Cremona",
+      "facets": {
+        "death_year": "1187",
+        "death_year_sort": 1187,
+        "death_label": "1187",
+        "lifespan": "c. 1114 – 1187 CE"
+      },
+      "labels": [
+        "person-gerard-of-cremona"
+      ]
+    },
+    "sphaerica/people/halley": {
+      "id": "sphaerica/people/halley",
+      "docname": "sphaerica/people/halley",
+      "type": "person",
+      "title": "Edmond Halley",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/halley.html",
+      "description": "Role: Savilian Professor of Geometry at Oxford, Astronomer Royal & Critical Editor of Menelaus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Edmond Halley",
+      "facets": {
+        "death_year": "1742",
+        "death_year_sort": 1742,
+        "death_label": "1742",
+        "lifespan": "1656 – 1742"
+      },
+      "labels": [
+        "person-halley"
+      ]
+    },
+    "sphaerica/people/heiberg": {
+      "id": "sphaerica/people/heiberg",
+      "docname": "sphaerica/people/heiberg",
+      "type": "person",
+      "title": "Johan Ludvig Heiberg",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/heiberg.html",
+      "description": "Role: Danish Classical Philologist & Critical Editor of Euclid and Ptolemy",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Johan Ludvig Heiberg",
+      "facets": {
+        "death_year": "1928",
+        "death_year_sort": 1928,
+        "death_label": "1928",
+        "lifespan": "1854 – 1928"
+      },
+      "labels": [
+        "person-heiberg"
+      ]
+    },
+    "sphaerica/people/hipparchus": {
+      "id": "sphaerica/people/hipparchus",
+      "docname": "sphaerica/people/hipparchus",
+      "type": "person",
+      "title": "Hipparchus of Nicaea",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/hipparchus.html",
+      "description": "Role: Greek Astronomer & Pioneer of Chord Tables",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Hipparchus of Nicaea",
+      "facets": {
+        "death_year": "-120",
+        "death_year_sort": -120,
+        "death_label": "120 BC",
+        "lifespan": "c. 190 – c. 120 BCE"
+      },
+      "labels": [
+        "person-hipparchus"
+      ]
+    },
+    "sphaerica/people/index": {
+      "id": "sphaerica/people/index",
+      "docname": "sphaerica/people/index",
+      "type": "article",
+      "title": "People — Biographical Register of Persons",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "People — Biographical Register of Persons",
+      "labels": [
+        "persons"
+      ]
+    },
+    "sphaerica/people/ishaq-ibn-hunayn": {
+      "id": "sphaerica/people/ishaq-ibn-hunayn",
+      "docname": "sphaerica/people/ishaq-ibn-hunayn",
+      "type": "person",
+      "title": "Isḥāq ibn Ḥunayn",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/ishaq-ibn-hunayn.html",
+      "description": "Role: Baghdad Translator of Greek Mathematical Classics into Arabic",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Isḥāq ibn Ḥunayn",
+      "facets": {
+        "death_year": "910",
+        "death_year_sort": 910,
+        "death_label": "910",
+        "lifespan": "c. 830 – c. 910 CE"
+      },
+      "labels": [
+        "person-ishaq-ibn-hunayn"
+      ]
+    },
+    "sphaerica/people/jacob-ben-machir": {
+      "id": "sphaerica/people/jacob-ben-machir",
+      "docname": "sphaerica/people/jacob-ben-machir",
+      "type": "person",
+      "title": "Jacob ben Machir ibn Tibbon",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/jacob-ben-machir.html",
+      "description": "Role: Provençal Hebrew Translator & Astronomer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Jacob ben Machir ibn Tibbon",
+      "facets": {
+        "lifespan": "Prophatius Judaeus"
+      },
+      "labels": [
+        "person-jacob-ben-machir"
+      ]
+    },
+    "sphaerica/people/maurolico": {
+      "id": "sphaerica/people/maurolico",
+      "docname": "sphaerica/people/maurolico",
+      "type": "person",
+      "title": "Francesco Maurolico",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/maurolico.html",
+      "description": "Role: Sicilian Benedictine Mathematician & First Printed Editor of Menelaus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Francesco Maurolico",
+      "facets": {
+        "lifespan": "Franciscus Maurolycus"
+      },
+      "labels": [
+        "person-maurolico"
+      ]
+    },
+    "sphaerica/people/menelaus": {
+      "id": "sphaerica/people/menelaus",
+      "docname": "sphaerica/people/menelaus",
+      "type": "person",
+      "title": "Menelaus of Alexandria",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/menelaus.html",
+      "description": "Role: Alexandrian Geometer & Astronomer; Author of Sphaerica",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelaus of Alexandria",
+      "facets": {
+        "death_year": "140",
+        "death_year_sort": 140,
+        "death_label": "140",
+        "lifespan": "c. 70 – c. 140 CE",
+        "site_url": "https://geometor.github.io/menelaus/",
+        "github_url": "https://github.com/geometor/menelaus"
+      },
+      "labels": [
+        "person-menelaus"
+      ]
+    },
+    "sphaerica/people/mersenne": {
+      "id": "sphaerica/people/mersenne",
+      "docname": "sphaerica/people/mersenne",
+      "type": "person",
+      "title": "Marin Mersenne",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/mersenne.html",
+      "description": "Role: French Minim Friar & Mathematical Editor",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Marin Mersenne",
+      "facets": {
+        "death_year": "1648",
+        "death_year_sort": 1648,
+        "death_label": "1648",
+        "lifespan": "1588 – 1648"
+      },
+      "labels": [
+        "person-mersenne"
+      ]
+    },
+    "sphaerica/people/pappus": {
+      "id": "sphaerica/people/pappus",
+      "docname": "sphaerica/people/pappus",
+      "type": "person",
+      "title": "Pappus of Alexandria",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/pappus.html",
+      "description": "Role: Late Antique Alexandrian Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria",
+      "facets": {
+        "death_year": "350",
+        "death_year_sort": 350,
+        "death_label": "350",
+        "lifespan": "c. 290 – c. 350 CE",
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "sphaerica/people/poncelet": {
+      "id": "sphaerica/people/poncelet",
+      "docname": "sphaerica/people/poncelet",
+      "type": "person",
+      "title": "Jean-Victor Poncelet",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/poncelet.html",
+      "description": "Role: French Mathematician; Co-Founder of Projective Geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Jean-Victor Poncelet",
+      "facets": {
+        "death_year": "1867",
+        "death_year_sort": 1867,
+        "death_label": "1867",
+        "lifespan": "1788 – 1867"
+      },
+      "labels": [
+        "person-poncelet"
+      ]
+    },
+    "sphaerica/people/proclus": {
+      "id": "sphaerica/people/proclus",
+      "docname": "sphaerica/people/proclus",
+      "type": "person",
+      "title": "Proclus Diadochus",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/proclus.html",
+      "description": "Role: Neoplatonic Philosopher & Commentator on Euclid Book I",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Proclus Diadochus",
+      "facets": {
+        "death_year": "485",
+        "death_year_sort": 485,
+        "death_label": "485",
+        "lifespan": "412 – 485 CE",
+        "site_url": "https://geometor.github.io/proclus/",
+        "github_url": "https://github.com/geometor/proclus"
+      },
+      "labels": [
+        "person-proclus"
+      ]
+    },
+    "sphaerica/people/ptolemy": {
+      "id": "sphaerica/people/ptolemy",
+      "docname": "sphaerica/people/ptolemy",
+      "type": "person",
+      "title": "Claudius Ptolemy",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/ptolemy.html",
+      "description": "Role: Alexandrian Mathematician & Astronomer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Claudius Ptolemy",
+      "facets": {
+        "death_year": "170",
+        "death_year_sort": 170,
+        "death_label": "170",
+        "lifespan": "c. 100 – c. 170 CE",
+        "site_url": "https://geometor.github.io/ptolemy/",
+        "github_url": "https://github.com/geometor/ptolemy"
+      },
+      "labels": [
+        "person-ptolemy"
+      ]
+    },
+    "sphaerica/people/thabit-ibn-qurra": {
+      "id": "sphaerica/people/thabit-ibn-qurra",
+      "docname": "sphaerica/people/thabit-ibn-qurra",
+      "type": "person",
+      "title": "Thābit ibn Qurra",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/thabit-ibn-qurra.html",
+      "description": "Role: Harranian Mathematician, Astronomer & Translator in Baghdad",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Thābit ibn Qurra",
+      "facets": {
+        "death_year": "901",
+        "death_year_sort": 901,
+        "death_label": "901",
+        "lifespan": "836 – 901 CE"
+      },
+      "labels": [
+        "person-thabit-ibn-qurra"
+      ]
+    },
+    "sphaerica/people/theodosius": {
+      "id": "sphaerica/people/theodosius",
+      "docname": "sphaerica/people/theodosius",
+      "type": "person",
+      "title": "Theodosius of Bithynia",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/theodosius.html",
+      "description": "Role: Greek Geometer & Astronomer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Theodosius of Bithynia",
+      "facets": {
+        "death_year": "-160",
+        "death_year_sort": -160,
+        "death_label": "160 BC",
+        "lifespan": "c. 160 – c. 90 BCE"
+      },
+      "labels": [
+        "person-theodosius"
+      ]
+    },
+    "sphaerica/people/theon": {
+      "id": "sphaerica/people/theon",
+      "docname": "sphaerica/people/theon",
+      "type": "person",
+      "title": "Theon of Alexandria",
+      "url": "https://geometor.github.io/menelaus/sphaerica/people/theon.html",
+      "description": "Role: Alexandrian Mathematician & Commentator on Ptolemy",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Theon of Alexandria",
+      "facets": {
+        "death_year": "405",
+        "death_year_sort": 405,
+        "death_label": "405",
+        "lifespan": "c. 335 – c. 405 CE"
+      },
+      "labels": [
+        "person-theon"
+      ]
+    },
+    "sphaerica/title-la": {
+      "id": "sphaerica/title-la",
+      "docname": "sphaerica/title-la",
+      "type": "book_title",
+      "title": "Menelai Sphaericorum Libri III",
+      "url": "https://geometor.github.io/menelaus/sphaerica/title-la.html",
+      "subtitle": "Ex Editione Edmundi Halleii (Oxonii, 1758)",
+      "description": "Latin · English · Summary · Notes",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelai Sphaericorum Libri III",
+      "facets": {
+        "author": "Menelaus Alexandrinus"
+      },
+      "labels": [
+        "sphaerica-title-la"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/menelaus/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "about-intrinsic-spherical": "about/intrinsic-spherical-geometry",
+    "about-menelaus": "about/menelaus-of-alexandria",
+    "about-transmission": "about/transmission-history",
+    "connect": "connect",
+    "demos-index": "demos/index",
+    "menelaus-home": "index",
+    "menelaus-modules": "modules/index",
+    "source-bjornbo-1902-menelaus": "sources/bjornbo-1902-menelaus",
+    "source-halley-1758-menelaus": "sources/halley-1758-menelaus",
+    "sources": "sources/index",
+    "bibliography": "sphaerica/bibliography",
+    "cite-halley-1758": "sphaerica/bibliography",
+    "cite-costard-1758": "sphaerica/bibliography",
+    "cite-ptolemy-almagest-i-13": "sphaerica/bibliography",
+    "cite-ptolemy-almagest-vii-3": "sphaerica/bibliography",
+    "cite-bjornbo-1902": "sphaerica/bibliography",
+    "cite-maurolico-1558": "sphaerica/bibliography",
+    "cite-mersenne-1644": "sphaerica/bibliography",
+    "cite-pappus-hultsch-1877": "sphaerica/bibliography",
+    "cite-proclus-friedlein-1873": "sphaerica/bibliography",
+    "cite-theodosius-hunt-1707": "sphaerica/bibliography",
+    "cite-euclid-heath-1908": "sphaerica/bibliography",
+    "cite-heath-greek-math-1921": "sphaerica/bibliography",
+    "cite-ceva-1678": "sphaerica/bibliography",
+    "cite-carnot-1806": "sphaerica/bibliography",
+    "cite-poncelet-1822": "sphaerica/bibliography",
+    "cite-chasles-1837": "sphaerica/bibliography",
+    "cite-altshiller-court-1925": "sphaerica/bibliography",
+    "cite-wildberger-2005": "sphaerica/bibliography",
+    "concordance": "sphaerica/concordance",
+    "glossary": "sphaerica/glossary",
+    "term-triangulum-sphaericum": "sphaerica/glossary",
+    "term-circulus-magnus": "sphaerica/glossary",
+    "term-angulus-sphaericus": "sphaerica/glossary",
+    "term-polus": "sphaerica/glossary",
+    "term-excessus-sphaericus": "sphaerica/glossary",
+    "term-triangulum-polare": "sphaerica/glossary",
+    "term-subtensa-dupli-arcus": "sphaerica/glossary",
+    "term-sinus": "sphaerica/glossary",
+    "term-figura-catha": "sphaerica/glossary",
+    "term-ratio-composita": "sphaerica/glossary",
+    "term-compositio-et-divisio-rationis": "sphaerica/glossary",
+    "term-transversalis": "sphaerica/glossary",
+    "term-sectio-harmonica": "sphaerica/glossary",
+    "term-polaris-trilinearis": "sphaerica/glossary",
+    "term-quadrantia-et-extensio": "sphaerica/glossary",
+    "menelaus-index": "sphaerica/index",
+    "sphaerica-index": "sphaerica/index",
+    "liber-i-definitiones": "sphaerica/liber_i/definitiones/index",
+    "definitiones-lib-i": "sphaerica/liber_i/definitiones/index",
+    "definitiones-lib-i-la": "sphaerica/liber_i/definitiones/la",
+    "definitiones-lib-i-notes": "sphaerica/liber_i/definitiones/notes",
+    "definitiones-lib-i-summary": "sphaerica/liber_i/definitiones/summary",
+    "unit-1": "sphaerica/liber_i/index",
+    "unit-1-en": "sphaerica/liber_i/index",
+    "unit-1-la": "sphaerica/liber_i/index",
+    "unit-1-summary": "sphaerica/liber_i/index",
+    "unit-1-notes": "sphaerica/liber_i/index",
+    "liber-i": "sphaerica/liber_i/index",
+    "liber-i-index": "sphaerica/liber_i/index",
+    "liber-i-praefatio": "sphaerica/liber_i/praefatio/index",
+    "praefatio-costardi": "sphaerica/liber_i/praefatio/index",
+    "praefatio-costardi-la": "sphaerica/liber_i/praefatio/la",
+    "praefatio-costardi-notes": "sphaerica/liber_i/praefatio/notes",
+    "praefatio-costardi-summary": "sphaerica/liber_i/praefatio/summary",
+    "liber-i-prop-1": "sphaerica/liber_i/prop_01/index",
+    "sphaerica-i-1": "sphaerica/liber_i/prop_01/index",
+    "sphaerica-i-1-la": "sphaerica/liber_i/prop_01/la",
+    "sphaerica-i-1-notes": "sphaerica/liber_i/prop_01/notes",
+    "sphaerica-i-1-summary": "sphaerica/liber_i/prop_01/summary",
+    "liber-i-prop-4-5": "sphaerica/liber_i/prop_04/index",
+    "liber-i-prop-04": "sphaerica/liber_i/prop_04/index",
+    "sphaerica-i-4": "sphaerica/liber_i/prop_04/index",
+    "sphaerica-i-4-la": "sphaerica/liber_i/prop_04/la",
+    "liber-i-prop-04-la": "sphaerica/liber_i/prop_04/la",
+    "sphaerica-i-4-notes": "sphaerica/liber_i/prop_04/notes",
+    "sphaerica-i-4-5-notes": "sphaerica/liber_i/prop_04/notes",
+    "sphaerica-i-4-summary": "sphaerica/liber_i/prop_04/summary",
+    "sphaerica-i-4-5-summary": "sphaerica/liber_i/prop_04/summary",
+    "liber-i-prop-05": "sphaerica/liber_i/prop_05/index",
+    "sphaerica-i-5": "sphaerica/liber_i/prop_05/index",
+    "sphaerica-i-5-la": "sphaerica/liber_i/prop_05/la",
+    "liber-i-prop-05-la": "sphaerica/liber_i/prop_05/la",
+    "sphaerica-i-5-notes": "sphaerica/liber_i/prop_05/notes",
+    "liber-i-prop-05-notes": "sphaerica/liber_i/prop_05/notes",
+    "sphaerica-i-5-summary": "sphaerica/liber_i/prop_05/summary",
+    "liber-i-prop-05-summary": "sphaerica/liber_i/prop_05/summary",
+    "liber-i-prop-8-10": "sphaerica/liber_i/prop_08/index",
+    "liber-i-prop-08": "sphaerica/liber_i/prop_08/index",
+    "sphaerica-i-8": "sphaerica/liber_i/prop_08/index",
+    "sphaerica-i-8-la": "sphaerica/liber_i/prop_08/la",
+    "liber-i-prop-08-la": "sphaerica/liber_i/prop_08/la",
+    "sphaerica-i-8-notes": "sphaerica/liber_i/prop_08/notes",
+    "sphaerica-i-8-10-notes": "sphaerica/liber_i/prop_08/notes",
+    "sphaerica-i-8-summary": "sphaerica/liber_i/prop_08/summary",
+    "sphaerica-i-8-10-summary": "sphaerica/liber_i/prop_08/summary",
+    "liber-i-prop-09": "sphaerica/liber_i/prop_09/index",
+    "sphaerica-i-9": "sphaerica/liber_i/prop_09/index",
+    "sphaerica-i-9-la": "sphaerica/liber_i/prop_09/la",
+    "liber-i-prop-09-la": "sphaerica/liber_i/prop_09/la",
+    "sphaerica-i-9-notes": "sphaerica/liber_i/prop_09/notes",
+    "liber-i-prop-09-notes": "sphaerica/liber_i/prop_09/notes",
+    "sphaerica-i-9-summary": "sphaerica/liber_i/prop_09/summary",
+    "liber-i-prop-09-summary": "sphaerica/liber_i/prop_09/summary",
+    "liber-i-prop-10": "sphaerica/liber_i/prop_10/index",
+    "sphaerica-i-10": "sphaerica/liber_i/prop_10/index",
+    "sphaerica-i-10-la": "sphaerica/liber_i/prop_10/la",
+    "liber-i-prop-10-la": "sphaerica/liber_i/prop_10/la",
+    "sphaerica-i-10-notes": "sphaerica/liber_i/prop_10/notes",
+    "sphaerica-i-10-summary": "sphaerica/liber_i/prop_10/summary",
+    "liber-i-prop-11": "sphaerica/liber_i/prop_11/index",
+    "sphaerica-i-11": "sphaerica/liber_i/prop_11/index",
+    "sphaerica-i-11-la": "sphaerica/liber_i/prop_11/la",
+    "sphaerica-i-11-notes": "sphaerica/liber_i/prop_11/notes",
+    "sphaerica-i-11-summary": "sphaerica/liber_i/prop_11/summary",
+    "liber-i-prop-17": "sphaerica/liber_i/prop_17/index",
+    "sphaerica-i-17": "sphaerica/liber_i/prop_17/index",
+    "sphaerica-i-17-la": "sphaerica/liber_i/prop_17/la",
+    "sphaerica-i-17-notes": "sphaerica/liber_i/prop_17/notes",
+    "sphaerica-i-17-summary": "sphaerica/liber_i/prop_17/summary",
+    "unit-2": "sphaerica/liber_ii/index",
+    "unit-2-en": "sphaerica/liber_ii/index",
+    "unit-2-la": "sphaerica/liber_ii/index",
+    "unit-2-summary": "sphaerica/liber_ii/index",
+    "unit-2-notes": "sphaerica/liber_ii/index",
+    "liber-ii": "sphaerica/liber_ii/index",
+    "liber-ii-index": "sphaerica/liber_ii/index",
+    "liber-ii-prop-1": "sphaerica/liber_ii/prop_01/index",
+    "sphaerica-ii-1": "sphaerica/liber_ii/prop_01/index",
+    "sphaerica-ii-1-la": "sphaerica/liber_ii/prop_01/la",
+    "sphaerica-ii-1-notes": "sphaerica/liber_ii/prop_01/notes",
+    "sphaerica-ii-1-summary": "sphaerica/liber_ii/prop_01/summary",
+    "liber-ii-prop-10": "sphaerica/liber_ii/prop_10/index",
+    "sphaerica-ii-10": "sphaerica/liber_ii/prop_10/index",
+    "sphaerica-ii-10-la": "sphaerica/liber_ii/prop_10/la",
+    "sphaerica-ii-10-notes": "sphaerica/liber_ii/prop_10/notes",
+    "sphaerica-ii-10-summary": "sphaerica/liber_ii/prop_10/summary",
+    "liber-ii-prop-11-12": "sphaerica/liber_ii/prop_11/index",
+    "liber-ii-prop-11": "sphaerica/liber_ii/prop_11/index",
+    "sphaerica-ii-11": "sphaerica/liber_ii/prop_11/index",
+    "sphaerica-ii-11-la": "sphaerica/liber_ii/prop_11/la",
+    "liber-ii-prop-11-la": "sphaerica/liber_ii/prop_11/la",
+    "sphaerica-ii-11-notes": "sphaerica/liber_ii/prop_11/notes",
+    "liber-ii-prop-11-notes": "sphaerica/liber_ii/prop_11/notes",
+    "sphaerica-ii-11-summary": "sphaerica/liber_ii/prop_11/summary",
+    "liber-ii-prop-11-summary": "sphaerica/liber_ii/prop_11/summary",
+    "liber-ii-prop-12": "sphaerica/liber_ii/prop_12/index",
+    "sphaerica-ii-12": "sphaerica/liber_ii/prop_12/index",
+    "sphaerica-ii-11-12": "sphaerica/liber_ii/prop_12/index",
+    "sphaerica-ii-12-la": "sphaerica/liber_ii/prop_12/la",
+    "liber-ii-prop-12-la": "sphaerica/liber_ii/prop_12/la",
+    "sphaerica-ii-11-12-la": "sphaerica/liber_ii/prop_12/la",
+    "sphaerica-ii-12-notes": "sphaerica/liber_ii/prop_12/notes",
+    "sphaerica-ii-11-12-notes": "sphaerica/liber_ii/prop_12/notes",
+    "sphaerica-ii-12-summary": "sphaerica/liber_ii/prop_12/summary",
+    "sphaerica-ii-11-12-summary": "sphaerica/liber_ii/prop_12/summary",
+    "liber-ii-prop-13": "sphaerica/liber_ii/prop_13/index",
+    "sphaerica-ii-13": "sphaerica/liber_ii/prop_13/index",
+    "sphaerica-ii-13-la": "sphaerica/liber_ii/prop_13/la",
+    "liber-ii-prop-13-la": "sphaerica/liber_ii/prop_13/la",
+    "sphaerica-ii-13-notes": "sphaerica/liber_ii/prop_13/notes",
+    "liber-ii-prop-13-notes": "sphaerica/liber_ii/prop_13/notes",
+    "sphaerica-ii-13-summary": "sphaerica/liber_ii/prop_13/summary",
+    "liber-ii-prop-13-summary": "sphaerica/liber_ii/prop_13/summary",
+    "unit-3": "sphaerica/liber_iii/index",
+    "unit-3-en": "sphaerica/liber_iii/index",
+    "unit-3-la": "sphaerica/liber_iii/index",
+    "unit-3-summary": "sphaerica/liber_iii/index",
+    "unit-3-notes": "sphaerica/liber_iii/index",
+    "unit-4": "sphaerica/liber_iii/index",
+    "unit-4-en": "sphaerica/liber_iii/index",
+    "unit-4-la": "sphaerica/liber_iii/index",
+    "unit-4-summary": "sphaerica/liber_iii/index",
+    "unit-4-notes": "sphaerica/liber_iii/index",
+    "liber-iii": "sphaerica/liber_iii/index",
+    "liber-iii-index": "sphaerica/liber_iii/index",
+    "liber-iii-lemmata": "sphaerica/liber_iii/lemma_01/index",
+    "sphaerica-iii-lemmata": "sphaerica/liber_iii/lemma_01/index",
+    "liber-iii-lemma-01": "sphaerica/liber_iii/lemma_01/index",
+    "sphaerica-iii-lemma-1": "sphaerica/liber_iii/lemma_01/index",
+    "sphaerica-iii-lemmata-la": "sphaerica/liber_iii/lemma_01/la",
+    "sphaerica-iii-lemma-1-la": "sphaerica/liber_iii/lemma_01/la",
+    "liber-iii-lemma-01-la": "sphaerica/liber_iii/lemma_01/la",
+    "sphaerica-iii-lemmata-notes": "sphaerica/liber_iii/lemma_01/notes",
+    "sphaerica-iii-lemma-1-notes": "sphaerica/liber_iii/lemma_01/notes",
+    "liber-iii-lemma-01-notes": "sphaerica/liber_iii/lemma_01/notes",
+    "sphaerica-iii-lemmata-summary": "sphaerica/liber_iii/lemma_01/summary",
+    "sphaerica-iii-lemma-1-summary": "sphaerica/liber_iii/lemma_01/summary",
+    "liber-iii-lemma-01-summary": "sphaerica/liber_iii/lemma_01/summary",
+    "liber-iii-lemma-02": "sphaerica/liber_iii/lemma_02/index",
+    "sphaerica-iii-lemma-2": "sphaerica/liber_iii/lemma_02/index",
+    "sphaerica-iii-lemma-2-la": "sphaerica/liber_iii/lemma_02/la",
+    "liber-iii-lemma-02-la": "sphaerica/liber_iii/lemma_02/la",
+    "sphaerica-iii-lemma-2-notes": "sphaerica/liber_iii/lemma_02/notes",
+    "liber-iii-lemma-02-notes": "sphaerica/liber_iii/lemma_02/notes",
+    "sphaerica-iii-lemma-2-summary": "sphaerica/liber_iii/lemma_02/summary",
+    "liber-iii-lemma-02-summary": "sphaerica/liber_iii/lemma_02/summary",
+    "liber-iii-prop-01": "sphaerica/liber_iii/prop_01/index",
+    "sphaerica-iii-1": "sphaerica/liber_iii/prop_01/index",
+    "sphaerica-iii-1-la": "sphaerica/liber_iii/prop_01/la",
+    "sphaerica-iii-1-notes": "sphaerica/liber_iii/prop_01/notes",
+    "sphaerica-iii-1-summary": "sphaerica/liber_iii/prop_01/summary",
+    "liber-iii-prop-02-03": "sphaerica/liber_iii/prop_02/index",
+    "sphaerica-iii-2-3": "sphaerica/liber_iii/prop_02/index",
+    "liber-iii-prop-02": "sphaerica/liber_iii/prop_02/index",
+    "sphaerica-iii-2": "sphaerica/liber_iii/prop_02/index",
+    "sphaerica-iii-2-3-la": "sphaerica/liber_iii/prop_02/la",
+    "sphaerica-iii-2-la": "sphaerica/liber_iii/prop_02/la",
+    "liber-iii-prop-02-la": "sphaerica/liber_iii/prop_02/la",
+    "sphaerica-iii-2-notes": "sphaerica/liber_iii/prop_02/notes",
+    "sphaerica-iii-2-3-notes": "sphaerica/liber_iii/prop_02/notes",
+    "sphaerica-iii-2-summary": "sphaerica/liber_iii/prop_02/summary",
+    "sphaerica-iii-2-3-summary": "sphaerica/liber_iii/prop_02/summary",
+    "liber-iii-prop-03": "sphaerica/liber_iii/prop_03/index",
+    "sphaerica-iii-3": "sphaerica/liber_iii/prop_03/index",
+    "sphaerica-iii-3-la": "sphaerica/liber_iii/prop_03/la",
+    "liber-iii-prop-03-la": "sphaerica/liber_iii/prop_03/la",
+    "sphaerica-iii-3-notes": "sphaerica/liber_iii/prop_03/notes",
+    "liber-iii-prop-03-notes": "sphaerica/liber_iii/prop_03/notes",
+    "sphaerica-iii-3-summary": "sphaerica/liber_iii/prop_03/summary",
+    "liber-iii-prop-03-summary": "sphaerica/liber_iii/prop_03/summary",
+    "liber-iii-prop-06": "sphaerica/liber_iii/prop_06/index",
+    "sphaerica-iii-6": "sphaerica/liber_iii/prop_06/index",
+    "sphaerica-iii-6-la": "sphaerica/liber_iii/prop_06/la",
+    "sphaerica-iii-6-notes": "sphaerica/liber_iii/prop_06/notes",
+    "sphaerica-iii-6-summary": "sphaerica/liber_iii/prop_06/summary",
+    "liber-iii-prop-08": "sphaerica/liber_iii/prop_08/index",
+    "sphaerica-iii-8": "sphaerica/liber_iii/prop_08/index",
+    "sphaerica-iii-8-la": "sphaerica/liber_iii/prop_08/la",
+    "sphaerica-iii-8-notes": "sphaerica/liber_iii/prop_08/notes",
+    "sphaerica-iii-8-summary": "sphaerica/liber_iii/prop_08/summary",
+    "liber-iii-prop-09": "sphaerica/liber_iii/prop_09/index",
+    "sphaerica-iii-9": "sphaerica/liber_iii/prop_09/index",
+    "sphaerica-iii-9-la": "sphaerica/liber_iii/prop_09/la",
+    "sphaerica-iii-9-notes": "sphaerica/liber_iii/prop_09/notes",
+    "sphaerica-iii-9-summary": "sphaerica/liber_iii/prop_09/summary",
+    "liber-iii-prop-10": "sphaerica/liber_iii/prop_10/index",
+    "sphaerica-iii-10": "sphaerica/liber_iii/prop_10/index",
+    "sphaerica-iii-10-la": "sphaerica/liber_iii/prop_10/la",
+    "sphaerica-iii-10-notes": "sphaerica/liber_iii/prop_10/notes",
+    "sphaerica-iii-10-summary": "sphaerica/liber_iii/prop_10/summary",
+    "liber-iii-prop-11-25": "sphaerica/liber_iii/prop_11/index",
+    "sphaerica-iii-11-25": "sphaerica/liber_iii/prop_11/index",
+    "liber-iii-prop-11": "sphaerica/liber_iii/prop_11/index",
+    "sphaerica-iii-11": "sphaerica/liber_iii/prop_11/index",
+    "sphaerica-iii-11-25-la": "sphaerica/liber_iii/prop_11/la",
+    "sphaerica-iii-11-la": "sphaerica/liber_iii/prop_11/la",
+    "liber-iii-prop-11-la": "sphaerica/liber_iii/prop_11/la",
+    "sphaerica-iii-11-notes": "sphaerica/liber_iii/prop_11/notes",
+    "sphaerica-iii-11-25-notes": "sphaerica/liber_iii/prop_11/notes",
+    "sphaerica-iii-11-summary": "sphaerica/liber_iii/prop_11/summary",
+    "sphaerica-iii-11-25-summary": "sphaerica/liber_iii/prop_11/summary",
+    "liber-iii-prop-12": "sphaerica/liber_iii/prop_12/index",
+    "sphaerica-iii-12": "sphaerica/liber_iii/prop_12/index",
+    "sphaerica-iii-12-la": "sphaerica/liber_iii/prop_12/la",
+    "liber-iii-prop-12-la": "sphaerica/liber_iii/prop_12/la",
+    "sphaerica-iii-12-notes": "sphaerica/liber_iii/prop_12/notes",
+    "sphaerica-iii-12-summary": "sphaerica/liber_iii/prop_12/summary",
+    "liber-iii-prop-13": "sphaerica/liber_iii/prop_13/index",
+    "sphaerica-iii-13": "sphaerica/liber_iii/prop_13/index",
+    "sphaerica-iii-13-la": "sphaerica/liber_iii/prop_13/la",
+    "liber-iii-prop-13-la": "sphaerica/liber_iii/prop_13/la",
+    "sphaerica-iii-13-notes": "sphaerica/liber_iii/prop_13/notes",
+    "sphaerica-iii-13-summary": "sphaerica/liber_iii/prop_13/summary",
+    "liber-iii-prop-14": "sphaerica/liber_iii/prop_14/index",
+    "sphaerica-iii-14": "sphaerica/liber_iii/prop_14/index",
+    "sphaerica-iii-14-la": "sphaerica/liber_iii/prop_14/la",
+    "liber-iii-prop-14-la": "sphaerica/liber_iii/prop_14/la",
+    "sphaerica-iii-14-notes": "sphaerica/liber_iii/prop_14/notes",
+    "sphaerica-iii-14-summary": "sphaerica/liber_iii/prop_14/summary",
+    "liber-iii-prop-15": "sphaerica/liber_iii/prop_15/index",
+    "sphaerica-iii-15": "sphaerica/liber_iii/prop_15/index",
+    "sphaerica-iii-15-la": "sphaerica/liber_iii/prop_15/la",
+    "liber-iii-prop-15-la": "sphaerica/liber_iii/prop_15/la",
+    "sphaerica-iii-15-notes": "sphaerica/liber_iii/prop_15/notes",
+    "sphaerica-iii-15-summary": "sphaerica/liber_iii/prop_15/summary",
+    "liber-iii-ptolemy-i-13": "sphaerica/liber_iii/ptolemy_i_13/index",
+    "ptolemy-syntaxis-i-13": "sphaerica/liber_iii/ptolemy_i_13/index",
+    "sphaerica-iii-ptolemy-i-13-la": "sphaerica/liber_iii/ptolemy_i_13/la",
+    "sphaerica-iii-ptolemy-i-13-notes": "sphaerica/liber_iii/ptolemy_i_13/notes",
+    "sphaerica-iii-ptolemy-i-13-summary": "sphaerica/liber_iii/ptolemy_i_13/summary",
+    "liber-iii-scholion": "sphaerica/liber_iii/scholion/index",
+    "sphaerica-iii-scholion": "sphaerica/liber_iii/scholion/index",
+    "sphaerica-iii-scholion-la": "sphaerica/liber_iii/scholion/la",
+    "sphaerica-iii-scholion-notes": "sphaerica/liber_iii/scholion/notes",
+    "sphaerica-iii-scholion-summary": "sphaerica/liber_iii/scholion/summary",
+    "person-abu-nasr-mansur": "sphaerica/people/abu-nasr-mansur",
+    "person-al-harawi": "sphaerica/people/al-harawi",
+    "person-bjornbo": "sphaerica/people/bjornbo",
+    "person-carnot": "sphaerica/people/carnot",
+    "person-ceva": "sphaerica/people/ceva",
+    "person-costard": "sphaerica/people/costard",
+    "person-euclid": "sphaerica/people/euclid",
+    "person-gerard-of-cremona": "sphaerica/people/gerard-of-cremona",
+    "person-halley": "sphaerica/people/halley",
+    "person-heiberg": "sphaerica/people/heiberg",
+    "person-hipparchus": "sphaerica/people/hipparchus",
+    "persons": "sphaerica/people/index",
+    "person-ishaq-ibn-hunayn": "sphaerica/people/ishaq-ibn-hunayn",
+    "person-jacob-ben-machir": "sphaerica/people/jacob-ben-machir",
+    "person-maurolico": "sphaerica/people/maurolico",
+    "person-menelaus": "sphaerica/people/menelaus",
+    "person-mersenne": "sphaerica/people/mersenne",
+    "person-pappus": "sphaerica/people/pappus",
+    "person-poncelet": "sphaerica/people/poncelet",
+    "person-proclus": "sphaerica/people/proclus",
+    "person-ptolemy": "sphaerica/people/ptolemy",
+    "person-thabit-ibn-qurra": "sphaerica/people/thabit-ibn-qurra",
+    "person-theodosius": "sphaerica/people/theodosius",
+    "person-theon": "sphaerica/people/theon",
+    "sphaerica-title-la": "sphaerica/title-la",
+    "usage": "usage/index"
+  }
+}
