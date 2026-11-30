@@ -56,7 +56,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <sphaerica/people/index>` — Profiles of Menelaus, Ptolemy, Abū Naṣr Manṣūr, Edmond Halley, Axel Björnbo, and J. L. Heiberg
-      * :doc:`Bibliography <sphaerica/bibliography>` — Manuscript traditions, 1758 Oxford Latin edition, and modern critical studies
+      * :doc:`Bibliography </bibliography/index>` — Manuscript traditions, 1758 Oxford Latin edition, and modern critical studies
       * :doc:`Concordance <sphaerica/concordance>` — Halley (1758) ↔ Björnbo / Abū Naṣr proposition numbering cross-walk
 
    .. container:: home-col
@@ -73,9 +73,10 @@ Reference & Project
 
    sphaerica/index
    sphaerica/people/index
-   sphaerica/bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance

@@ -92,7 +92,6 @@ Scholarly Apparatus
    :caption: Scholarly Apparatus
 
    concordance
-   bibliography
    people/index
    glossary
 
