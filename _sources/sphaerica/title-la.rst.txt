@@ -56,7 +56,7 @@ Liber III: De Regula Sex Quantitatum et Sinuum
 Apparatus Criticus
 ------------------
 
-* :doc:`concordance`
-* :doc:`bibliography`
+* :doc:`/concordance/index`
+* :doc:`/bibliography/index`
 * :doc:`people/index`
 * :doc:`glossary`

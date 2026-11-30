@@ -1,0 +1,20 @@
+:type: reference
+:year: 1647
+:edition_year: 1734
+:card_ref: ceva:de_lineis_rectis/index
+:kinds: Subsequent Lineage
+:citation_key: ceva_1678
+:description: Ceva, Giovanni (1647) — De lineis rectis se invicem secantibus statica constructio (ceva-1678) Author / Editor: Ceva, Giovanni (1647 – 1734) Edition / Locus: Mediolani (Milan): Ex Typographia Ludovici Montiae…
+
+.. _cite-ceva-1678:
+
+Ceva 1678
+=========
+
+**Ceva, Giovanni** (1647) — *De lineis rectis se invicem secantibus statica constructio (ceva-1678)*
+
+Author / Editor: Ceva, Giovanni (1647 – 1734) Edition / Locus: Mediolani (Milan): Ex Typographia Ludovici Montiae, 1678 (PD)
+
+.. citation-formats::
+
+.. backlinks::

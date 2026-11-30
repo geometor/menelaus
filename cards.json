@@ -229,31 +229,371 @@
       "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/altshiller-court-1925": {
+      "id": "concordance/altshiller-court-1925",
+      "docname": "concordance/altshiller-court-1925",
+      "type": "reference",
+      "title": "Altshiller Court 1925",
+      "url": "https://geometor.github.io/menelaus/concordance/altshiller-court-1925.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Altshiller-Court, Nathan (1881) — College Geometry (Ch. VI: Transversals; Ch. X: Harmonic Section) (altshiller-court-1925) Author / Editor: Altshiller-Court, Nathan (1881 – 1968) Edition / Locus: Richmond…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Altshiller Court 1925",
+      "facets": {
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881",
+        "edition_year": "1968",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1925"
+      },
+      "labels": [
+        "cite-altshiller-court-1925"
+      ]
+    },
+    "concordance/bjornbo-1902": {
+      "id": "concordance/bjornbo-1902",
+      "docname": "concordance/bjornbo-1902",
+      "type": "reference",
+      "title": "Bjornbo 1902",
+      "url": "https://geometor.github.io/menelaus/concordance/bjornbo-1902.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Björnbo, Axel Anthon (1874) — Studien über Menelaos’ Sphärik. Beiträge zur Geschichte der Sphärik und Trigonometrie der Griechen (bjornbo-1902) Author / Editor: Björnbo, Axel Anthon (1874 – 1911) Edition /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Bjornbo 1902",
+      "facets": {
+        "year": "1874",
+        "year_sort": 1874,
+        "year_display": "1874",
+        "edition_year": "1911",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "bjornbo_1902"
+      },
+      "labels": [
+        "cite-bjornbo-1902"
+      ]
+    },
+    "concordance/carnot-1806": {
+      "id": "concordance/carnot-1806",
+      "docname": "concordance/carnot-1806",
+      "type": "reference",
+      "title": "Carnot 1806",
+      "url": "https://geometor.github.io/menelaus/concordance/carnot-1806.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Carnot, Lazare (1753) — Essai sur la théorie des transversales (carnot-1806) Author / Editor: Carnot, Lazare (1753 – 1823) Edition / Locus: Paris: Courcier, 1806 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Carnot 1806",
+      "facets": {
+        "year": "1753",
+        "year_sort": 1753,
+        "year_display": "1753",
+        "edition_year": "1823",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "carnot_1806"
+      },
+      "labels": [
+        "cite-carnot-1806"
+      ]
+    },
+    "concordance/ceva-1678": {
+      "id": "concordance/ceva-1678",
+      "docname": "concordance/ceva-1678",
+      "type": "reference",
+      "title": "Ceva 1678",
+      "url": "https://geometor.github.io/menelaus/concordance/ceva-1678.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Ceva, Giovanni (1647) — De lineis rectis se invicem secantibus statica constructio (ceva-1678) Author / Editor: Ceva, Giovanni (1647 – 1734) Edition / Locus: Mediolani (Milan): Ex Typographia Ludovici Montiae…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Ceva 1678",
+      "facets": {
+        "year": "1647",
+        "year_sort": 1647,
+        "year_display": "1647",
+        "edition_year": "1734",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "cite-ceva-1678"
+      ]
+    },
+    "concordance/chasles-1837": {
+      "id": "concordance/chasles-1837",
+      "docname": "concordance/chasles-1837",
+      "type": "reference",
+      "title": "Chasles 1837",
+      "url": "https://geometor.github.io/menelaus/concordance/chasles-1837.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Chasles, Michel (1793) — Aperçu historique sur l’origine et le développement des méthodes en géométrie (chasles-1837) Author / Editor: Chasles, Michel (1793 – 1880) Edition / Locus: Bruxelles: M. Hayez, 1837 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Chasles 1837",
+      "facets": {
+        "year": "1793",
+        "year_sort": 1793,
+        "year_display": "1793",
+        "edition_year": "1880",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "chasles_1837"
+      },
+      "labels": [
+        "cite-chasles-1837"
+      ]
+    },
+    "concordance/costard-1758": {
+      "id": "concordance/costard-1758",
+      "docname": "concordance/costard-1758",
+      "type": "reference",
+      "title": "Costard 1758",
+      "url": "https://geometor.github.io/menelaus/concordance/costard-1758.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Costard, George (1710) — Praefatio ‘Benevolo Lectori’ in Menelai Sphaericorum Libri III (costard-1758) Author / Editor: Costard, George (1710 – 1782) Edition / Locus: Oxford, 1758, pp. [i]–[viii] (scans 9–16; PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Costard 1758",
+      "facets": {
+        "year": "1710",
+        "year_sort": 1710,
+        "year_display": "1710",
+        "edition_year": "1782",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "costard_1758"
+      },
+      "labels": [
+        "cite-costard-1758"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/menelaus/concordance.html",
+      "url": "https://geometor.github.io/menelaus/concordance/",
       "kicker": "GEOMETOR • menelaus",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following menelaus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "menelaus-concordance",
-        "cite-costard-1758",
-        "cite-ptolemy-almagest-i-13",
-        "cite-bjornbo-1902",
-        "cite-maurolico-1558",
-        "cite-mersenne-1644",
-        "cite-pappus-hultsch-1877",
-        "cite-proclus-friedlein-1873",
-        "cite-ceva-1678",
-        "cite-carnot-1806",
-        "cite-poncelet-1822",
-        "cite-chasles-1837",
-        "cite-altshiller-court-1925",
+        "menelaus-concordance"
+      ]
+    },
+    "concordance/maurolico-1558": {
+      "id": "concordance/maurolico-1558",
+      "docname": "concordance/maurolico-1558",
+      "type": "reference",
+      "title": "Maurolico 1558",
+      "url": "https://geometor.github.io/menelaus/concordance/maurolico-1558.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Maurolico, Francesco (1494) — Theodosii Sphaericorum Elementorum Libri III… Menelai Sphaericorum Lib. III (maurolico-1558) Author / Editor: Maurolico, Francesco (1494 – 1575) Edition / Locus: Messanae…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Maurolico 1558",
+      "facets": {
+        "year": "1494",
+        "year_sort": 1494,
+        "year_display": "1494",
+        "edition_year": "1575",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "maurolico_1558"
+      },
+      "labels": [
+        "cite-maurolico-1558"
+      ]
+    },
+    "concordance/mersenne-1644": {
+      "id": "concordance/mersenne-1644",
+      "docname": "concordance/mersenne-1644",
+      "type": "reference",
+      "title": "Mersenne 1644",
+      "url": "https://geometor.github.io/menelaus/concordance/mersenne-1644.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Mersenne, Marin (1588) — Universae Geometriae Mixtaeque Mathematicae Synopsis (Milei Sphaericorum Libri III) (mersenne-1644) Author / Editor: Mersenne, Marin (1588 – 1648) Edition / Locus: Parisiis: Antonius…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Mersenne 1644",
+      "facets": {
+        "year": "1588",
+        "year_sort": 1588,
+        "year_display": "1588",
+        "edition_year": "1648",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "mersenne_1644"
+      },
+      "labels": [
+        "cite-mersenne-1644"
+      ]
+    },
+    "concordance/pappus-hultsch-1877": {
+      "id": "concordance/pappus-hultsch-1877",
+      "docname": "concordance/pappus-hultsch-1877",
+      "type": "reference",
+      "title": "Pappus Hultsch 1877",
+      "url": "https://geometor.github.io/menelaus/concordance/pappus-hultsch-1877.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Pappus of Alexandria; Friedrich Hultsch (ed.) (ca. 340 CE) — Pappi Alexandrini Collectionis quae supersunt, Lib. VI & VII (pappus-hultsch-1877) Author / Editor: Pappus of Alexandria; Friedrich Hultsch (ed.)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Pappus Hultsch 1877",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1877",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pappus_hultsch_1877"
+      },
+      "labels": [
+        "cite-pappus-hultsch-1877"
+      ]
+    },
+    "concordance/poncelet-1822": {
+      "id": "concordance/poncelet-1822",
+      "docname": "concordance/poncelet-1822",
+      "type": "reference",
+      "title": "Poncelet 1822",
+      "url": "https://geometor.github.io/menelaus/concordance/poncelet-1822.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Poncelet, Jean-Victor (1788) — Traité des propriétés projectives des figures (poncelet-1822) Author / Editor: Poncelet, Jean-Victor (1788 – 1867) Edition / Locus: Paris: Bachelier, 1822 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Poncelet 1822",
+      "facets": {
+        "year": "1788",
+        "year_sort": 1788,
+        "year_display": "1788",
+        "edition_year": "1867",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "poncelet_1822"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "concordance/proclus-friedlein-1873": {
+      "id": "concordance/proclus-friedlein-1873",
+      "docname": "concordance/proclus-friedlein-1873",
+      "type": "reference",
+      "title": "Proclus Friedlein 1873",
+      "url": "https://geometor.github.io/menelaus/concordance/proclus-friedlein-1873.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Proclus Diadochus; Gottfried Friedlein (ed.) (ca. 450 CE) — In Primum Euclidis Elementorum Librum Commentarii (proclus-friedlein-1873) Author / Editor: Proclus Diadochus; Gottfried Friedlein (ed.) Edition /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Proclus Friedlein 1873",
+      "facets": {
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1873",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "proclus_friedlein_1873"
+      },
+      "labels": [
+        "cite-proclus-friedlein-1873"
+      ]
+    },
+    "concordance/ptolemy-almagest-i-13": {
+      "id": "concordance/ptolemy-almagest-i-13",
+      "docname": "concordance/ptolemy-almagest-i-13",
+      "type": "reference",
+      "title": "Ptolemy Almagest I 13",
+      "url": "https://geometor.github.io/menelaus/concordance/ptolemy-almagest-i-13.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Claudius Ptolemy; J. L. Heiberg (ed.) (ca. 150 CE) — Syntaxis Mathematica (Almagest), Book I, Ch. 13: Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις (ptolemy-almagest-i-13) Author / Editor: Claudius Ptolemy; J. L.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Ptolemy Almagest I 13",
+      "facets": {
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE",
+        "edition_year": "1898",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "ptolemy_almagest_i_13"
+      },
+      "labels": [
+        "cite-ptolemy-almagest-i-13"
+      ]
+    },
+    "concordance/wildberger-2005": {
+      "id": "concordance/wildberger-2005",
+      "docname": "concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Wildberger 2005",
+      "url": "https://geometor.github.io/menelaus/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Wildberger, Norman J. (2005) — Divine Proportions: Rational Trigonometry to Universal Geometry (wildberger-2005) Author / Editor: Wildberger, Norman J. Edition / Locus: Sydney: Wild Egg, 2005 (cf.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Wildberger 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
         "cite-wildberger-2005"
       ]
     },
@@ -452,6 +792,9 @@
           "German"
         ]
       },
+      "bib": {
+        "citation_key": "bjornbo_1902_menelaus"
+      },
       "labels": [
         "source-bjornbo-1902-menelaus"
       ]
@@ -477,6 +820,9 @@
         "languages": [
           "Latin"
         ]
+      },
+      "bib": {
+        "citation_key": "halley_1758_menelaus"
       },
       "labels": [
         "source-halley-1758-menelaus"
@@ -4007,20 +4353,20 @@
     "bibliography": "bibliography/index",
     "cite-ptolemy-almagest-vii-3": "bibliography/ptolemy-almagest-vii-3",
     "cite-theodosius-hunt-1707": "bibliography/theodosius-hunt-1707",
-    "menelaus-concordance": "concordance",
-    "cite-costard-1758": "concordance",
-    "cite-ptolemy-almagest-i-13": "concordance",
-    "cite-bjornbo-1902": "concordance",
-    "cite-maurolico-1558": "concordance",
-    "cite-mersenne-1644": "concordance",
-    "cite-pappus-hultsch-1877": "concordance",
-    "cite-proclus-friedlein-1873": "concordance",
-    "cite-ceva-1678": "concordance",
-    "cite-carnot-1806": "concordance",
-    "cite-poncelet-1822": "concordance",
-    "cite-chasles-1837": "concordance",
-    "cite-altshiller-court-1925": "concordance",
-    "cite-wildberger-2005": "concordance",
+    "cite-altshiller-court-1925": "concordance/altshiller-court-1925",
+    "cite-bjornbo-1902": "concordance/bjornbo-1902",
+    "cite-carnot-1806": "concordance/carnot-1806",
+    "cite-ceva-1678": "concordance/ceva-1678",
+    "cite-chasles-1837": "concordance/chasles-1837",
+    "cite-costard-1758": "concordance/costard-1758",
+    "menelaus-concordance": "concordance/index",
+    "cite-maurolico-1558": "concordance/maurolico-1558",
+    "cite-mersenne-1644": "concordance/mersenne-1644",
+    "cite-pappus-hultsch-1877": "concordance/pappus-hultsch-1877",
+    "cite-poncelet-1822": "concordance/poncelet-1822",
+    "cite-proclus-friedlein-1873": "concordance/proclus-friedlein-1873",
+    "cite-ptolemy-almagest-i-13": "concordance/ptolemy-almagest-i-13",
+    "cite-wildberger-2005": "concordance/wildberger-2005",
     "connect": "connect",
     "demos-index": "demos/index",
     "menelaus-home": "index",

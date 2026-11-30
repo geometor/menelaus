@@ -11,7 +11,8 @@
 A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus (heath-greek-math-1921)
 ===============================================================================================
 
-* **Author / Editor**: Heath, Sir Thomas Little (1861 – 1940)
+**Author / Editor**: Heath, Sir Thomas Little (1861 – 1940)
+
 * **Edition / Locus**: Oxford: Clarendon Press, 1921, pp. 260–273 (PD)
 
 .. citation-formats::
