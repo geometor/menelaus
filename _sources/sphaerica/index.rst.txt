@@ -17,6 +17,9 @@
 :folio: halley_1758_menelai_sphaericorum:0007
 :tracks: English: index | Latin: title-la
 :excerpt: Menelaus of Alexandria's foundational treatise on spherical geometry, introducing intrinsic spherical triangles, the Menelaus transversal theorem, and harmonic cross-ratios.
+:kicker: Three-Witness Critical Edition · 1758 / 1898 / 1902 · Books I–III · 31 Atomic Sections
+:description: Reconstructed across four synchronized tracks (English · Latin · Summary · Notes) and 1,044 linked primary-source folios from Edmond Halley's 1758 Oxford Latin edition, Axel Björnbo's 1902 study…
+:card_image: _static/figures/spherical-menelaus-3d.svg
 
 .. _menelaus-index:
 .. _sphaerica-index:

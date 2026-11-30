@@ -19,26 +19,9 @@ Menelaus of Alexandria
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/spherical-menelaus-3d.svg
-         :alt: Menelaus's Spherical Theorem (Rule of Six Quantities) on a great-circle triangle
-         :target: sphaerica/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Three-Witness Critical Edition · 1758 / 1898 / 1902 · Books I–III · 31 Atomic Sections
-
-      **Sphaerica (Spherical Geometry)** — Reconstructed across **four synchronized tracks** (*English · Latin · Summary · Notes*) and **1,044 linked primary-source folios** from Edmond Halley's 1758 Oxford Latin edition, Axel Björnbo's 1902 study of Abū Naṣr Manṣūr's Arabic witness, and J. L. Heiberg's 1898 Greek text of Ptolemy's *Almagest* I.13.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Sphaerica → <sphaerica/index>`
-         * :doc:`Book I: Spherical Triangles → <sphaerica/liber_i/index>`
-         * :doc:`Book III, Prop. 1 (Menelaus's Theorem) → <sphaerica/liber_iii/prop_01/index>`
-         * :doc:`Book III, Prop. 3 (Cross-Ratio) → <sphaerica/liber_iii/prop_03/index>`
+.. card:: sphaerica/index
+   :layout: hero
+   :highlights: Book I: Spherical Triangles <sphaerica/liber_i/index>, Book III · Prop. 1 (Menelaus's Theorem) <sphaerica/liber_iii/prop_01/index>, Book III · Prop. 3 (Cross-Ratio) <sphaerica/liber_iii/prop_03/index>
 
 Key Features
 ------------
