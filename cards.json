@@ -72,6 +72,151 @@
         "about-transmission"
       ]
     },
+    "bibliography/euclid-heath-1908": {
+      "id": "bibliography/euclid-heath-1908",
+      "docname": "bibliography/euclid-heath-1908",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements (euclid-heath-1908)",
+      "url": "https://geometor.github.io/menelaus/bibliography/euclid-heath-1908.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Author / Editor: Euclid of Alexandria; Thomas Little Heath (tr. & comm.) Edition / Locus: Cambridge University Press, 3 vols., 1908 / 2nd ed. 1926 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements (euclid-heath-1908)",
+      "facets": {
+        "author": "Euclid of Alexandria; Thomas Little Heath (tr. & comm.)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_heath_1908"
+      },
+      "labels": [
+        "cite-euclid-heath-1908"
+      ]
+    },
+    "bibliography/halley-1758": {
+      "id": "bibliography/halley-1758",
+      "docname": "bibliography/halley-1758",
+      "type": "reference",
+      "title": "Menelai Sphaericorum Libri III (halley-1758)",
+      "url": "https://geometor.github.io/menelaus/bibliography/halley-1758.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Author / Editor: Menelaus of Alexandria; Edmond Halley (ed.); George Costard (pref.) Edition / Locus: Oxonii (Oxford): Sumptibus Academicis, 1758 (pp. [i]–[viii], 1–112; PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Menelai Sphaericorum Libri III (halley-1758)",
+      "facets": {
+        "author": "Menelaus of Alexandria; Edmond Halley (ed.); George Costard (pref.)",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "edition_year": "1758"
+      },
+      "bib": {
+        "citation_key": "halley_1758"
+      },
+      "labels": [
+        "cite-halley-1758"
+      ]
+    },
+    "bibliography/heath-greek-math-1921": {
+      "id": "bibliography/heath-greek-math-1921",
+      "docname": "bibliography/heath-greek-math-1921",
+      "type": "reference",
+      "title": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus (heath-greek-math-1921)",
+      "url": "https://geometor.github.io/menelaus/bibliography/heath-greek-math-1921.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Author / Editor: Heath, Sir Thomas Little (1861 – 1940) Edition / Locus: Oxford: Clarendon Press, 1921, pp. 260–273 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus (heath-greek-math-1921)",
+      "facets": {
+        "author": "Heath, Sir Thomas Little",
+        "year": "-270",
+        "year_sort": -270,
+        "year_label": "ca. 270 BCE",
+        "year_display": "ca. 270 BCE",
+        "edition_year": "1921"
+      },
+      "bib": {
+        "citation_key": "heath_greek_math_1921"
+      },
+      "labels": [
+        "cite-heath-greek-math-1921"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/menelaus/bibliography/",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Works cited and referenced inside the original treatises (through 140).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/ptolemy-almagest-vii-3": {
+      "id": "bibliography/ptolemy-almagest-vii-3",
+      "docname": "bibliography/ptolemy-almagest-vii-3",
+      "type": "reference",
+      "title": "Syntaxis Mathematica (Almagest), Book VII, Ch. 3 (Menelaus’s 98 CE Observations at Rome) (ptolemy-almagest-vii-3)",
+      "url": "https://geometor.github.io/menelaus/bibliography/ptolemy-almagest-vii-3.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Author / Editor: Claudius Ptolemy; J. L. Heiberg (ed.) Edition / Locus: Vol. I, Pars II, Leipzig: Teubner, 1903, pp. 25–30 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Syntaxis Mathematica (Almagest), Book VII, Ch. 3 (Menelaus’s 98 CE Observations at Rome) (ptolemy-almagest-vii-3)",
+      "facets": {
+        "author": "Claudius Ptolemy; J. L. Heiberg (ed.)",
+        "year": "98",
+        "year_sort": 98,
+        "year_label": "ca. 98 CE",
+        "year_display": "ca. 98 CE",
+        "edition_year": "1903"
+      },
+      "bib": {
+        "citation_key": "ptolemy_almagest_vii_3"
+      },
+      "labels": [
+        "cite-ptolemy-almagest-vii-3"
+      ]
+    },
+    "bibliography/theodosius-hunt-1707": {
+      "id": "bibliography/theodosius-hunt-1707",
+      "docname": "bibliography/theodosius-hunt-1707",
+      "type": "reference",
+      "title": "Θεοδοσίου Σφαιρικῶν Βιβλία Γ’ — Theodosii Sphaericorum Libri Tres (theodosius-hunt-1707)",
+      "url": "https://geometor.github.io/menelaus/bibliography/theodosius-hunt-1707.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Author / Editor: Theodosius of Bithynia; Joseph Hunt (ed.) Edition / Locus: Oxoniae: E Theatro Sheldoniano, 1707 (PD)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Θεοδοσίου Σφαιρικῶν Βιβλία Γ’ — Theodosii Sphaericorum Libri Tres (theodosius-hunt-1707)",
+      "facets": {
+        "author": "Theodosius of Bithynia; Joseph Hunt (ed.)",
+        "year": "-100",
+        "year_sort": -100,
+        "year_label": "ca. 100 BCE",
+        "year_display": "ca. 100 BCE",
+        "edition_year": "1707"
+      },
+      "bib": {
+        "citation_key": "theodosius_hunt_1707"
+      },
+      "labels": [
+        "cite-theodosius-hunt-1707"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -83,6 +228,34 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
       "image_alt": "Changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/menelaus/concordance.html",
+      "kicker": "GEOMETOR • menelaus",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following menelaus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "menelaus-concordance",
+        "cite-costard-1758",
+        "cite-ptolemy-almagest-i-13",
+        "cite-bjornbo-1902",
+        "cite-maurolico-1558",
+        "cite-mersenne-1644",
+        "cite-pappus-hultsch-1877",
+        "cite-proclus-friedlein-1873",
+        "cite-ceva-1678",
+        "cite-carnot-1806",
+        "cite-poncelet-1822",
+        "cite-chasles-1837",
+        "cite-altshiller-court-1925",
+        "cite-wildberger-2005"
+      ]
     },
     "connect": {
       "id": "connect",
@@ -321,39 +494,6 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
-      ]
-    },
-    "sphaerica/bibliography": {
-      "id": "sphaerica/bibliography",
-      "docname": "sphaerica/bibliography",
-      "type": "article",
-      "title": "Bibliography — Systematic Public-Domain Bibliography",
-      "url": "https://geometor.github.io/menelaus/sphaerica/bibliography.html",
-      "kicker": "GEOMETOR • menelaus",
-      "description": "This registry catalogues all 18 primary editions and foundational treatises cited across geometor-menelaus. Every inline :cite: tag resolves directly to its #cite-<slug> anchor below and displays hover metadata automatically. All primary…",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
-      "image_alt": "Bibliography — Systematic Public-Domain Bibliography",
-      "labels": [
-        "bibliography",
-        "cite-halley-1758",
-        "cite-costard-1758",
-        "cite-ptolemy-almagest-i-13",
-        "cite-ptolemy-almagest-vii-3",
-        "cite-bjornbo-1902",
-        "cite-maurolico-1558",
-        "cite-mersenne-1644",
-        "cite-pappus-hultsch-1877",
-        "cite-proclus-friedlein-1873",
-        "cite-theodosius-hunt-1707",
-        "cite-euclid-heath-1908",
-        "cite-heath-greek-math-1921",
-        "cite-ceva-1678",
-        "cite-carnot-1806",
-        "cite-poncelet-1822",
-        "cite-chasles-1837",
-        "cite-altshiller-court-1925",
-        "cite-wildberger-2005"
       ]
     },
     "sphaerica/concordance": {
@@ -3861,6 +4001,26 @@
     "about-intrinsic-spherical": "about/intrinsic-spherical-geometry",
     "about-menelaus": "about/menelaus-of-alexandria",
     "about-transmission": "about/transmission-history",
+    "cite-euclid-heath-1908": "bibliography/euclid-heath-1908",
+    "cite-halley-1758": "bibliography/halley-1758",
+    "cite-heath-greek-math-1921": "bibliography/heath-greek-math-1921",
+    "bibliography": "bibliography/index",
+    "cite-ptolemy-almagest-vii-3": "bibliography/ptolemy-almagest-vii-3",
+    "cite-theodosius-hunt-1707": "bibliography/theodosius-hunt-1707",
+    "menelaus-concordance": "concordance",
+    "cite-costard-1758": "concordance",
+    "cite-ptolemy-almagest-i-13": "concordance",
+    "cite-bjornbo-1902": "concordance",
+    "cite-maurolico-1558": "concordance",
+    "cite-mersenne-1644": "concordance",
+    "cite-pappus-hultsch-1877": "concordance",
+    "cite-proclus-friedlein-1873": "concordance",
+    "cite-ceva-1678": "concordance",
+    "cite-carnot-1806": "concordance",
+    "cite-poncelet-1822": "concordance",
+    "cite-chasles-1837": "concordance",
+    "cite-altshiller-court-1925": "concordance",
+    "cite-wildberger-2005": "concordance",
     "connect": "connect",
     "demos-index": "demos/index",
     "menelaus-home": "index",
@@ -3868,25 +4028,6 @@
     "source-bjornbo-1902-menelaus": "sources/bjornbo-1902-menelaus",
     "source-halley-1758-menelaus": "sources/halley-1758-menelaus",
     "sources": "sources/index",
-    "bibliography": "sphaerica/bibliography",
-    "cite-halley-1758": "sphaerica/bibliography",
-    "cite-costard-1758": "sphaerica/bibliography",
-    "cite-ptolemy-almagest-i-13": "sphaerica/bibliography",
-    "cite-ptolemy-almagest-vii-3": "sphaerica/bibliography",
-    "cite-bjornbo-1902": "sphaerica/bibliography",
-    "cite-maurolico-1558": "sphaerica/bibliography",
-    "cite-mersenne-1644": "sphaerica/bibliography",
-    "cite-pappus-hultsch-1877": "sphaerica/bibliography",
-    "cite-proclus-friedlein-1873": "sphaerica/bibliography",
-    "cite-theodosius-hunt-1707": "sphaerica/bibliography",
-    "cite-euclid-heath-1908": "sphaerica/bibliography",
-    "cite-heath-greek-math-1921": "sphaerica/bibliography",
-    "cite-ceva-1678": "sphaerica/bibliography",
-    "cite-carnot-1806": "sphaerica/bibliography",
-    "cite-poncelet-1822": "sphaerica/bibliography",
-    "cite-chasles-1837": "sphaerica/bibliography",
-    "cite-altshiller-court-1925": "sphaerica/bibliography",
-    "cite-wildberger-2005": "sphaerica/bibliography",
     "concordance": "sphaerica/concordance",
     "glossary": "sphaerica/glossary",
     "term-triangulum-sphaericum": "sphaerica/glossary",
