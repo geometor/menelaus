@@ -11,7 +11,8 @@
 Θεοδοσίου Σφαιρικῶν Βιβλία Γ' — Theodosii Sphaericorum Libri Tres (theodosius-hunt-1707)
 ========================================================================================
 
-* **Author / Editor**: Theodosius of Bithynia; Joseph Hunt (ed.)
+**Author / Editor**: Theodosius of Bithynia; Joseph Hunt (ed.)
+
 * **Edition / Locus**: Oxoniae: E Theatro Sheldoniano, 1707 (PD)
 
 .. citation-formats::

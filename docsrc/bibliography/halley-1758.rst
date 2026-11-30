@@ -11,7 +11,8 @@
 Menelai Sphaericorum Libri III (halley-1758)
 ============================================
 
-* **Author / Editor**: Menelaus of Alexandria; Edmond Halley (ed.); George Costard (pref.)
+**Author / Editor**: Menelaus of Alexandria; Edmond Halley (ed.); George Costard (pref.)
+
 * **Edition / Locus**: Oxonii (Oxford): Sumptibus Academicis, 1758 (pp. [i]–[viii], 1–112; PD)
 
 .. citation-formats::

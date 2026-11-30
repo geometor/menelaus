@@ -12,7 +12,8 @@
 Syntaxis Mathematica (Almagest), Book VII, Ch. 3 (Menelaus's 98 CE Observations at Rome) (ptolemy-almagest-vii-3)
 =================================================================================================================
 
-* **Author / Editor**: Claudius Ptolemy; J. L. Heiberg (ed.)
+**Author / Editor**: Claudius Ptolemy; J. L. Heiberg (ed.)
+
 * **Edition / Locus**: Vol. I, Pars II, Leipzig: Teubner, 1903, pp. 25–30 (PD)
 
 .. citation-formats::

@@ -12,7 +12,8 @@
 The Thirteen Books of Euclid's Elements (euclid-heath-1908)
 ===========================================================
 
-* **Author / Editor**: Euclid of Alexandria; Thomas Little Heath (tr. & comm.)
+**Author / Editor**: Euclid of Alexandria; Thomas Little Heath (tr. & comm.)
+
 * **Edition / Locus**: Cambridge University Press, 3 vols., 1908 / 2nd ed. 1926 (PD)
 
 .. citation-formats::

@@ -79,4 +79,4 @@ Reference & Project
    demos/index
    log/index
    modules/index
-   concordance
+   concordance/index
