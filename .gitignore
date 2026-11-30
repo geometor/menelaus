@@ -41,3 +41,4 @@ resources/**/scans/*.png
 resources/**/scans/*.jpg
 resources/**/scans/*.tif
 scratch/
+docsrc/_static/social/*.png.sha
