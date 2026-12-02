@@ -835,7 +835,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/menelaus/sources/",
       "kicker": "GEOMETOR • menelaus",
-      "description_source": "empty",
+      "description": "Spherics is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/menelaus/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
