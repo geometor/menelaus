@@ -3,7 +3,9 @@
 :canonical_id: Ptolemy I.13
 :breadcrumb_title: Ptolemy Almagest I.13
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
+:folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Claudius Ptolemy's Almagest I.13 (Heiberg 1898 Greek text): the oldest surviving Greek demonstration of planar and spherical Menelaus in chords of double arcs.
 
 .. _liber-iii-ptolemy-i-13:
 .. _ptolemy-syntaxis-i-13:
@@ -13,32 +15,17 @@ Ptolemy's Almagest I.13 — The Surviving Greek Witness
 
 .. rubric:: *Claudius Ptolemy, Syntaxis Mathematica Lib. I Cap. 13 (ed. J. L. Heiberg, 1898, pp. 68–75)*
 
-.. folio:: ptolemy_1898_syntaxis_vol1_pt1:0078
-   :page: 68
-
 .. picture:: 0079.g1.svg
    :alt: Calibrated vector diagram for folio 0079.g1
-
-.. picture:: 0079.g1.png
-   :alt: Archival scan of folio 0079.g1
 
 .. picture:: 0080.g1.svg
    :alt: Calibrated vector diagram for folio 0080.g1
 
-.. picture:: 0080.g1.png
-   :alt: Archival scan of folio 0080.g1
-
 .. picture:: 0080.g2.svg
    :alt: Calibrated vector diagram for folio 0080.g2
 
-.. picture:: 0080.g2.png
-   :alt: Archival scan of folio 0080.g2
-
 .. picture:: 0081.g1.svg
    :alt: Calibrated vector diagram for folio 0081.g1
-
-.. picture:: 0081.g1.png
-   :alt: Archival scan of folio 0081.g1
 
 Preliminaries to Spherical Proofs (pp. 68–75)
 ---------------------------------------------
@@ -61,24 +48,11 @@ The Planar Transversal Lemma (Heiberg pp. 68–69)
 The Spherical Theorem (Heiberg pp. 74–75)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: ptolemy_1898_syntaxis_vol1_pt1:0084
-   :page: 74
-
 .. picture:: 0085.g1.svg
    :alt: Calibrated vector diagram for folio 0085.g1
-
-.. picture:: 0085.g1.png
-   :alt: Archival scan of folio 0085.g1
 
 .. epigraph::
 
    *"These lemmas having been premised, let arcs of great circles be described upon a spherical surface such that two arcs* :math:`\mathrm{BE}` *and* :math:`\mathrm{\Gamma\Delta}` *drawn across two arcs* :math:`\mathrm{AB}` *and* :math:`\mathrm{A\Gamma}` *cut one another at point* :math:`\mathrm{Z}`; *and let each of them be less than a semicircle: and let the same be understood in all configurations.*
 
    *I say then that the ratio of the* :term:`chord subtending double the arc <subtensa-dupli-arcus>` :math:`\mathrm{\Gamma E}` *to the chord subtending double the arc* :math:`\mathrm{EA}` *is compounded of the ratio of the chord of double* :math:`\mathrm{\Gamma Z}` *to the chord of double* :math:`\mathrm{Z\Delta}`, *and the ratio of the chord of double* :math:`\mathrm{\Delta B}` *to the chord of double* :math:`\mathrm{BA}`."
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

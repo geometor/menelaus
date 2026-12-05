@@ -1,0 +1,100 @@
+geometor.menelaus.assemble
+==========================
+
+.. py:module:: geometor.menelaus.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Menelaus's *Sphaerica*.
+
+   Compiles 100% of the Book Codex reading tracks under ``docsrc/sphaerica/`` directly from
+   archival folio transcriptions and curated edition sources under ``resources/`` on every
+   ``publish assemble`` invocation:
+
+   - ``halley_1758_menelai_sphaericorum`` (129 archival scans, Oxford 1758 Latin witness):
+     Book Root and Liber I–III ``.. collection::`` containers, universal container summaries,
+     Latin title page, and 30 atomic Book Codex sections compiled from ``folios/<NNNN>.rst``
+     with mid-folio ``.. unit-break::`` splitting, split-enunciation healing, cross-folio
+     hyphenation/paragraph de-pagination, calibrated ``.euclid-graphic`` SVG sync, and
+     zero-table archival provenance colophons.
+   - ``ptolemy_1898_syntaxis_vol1_pt1`` (562 archival scans, Heiberg 1898 Greek witness):
+     Almagest Book I, Ch. 13 (folios ``0078``–``0086``, pp. 68–76) compiled into
+     ``docsrc/sphaerica/liber_iii/ptolemy_i_13/`` alongside its 5 calibrated vector diagrams.
+   - ``bjornbo_1902_studien_menelaos`` (353 archival scans, Teubner 1902 German apparatus):
+     Secondary scholarly monograph audited for 100% scan classification and provenance integrity.
+
+   Usage::
+
+       python -m geometor.menelaus.assemble --check
+       python -m geometor.menelaus.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.menelaus.assemble.BOOK_DOCSRC
+   geometor.menelaus.assemble.EDITIONS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.menelaus.assemble.default_repo_root
+   geometor.menelaus.assemble.collect_edition_folios
+   geometor.menelaus.assemble.compile_unit_witness_rst
+   geometor.menelaus.assemble.assemble_edition
+   geometor.menelaus.assemble.assemble_all
+   geometor.menelaus.assemble.assemble_book
+   geometor.menelaus.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'sphaerica'
+
+
+.. py:data:: EDITIONS
+   :type:  dict[str, dict[str, Any]]
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/menelaus`` repository.
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path, edition_slug: str) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load all transcribed folios for ``edition_slug`` grouped by canonical unit ID.
+
+
+.. py:function:: compile_unit_witness_rst(unit_spec: dict[str, Any], folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, edition_slug: str) -> str
+
+   Compile a de-paginated primary witness track (``la.rst``) from ordered ``FolioRecord`` objects.
+
+
+.. py:function:: assemble_edition(edition_slug: str, *, repo_root: pathlib.Path | str | None = None, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Audit ``resources/<edition_slug>/`` and deterministically assemble its Book Codex tracks.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble and audit all three primary/apparatus witness editions in ``geometor/menelaus``.
+
+
+.. py:function:: assemble_book(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble the complete *Sphaerica* Book Codex across all witness editions.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.menelaus.assemble``.
+
+

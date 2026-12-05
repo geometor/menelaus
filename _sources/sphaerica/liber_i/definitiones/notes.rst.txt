@@ -3,6 +3,7 @@
 :canonical_id: I.Def
 :breadcrumb_title: Definitiones I–VI (Notes)
 :folio: halley_1758_menelai_sphaericorum:0017
+:folios: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _definitiones-lib-i-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: Intrinsic Sphere Representation
 ===========================================================
 
 .. rubric:: *Exact Vector Representation on the Unit Sphere S^2 in geometor.model*
-
-.. folio:: halley_1758_menelai_sphaericorum:0017
-   :page: 1
 
 1. Great Circles as Planes Through the Origin
 ---------------------------------------------
@@ -38,3 +36,13 @@ In :class:`~geometor.menelaus.spherical.SphericalTriangle`, three vertices :math
 1. They do not all lie on a single great circle: :math:`\det(\mathbf{A}, \mathbf{B}, \mathbf{C}) \neq 0`.
 2. All pairwise arc lengths are minor: :math:`\mathbf{A}\cdot\mathbf{B} > -1`, :math:`\mathbf{B}\cdot\mathbf{C} > -1`, :math:`\mathbf{C}\cdot\mathbf{A} > -1`.
 3. The three points lie within an open hemisphere: :math:`1 + \mathbf{A}\cdot\mathbf{B} + \mathbf{B}\cdot\mathbf{C} + \mathbf{C}\cdot\mathbf{A} > 0`.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folio ``0017`` (p. 1) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_i/definitiones>`_.
+
+.. END_FOLIO_PROVENANCE

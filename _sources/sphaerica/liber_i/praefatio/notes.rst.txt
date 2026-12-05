@@ -3,6 +3,7 @@
 :canonical_id: Praefatio
 :breadcrumb_title: Praefatio (Notes)
 :folio: halley_1758_menelai_sphaericorum:0009
+:folios: halley_1758_menelai_sphaericorum:0009, halley_1758_menelai_sphaericorum:0010, halley_1758_menelai_sphaericorum:0011, halley_1758_menelai_sphaericorum:0012, halley_1758_menelai_sphaericorum:0013, halley_1758_menelai_sphaericorum:0014, halley_1758_menelai_sphaericorum:0015, halley_1758_menelai_sphaericorum:0016
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _praefatio-costardi-notes:
@@ -11,9 +12,6 @@ Scholarly Notes: Manuscript Stemma & Philological Witnesses
 ===========================================================
 
 .. rubric:: *Textual Witnesses, Chronological Witnesses & Apparatus*
-
-.. folio:: halley_1758_menelai_sphaericorum:0009
-   :page: [i]
 
 1. Historical Witness to Menelaus's Life & Observations
 -------------------------------------------------------
@@ -39,3 +37,13 @@ These observations establish Menelaus's active floruit in Rome around 98 CE, app
   - :person:`Francesco Maurolico <maurolico>` (Messina, 1558).
   - :person:`Edmond Halley <halley>` & :person:`George Costard <costard>` (Oxford, 1758).
   - :person:`Axel Anthon Björnbo <bjornbo>` (*Studien über Menelaos' Sphärik*, Leipzig, 1902).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0009``–``0016`` (pp. [i]–[viii]) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_i/praefatio>`_.
+
+.. END_FOLIO_PROVENANCE

@@ -3,6 +3,7 @@
 :canonical_id: III.2
 :breadcrumb_title: Proposition III.2 (Latin)
 :folio: halley_1758_menelai_sphaericorum:0102
+:folios: halley_1758_menelai_sphaericorum:0102, halley_1758_menelai_sphaericorum:0103
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-2-3-la:
@@ -14,14 +15,8 @@ Prop. II. Theor. (*Halley 1758, pp. 86–87*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. II. Theor. (Halley 1758, pp. 86–87)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0102
-   :page: 86
-
 .. picture:: 0102.g1.svg
    :alt: Calibrated vector diagram for folio 0102.g1
-
-.. picture:: 0102.g1.png
-   :alt: Archival scan of folio 0102.g1
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 86*)
 
@@ -29,12 +24,7 @@ Prop. II. Theor. (*Halley 1758, pp. 86–87*)
 
 Sint duo triangula Sphaerica ``ΑΒΓ``, ``ΔΕΖ``, sitque angulus ``Α`` unius aequalis angulo ``Δ`` alterius; duo vero anguli ``Γ`` & ``Ζ`` vel sint aequales inter se, vel simul duobus rectis aequales: dico sinum arcus ``ΑΒ`` esse ad sinum arcus ``ΒΓ`` sicut sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``.
 
-Producatur arcus ``ΑΓ`` ad ``Η``, & ``ΒΑ`` ad ``Θ``, & fiat arcus ``ΑΗ`` aequalis arcui ``ΔΖ``, & angulus ``ΑΗΘ`` angulo ``ΕΖΔ``; & compleatur figura, productis arcubus ``ΓΒ``, ``ΘΗ`` ad occursum in ``Κ``: erit igitur arcus ``ΑΘ`` aequalis arcui ``ΔΕ``, uti ``ΘΗ`` arcui ``ΕΖ``. Quoniam vero anguli ``ΒΓΑ``, ``ΑΗΘ``, vel sunt aequales, vel simul sump-
-
-.. folio:: halley_1758_menelai_sphaericorum:0103
-   :page: 87
-
-ti duobus rectis aequales, erunt arcus ``ΓΚ``, ``ΚΗ`` vel simul semicirculo aequales, vel aequales inter se; ac proinde Sinus arcus ``ΓΚ`` Sinui arcus ``ΚΗ`` aequalis. Sed, per Figuram Propositionis praecedentis, ratio sinus arcus ``ΓΚ`` ad sinum arcus ``ΒΓ`` componitur ex ratione sinus arcus ``ΚΗ`` ad sinum arcus ``ΗΘ`` & ratione sinus arcus ``ΘΑ`` ad sinum arcus ``ΑΒ``: deletis autem aequalibus sinubus arcuum ``ΓΚ``, ``ΚΗ``, erit sinus arcus ``ΗΘ`` ad sinum arcus ``ΒΓ`` sicut sinus arcus ``ΑΘ`` ad sinum arcus ``ΑΒ``, κὰτ ἐναλλάξ. Verum arcus ``ΗΘ`` aequalis est arcui ``ΕΖ``, uti ``ΑΘ`` arcui ``ΔΕ``: erit igitur ut sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΓ`` ita sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``. **Q. E. D.**
+Producatur arcus ``ΑΓ`` ad ``Η``, & ``ΒΑ`` ad ``Θ``, & fiat arcus ``ΑΗ`` aequalis arcui ``ΔΖ``, & angulus ``ΑΗΘ`` angulo ``ΕΖΔ``; & compleatur figura, productis arcubus ``ΓΒ``, ``ΘΗ`` ad occursum in ``Κ``: erit igitur arcus ``ΑΘ`` aequalis arcui ``ΔΕ``, uti ``ΘΗ`` arcui ``ΕΖ``. Quoniam vero anguli ``ΒΓΑ``, ``ΑΗΘ``, vel sunt aequales, vel simul sumpti duobus rectis aequales, erunt arcus ``ΓΚ``, ``ΚΗ`` vel simul semicirculo aequales, vel aequales inter se; ac proinde Sinus arcus ``ΓΚ`` Sinui arcus ``ΚΗ`` aequalis. Sed, per Figuram Propositionis praecedentis, ratio sinus arcus ``ΓΚ`` ad sinum arcus ``ΒΓ`` componitur ex ratione sinus arcus ``ΚΗ`` ad sinum arcus ``ΗΘ`` & ratione sinus arcus ``ΘΑ`` ad sinum arcus ``ΑΒ``: deletis autem aequalibus sinubus arcuum ``ΓΚ``, ``ΚΗ``, erit sinus arcus ``ΗΘ`` ad sinum arcus ``ΒΓ`` sicut sinus arcus ``ΑΘ`` ad sinum arcus ``ΑΒ``, κὰτ ἐναλλάξ. Verum arcus ``ΗΘ`` aequalis est arcui ``ΕΖ``, uti ``ΑΘ`` arcui ``ΔΕ``: erit igitur ut sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΓ`` ita sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``. **Q. E. D.**
 
 Porro si ponamus angulos ``Α``, ``Δ`` esse aequales, ac sit ut sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΓ`` ita sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``: dico angulos ``Γ``, ``Ζ`` vel aequales esse, vel simul sumptos duobus rectis aequales.
 

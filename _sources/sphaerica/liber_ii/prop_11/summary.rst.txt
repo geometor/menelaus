@@ -3,6 +3,7 @@
 :canonical_id: II.11
 :breadcrumb_title: Proposition II.11 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0092
+:folios: halley_1758_menelai_sphaericorum:0092, halley_1758_menelai_sphaericorum:0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-ii-11-summary:
@@ -12,9 +13,6 @@ Analytical Summary: Polar Interception Symmetry
 ===============================================
 
 .. rubric:: *Deductive Decomposition of Proposition II.11 (Halley 1758, pp. 76–77)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0092
-   :page: 76
 
 1. **Core Principle**:
    Great circles passing through the pole of either of two intersecting great circles project congruent intervals from equal arcs symmetrically situated about their common node :math:`\Gamma`.

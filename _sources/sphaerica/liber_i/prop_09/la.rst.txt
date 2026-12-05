@@ -3,6 +3,7 @@
 :canonical_id: I.9
 :breadcrumb_title: Proposition I.9 (Latin)
 :folio: halley_1758_menelai_sphaericorum:0025
+:folios: halley_1758_menelai_sphaericorum:0025
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-9-la:
@@ -13,14 +14,8 @@ Prop. IX. Theor. (*Halley 1758, p. 9*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. IX. Theor. (Halley 1758, p. 9)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0025
-   :page: 9
-
 .. picture:: 0025.g1.svg
    :alt: Calibrated vector diagram for folio 0025.g1
-
-.. picture:: 0025.g1.png
-   :alt: Archival scan of folio 0025.g1
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 9*)
 

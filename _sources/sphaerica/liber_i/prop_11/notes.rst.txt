@@ -3,6 +3,7 @@
 :canonical_id: I.11
 :breadcrumb_title: Proposition I.11 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0027
+:folios: halley_1758_menelai_sphaericorum:0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-11-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: Exact Rational Excess
 =================================================
 
 .. rubric:: *Exact Algebraic Proof via Euler–Eriksson Formula in geometor.model*
-
-.. folio:: halley_1758_menelai_sphaericorum:0027
-   :page: 11
 
 1. Exact Rational Spherical Excess
 ----------------------------------
@@ -45,3 +43,13 @@ For our canonical configuration in :mod:`geometor.menelaus.spherical`:
    \tan\left(\frac{E}{2}\right) \;=\; \frac{2/15}{34/15} \;=\; \frac{1}{17} \;>\; 0.
 
 Since :math:`\tan(E/2) = 1/17 > 0`, it follows with 100% algebraic certitude that :math:`E > 0`, rigorously certifying Menelaus's Proposition I.11 purely within :math:`\mathbb{Q}`!
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folio ``0027`` (p. 11) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_i/prop_11>`_.
+
+.. END_FOLIO_PROVENANCE

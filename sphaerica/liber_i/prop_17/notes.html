@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
@@ -125,7 +125,7 @@
         <section class="level-1" id="scholarly-geometor-notes-absolute-unit-of-length">
         <span id="sphaerica-i-17-notes"></span><h1>Scholarly &amp; GEOMETOR Notes: Absolute Unit of Length<a class="headerlink" href="#scholarly-geometor-notes-absolute-unit-of-length" title="Link to this heading">¶</a></h1>
         <p class="rubric"><em>Polar Triangle Duality vs. Menelaus’s Direct Demonstration</em></p>
-        <span class="folio-anchor" id="folio-halley_1758_menelai_sphaericorum:0034" data-folio="halley_1758_menelai_sphaericorum:0034" data-page="18"></span><section class="level-2" id="modern-proof-via-polar-duality">
+        <section class="level-2" id="modern-proof-via-polar-duality">
         <h2>1. Modern Proof via Polar Duality<a class="headerlink" href="#modern-proof-via-polar-duality" title="Link to this heading">¶</a></h2>
         <p>Modern textbooks prove AAA spherical congruence by passing to the <a class="term-ref glossary-term" id="occ-term-triangulum-polare-1" href="../../glossary.html#term-triangulum-polare" data-term="triangulum-polare" title="Glossary — Greek, Latin &amp; Projective Lexicon: This lexicon defines 15 foundational technical terms across the Greek, Latin, Arabic, Hebrew, and modern projective traditions of…">polar triangle</a> <span class="math notranslate nohighlight">\(\triangle A^*B^*C^*\)</span> (<a class="reference internal" href="../../../modules/api/geometor/menelaus/spherical/index.html#geometor.menelaus.spherical.polar_triangle" title="geometor.menelaus.spherical.polar_triangle"><code class="xref py py-func docutils literal notranslate"><span class="pre">polar_triangle()</span></code></a>), where the vertices of the polar triangle are the poles of the sides of the original triangle. By the fundamental polar supplementary relations:</p>
         <div class="math notranslate nohighlight">
@@ -140,6 +140,10 @@
         <div class="math notranslate nohighlight">
         \[E \;=\; A + B + C - \pi \;=\; K \cdot \text{Area}(\triangle ABC).\]</div>
         <p>Because <span class="math notranslate nohighlight">\(K = +1\)</span> on the unit sphere, the angular excess <span class="math notranslate nohighlight">\(E\)</span> directly measures area. If two triangles were similar with sides scaled by <span class="math notranslate nohighlight">\(k \neq 1\)</span>, their areas would scale by <span class="math notranslate nohighlight">\(k^2\)</span>, requiring different excesses <span class="math notranslate nohighlight">\(E \neq E'\)</span>, contradicting the assumption that their angles are identical. Thus positive curvature fixes an absolute unit of length (the quadrant / radius) and eliminates non-congruent scale similarity.</p>
+        <hr class="docutils" />
+        <div class="provenance-colophon docutils container">
+        <p><strong>Archival Provenance:</strong> Folios <code class="docutils literal notranslate"><span class="pre">0034</span></code>–<code class="docutils literal notranslate"><span class="pre">0035</span></code> (pp. 18–19) · <a class="reference external" href="https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios">Inspect witness scans &amp; transcriptions on GitHub</a> · <a class="reference external" href="https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_i/prop_17">Edit this unit</a>.</p>
+        </div>
         </section>
         </section>
 
@@ -161,8 +165,9 @@
             <a class="book-nav-btn" href="../../liber_ii/index.html" title="Book II: Spherical Arcs, Great Circles &amp; Rising-Time Inequalities"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
+            <span class="book-footer-folios-label">Folios</span>
             <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/menelaus/main/resources/halley_1758_menelai_sphaericorum/folios/0034.png" target="_blank" rel="noopener" title="View Folio halley_1758_menelai_sphaericorum:0034 (p. 18) PNG" data-folio="halley_1758_menelai_sphaericorum:0034">0034</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/menelaus/main/resources/halley_1758_menelai_sphaericorum/folios/0035.png" target="_blank" rel="noopener" title="View Folio halley_1758_menelai_sphaericorum:0035 (p. 19) PNG" data-folio="halley_1758_menelai_sphaericorum:0035">0035</a>
           </nav>
         </div>
       </footer>
@@ -223,6 +228,7 @@
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -246,13 +252,14 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=360bc84d"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

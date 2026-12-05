@@ -3,7 +3,9 @@
 :canonical_id: III.Lemma.1
 :breadcrumb_title: Lemma I
 :folio: halley_1758_menelai_sphaericorum:0099
+:folios: halley_1758_menelai_sphaericorum:0099
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: The Planar Menelaus Transversal Theorem for a complete quadrilateral in the Euclidean plane, proved by a single auxiliary parallel line and compound ratios.
 
 .. _liber-iii-lemmata:
 .. _sphaerica-iii-lemmata:
@@ -15,14 +17,8 @@ Lemma I — The Planar Menelaus Transversal Theorem
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0099
-   :page: 83
-
 .. picture:: 0099.g1.svg
    :alt: Calibrated vector diagram for folio 0099.g1
-
-.. picture:: 0099.g1.png
-   :alt: Archival scan of folio 0099.g1
 
 .. admonition:: Enunciation (*Halley 1758, p. 83*)
 
@@ -45,10 +41,3 @@ For through :math:`\mathrm{A}` let :math:`\mathrm{AH}` be drawn parallel to :mat
 With the same things posited, I say also that :math:`\mathrm{\Gamma A}` is to :math:`\mathrm{AE}` in the ratio compounded of the ratio which :math:`\mathrm{\Gamma\Delta}` has to :math:`\mathrm{\Delta Z}` and of that which :math:`\mathrm{ZB}` has to :math:`\mathrm{BE}`.
 
 Let :math:`\mathrm{E\Theta}` be drawn parallel to :math:`\mathrm{\Gamma\Delta}`, and by reason of the same parallels, as :math:`\mathrm{\Gamma A}` is to :math:`\mathrm{AE}`, so is :math:`\mathrm{\Gamma\Delta}` to :math:`\mathrm{E\Theta}`; let :math:`\mathrm{\Delta Z}` be taken as a mean term, and the ratio :math:`\mathrm{\Gamma A}` to :math:`\mathrm{E\Theta}` shall be compounded of that which :math:`\mathrm{\Gamma\Delta}` has to :math:`\mathrm{\Delta Z}` and of that which :math:`\mathrm{\Delta Z}` has to :math:`\mathrm{E\Theta}`. But by reason of the parallels :math:`\mathrm{\Delta Z}, \mathrm{\Theta E}`, :math:`\mathrm{\Delta Z}` is to :math:`\mathrm{E\Theta}` as :math:`\mathrm{ZB}` is to :math:`\mathrm{BE}`: therefore the ratio :math:`\mathrm{\Gamma A}` to :math:`\mathrm{E\Theta}`, that is, :math:`\mathrm{\Gamma A}` to :math:`\mathrm{AE}`, is compounded of the ratio :math:`\mathrm{\Gamma\Delta}` to :math:`\mathrm{\Delta Z}` and the ratio :math:`\mathrm{ZB}` to :math:`\mathrm{BE}`. *Quod erat demonstrandum.*
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

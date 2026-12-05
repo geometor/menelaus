@@ -3,6 +3,7 @@
 :canonical_id: III.11
 :breadcrumb_title: Proposition III.11 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0113
+:folios: halley_1758_menelai_sphaericorum:0113, halley_1758_menelai_sphaericorum:0114, halley_1758_menelai_sphaericorum:0115
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-11-notes:
@@ -12,9 +13,6 @@ Scholarly & GEOMETOR Notes: The Book of Cyclical Lemmas & Numbering Concordance
 ===============================================================================
 
 .. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0113
-   :page: 97
 
 1. Reference to the *Liber Lemmatum Cyclicorum*
 -----------------------------------------------
@@ -31,3 +29,13 @@ In Halley's Oxford edition (1758), Book III concludes with five substantial prop
 
 * **Halley (1758)**: Book III Prop. XI, pp. 97–99 (folios ``0113``–``0115``).
 * **Björnbo (1902)**: Prop. III, 11 (pp. 105–107, folio ``bjornbo_1902_studien_menelaos:0119``).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0113``–``0115`` (pp. 97–99) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/prop_11>`_.
+
+.. END_FOLIO_PROVENANCE

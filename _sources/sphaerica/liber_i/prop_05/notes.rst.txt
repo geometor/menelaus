@@ -3,6 +3,7 @@
 :canonical_id: I.5
 :breadcrumb_title: Proposition I.5 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0022
+:folios: halley_1758_menelai_sphaericorum:0022, halley_1758_menelai_sphaericorum:0023
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-5-notes:
@@ -12,9 +13,6 @@ Scholarly & GEOMETOR Notes: Geodesic Metric Space on S^2
 ========================================================
 
 .. rubric:: *Metric Space Triangle Inequality & Euclidean Parallels*
-
-.. folio:: halley_1758_menelai_sphaericorum:0022
-   :page: 6
 
 1. Geodesic Metric Space on S^2
 -------------------------------
@@ -33,3 +31,13 @@ Proposition I.5 constitutes the constructive geometric demonstration that the mi
 * **Halley (1758)**: Book I Prop. V, pp. 6–7 (folios ``0022``–``0023``).
 * **Euclidean Parallel**: *Elements* I.20 (planar triangle inequality) and XI.20 (trihedral angle face-sum inequality).
 * **Pappus Citation**: Cited by :person:`Pappus of Alexandria <pappus>` in *Synagoge* VI (noted by :person:`Björnbo <bjornbo>`, :cite:`1902, p. 51 <bjornbo-1902>`, folio ``bjornbo_1902_studien_menelaos:0065``).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0022``–``0023`` (pp. 6–7) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_i/prop_05>`_.
+
+.. END_FOLIO_PROVENANCE

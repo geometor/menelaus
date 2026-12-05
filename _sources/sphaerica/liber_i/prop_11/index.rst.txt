@@ -3,7 +3,9 @@
 :canonical_id: I.11
 :breadcrumb_title: Proposition I.11
 :folio: halley_1758_menelai_sphaericorum:0027
+:folios: halley_1758_menelai_sphaericorum:0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: The foundational theorem of elliptic geometry: the interior angle sum of every intrinsic spherical triangle strictly exceeds two right angles (positive spherical excess).
 
 .. _liber-i-prop-11:
 .. _sphaerica-i-11:
@@ -13,14 +15,8 @@ Proposition I.11 — Theorem: Spherical Angle-Sum Excess
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. XI (Halley 1758, p. 11)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0027
-   :page: 11
-
 .. picture:: 0027.g1.svg
    :alt: Calibrated vector diagram for folio 0027.g1
-
-.. picture:: 0027.g1.png
-   :alt: Archival scan of folio 0027.g1
 
 .. admonition:: Enunciation (*Halley 1758, p. 11*)
 
@@ -43,10 +39,3 @@ Wherefore the three angles :math:`\angle \mathrm{A}, \angle \mathrm{B}, \angle \
    A + B + C \;>\; \pi.
 
 *Quod erat demonstrandum.*
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

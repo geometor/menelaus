@@ -3,6 +3,7 @@
 :canonical_id: III.Lemma.2
 :breadcrumb_title: Lemma II (Notes)
 :folio: halley_1758_menelai_sphaericorum:0099
+:folios: halley_1758_menelai_sphaericorum:0099, halley_1758_menelai_sphaericorum:0100
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-lemma-2-notes:
@@ -12,9 +13,6 @@ Scholarly & GEOMETOR Notes: Chord-Sine Equivalence & Ptolemy's Almagest I.13
 ============================================================================
 
 .. rubric:: *Witness Collation across Halley (1758), Ptolemy (1898) & Björnbo (1902)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0099
-   :page: 83
 
 1. Internal & External Ray Division
 -----------------------------------
@@ -32,3 +30,13 @@ Immediately following Lemma II on page 84 (folio ``0100``), Halley appends the a
 * **Halley (1758)**: Book III Lemma II, pp. 83–84 (folios ``0099``–``0100``).
 * **Heiberg (1898)**: *Syntaxis Mathematica* I.13, pp. 69–71 (folio ``ptolemy_1898_syntaxis_vol1_pt1:0079``).
 * **Björnbo (1902)**: Chapter VI (*Die Erfindung der Trigonometrie*, folio ``bjornbo_1902_studien_menelaos:0102``).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0099``–``0100`` (pp. 83–84) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/lemma_02>`_.
+
+.. END_FOLIO_PROVENANCE

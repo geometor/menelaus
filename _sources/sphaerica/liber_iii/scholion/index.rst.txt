@@ -3,7 +3,9 @@
 :canonical_id: III.scholion
 :breadcrumb_title: Halley's Scholion
 :folio: halley_1758_menelai_sphaericorum:0098
+:folios: halley_1758_menelai_sphaericorum:0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Edmond Halley's 1758 historical scholion tracing the Regula Sex Quantitatum from Greek double-arc chords to Arabic sines, Ptolemy, Pappus, and medieval commentators.
 
 .. _liber-iii-scholion:
 .. _sphaerica-iii-scholion:
@@ -12,9 +14,6 @@ Halley's Historical Scholion — Chords, Sines & *Figura Catha*
 =============================================================
 
 .. rubric:: *Scholion Clarissimi Editoris Edmundi Halleii (Oxford 1758, p. 82)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0098
-   :page: 82
 
 Translation of Halley's Scholion (p. 82)
 ----------------------------------------
@@ -30,10 +29,3 @@ Translation of Halley's Scholion (p. 82)
    *The Lemmata, however, assumed without demonstration in the Hebrew codex, but demonstrated after the manner of Ptolemy in the Arabic, are as follows."*
 
    — :person:`Edmond Halley <halley>`, Oxford, 1758
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

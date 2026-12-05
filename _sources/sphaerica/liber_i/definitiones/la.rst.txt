@@ -3,6 +3,7 @@
 :canonical_id: I.Def
 :breadcrumb_title: Definitiones I–VI (Latin)
 :folio: halley_1758_menelai_sphaericorum:0017
+:folios: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _definitiones-lib-i-la:
@@ -11,9 +12,6 @@ Lib. I — Definitiones (*Halley 1758, p. 1*)
 ===========================================
 
 .. rubric:: *Textus Diplomaticus ex Editione Halleii (Oxonii, 1758, p. 1)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0017
-   :page: 1
 
 - **I.** :term:`Triangulum Sphaericum <triangulum-sphaericum>` est spatium comprehensum sub arcubus :term:`circulorum magnorum <circulus-magnus>` in superficie Sphaerae.
 - **II.** Atque hi arcus, qui semper minores sunt semicirculo, dicuntur *latera* vel *crura* Trianguli.

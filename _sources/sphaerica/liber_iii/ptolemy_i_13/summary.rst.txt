@@ -3,6 +3,7 @@
 :canonical_id: Ptolemy I.13
 :breadcrumb_title: Ptolemy Almagest I.13 (Summary)
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
+:folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-ptolemy-i-13-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Ptolemy's Chords vs. Menelaus's Sines
 =========================================================
 
 .. rubric:: *Modern Elements-2.0 Comparison of Ptolemaic and Menelaean Formulations*
-
-.. folio:: ptolemy_1898_syntaxis_vol1_pt1:0078
-   :page: 68
 
 1. Ptolemy's Chord Formulation
 ------------------------------

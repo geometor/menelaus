@@ -3,6 +3,7 @@
 :canonical_id: Praefatio
 :breadcrumb_title: Praefatio (Summary)
 :folio: halley_1758_menelai_sphaericorum:0009
+:folios: halley_1758_menelai_sphaericorum:0009, halley_1758_menelai_sphaericorum:0010, halley_1758_menelai_sphaericorum:0011, halley_1758_menelai_sphaericorum:0012, halley_1758_menelai_sphaericorum:0013, halley_1758_menelai_sphaericorum:0014, halley_1758_menelai_sphaericorum:0015, halley_1758_menelai_sphaericorum:0016
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _praefatio-costardi-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Costard's Preface & Oxford Philology
 ========================================================
 
 .. rubric:: *Transmission History of Menelaus's Sphaerica from Alexandria to Oxford*
-
-.. folio:: halley_1758_menelai_sphaericorum:0009
-   :page: [i]
 
 1. **The Oxford Editorial Programme (1703–1758)**:
    George Costard locates Halley's edition within Oxford's systematic revival of classical Greek mathematics under David Gregory and Edmond Halley: Euclid (*Opera*, 1703), Apollonius (*De Sectione Rationis*, 1706), Theodosius (*Sphaerica*, 1707), and Apollonius's *Conics* with Pappus's lemmas (1710).

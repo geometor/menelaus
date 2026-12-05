@@ -3,7 +3,9 @@
 :canonical_id: III.6
 :breadcrumb_title: Proposition III.6
 :folio: halley_1758_menelai_sphaericorum:0107
+:folios: halley_1758_menelai_sphaericorum:0107
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: The spherical angle-bisector theorem: an internal or external spherical angle bisector divides the opposite base arc in the sine ratio of the adjacent sides.
 
 .. _liber-iii-prop-06:
 .. _sphaerica-iii-6:
@@ -13,14 +15,8 @@ Proposition III.6 — Spherical Internal & External Angle Bisectors
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VI. Theor. (Halley 1758, pp. 91–92)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0107
-   :page: 91
-
 .. picture:: 0107.g1.svg
    :alt: Calibrated vector diagram for folio 0107.g1
-
-.. picture:: 0107.g1.png
-   :alt: Archival scan of folio 0107.g1
 
 Proposition III.6 — Theorem: Spherical Angle Bisectors (p. 91)
 --------------------------------------------------------------
@@ -41,10 +37,3 @@ Proposition III.6 — Theorem: Spherical Angle Bisectors (p. 91)
 .. picture:: /_static/figures/menelaus-external-bisectors.svg
    :alt: External Angle-Bisector Axis of a scalene Heronian triangle proved by Converse of Menelaus
    :caption: External Angle-Bisector Axis (planar counterpart of Sphaerica Prop. III.6): external bisector feet De, Ee, and Fe of Heronian △ABC lie on the anti-orthic axis (trilinear polar of incenter I).
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

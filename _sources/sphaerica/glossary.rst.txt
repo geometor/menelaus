@@ -112,7 +112,7 @@ Traditional medieval name for the six-quantity Menelaus configuration of four in
 ratio composita (λόγος συνημμένος) — compound ratio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Tradition**: Latin / Greek (Euclid VI Def. 5; *Almagest* I.13)
+* **Tradition**: Latin / Greek (:ref:`Euclid VI Def. 5 <euclid:vi.def>`; *Almagest* I.13)
 * **English Rendering**: *compound ratio*
 
 Product of two ratios (`A:B` compounded of `C:D` and `E:F`, i.e., :math:`\frac{A}{B} = \frac{C}{D}\cdot\frac{E}{F}`).
@@ -122,7 +122,7 @@ Product of two ratios (`A:B` compounded of `C:D` and `E:F`, i.e., :math:`\frac{A
 componendo et dividendo (κατὰ σύνθεσιν καὶ κατὰ διαίρεσιν) — composition & division of ratios
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Tradition**: Latin / Greek (Euclid V.17–18; *Almagest* I.13)
+* **Tradition**: Latin / Greek (:ref:`Euclid V.17 <euclid:v.17>`–:ref:`18 <euclid:v.18>`; *Almagest* I.13)
 * **English Rendering**: *by composition and by division of ratios*
 
 Euclidean proportion transformations governing Ptolemy's internal and external Menelaus cases.

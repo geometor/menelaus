@@ -3,6 +3,7 @@
 :canonical_id: III.Lemma.1
 :breadcrumb_title: Lemma I (Latin)
 :folio: halley_1758_menelai_sphaericorum:0099
+:folios: halley_1758_menelai_sphaericorum:0099
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-lemmata-la:
@@ -14,14 +15,8 @@ Lemma I. (*Halley 1758, p. 83*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0099
-   :page: 83
-
 .. picture:: 0099.g1.svg
    :alt: Calibrated vector diagram for folio 0099.g1
-
-.. picture:: 0099.g1.png
-   :alt: Archival scan of folio 0099.g1
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 83*)
 

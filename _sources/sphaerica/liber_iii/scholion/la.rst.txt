@@ -3,6 +3,7 @@
 :canonical_id: III.scholion
 :breadcrumb_title: Halley's Scholion (Latin)
 :folio: halley_1758_menelai_sphaericorum:0098
+:folios: halley_1758_menelai_sphaericorum:0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-scholion-la:
@@ -11,9 +12,6 @@ Scholion Edm. Halleii — De Vocibus Sinus, Nekhohoth & Figura Catha (Latin)
 ==========================================================================
 
 .. rubric:: *Scholion Clarissimi Editoris Edmundi Halleii (Oxford 1758, p. 82)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0098
-   :page: 82
 
 Scholion Halleii (*Halley 1758, p. 82*)
 ---------------------------------------

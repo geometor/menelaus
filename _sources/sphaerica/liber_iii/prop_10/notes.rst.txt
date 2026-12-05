@@ -3,6 +3,7 @@
 :canonical_id: III.10
 :breadcrumb_title: Proposition III.10 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0111
+:folios: halley_1758_menelai_sphaericorum:0111, halley_1758_menelai_sphaericorum:0112
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-10-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: Orthocenter Concurrency & Projective Duality
 ========================================================================
 
 .. rubric:: *Exact Vector Proofs, Collinearities & Trilinear Polarity*
-
-.. folio:: halley_1758_menelai_sphaericorum:0111
-   :page: 95
 
 1. Exact Symbolic Proof of Spherical Orthocenter Concurrency
 -------------------------------------------------------------
@@ -37,7 +35,7 @@ and the spherical orthocenter :math:`\mathbf{H} \propto \mathbf{m}_A \times \mat
 
 In :mod:`geometor.menelaus.planar_transversal`:
 
-* **Pascal's Hexagrammum Mysticum** (:func:`~geometor.menelaus.planar_transversal.construct_pascal_hexagram`, cf. ``geometor/pappus``): on circle :g:`( O P1 )` with rational vertices :g:`P1`, :g:`P2`, :g:`P3`, :g:`P4`, :g:`P5`, :g:`P6` and diagonal triangle :g:`U`, :g:`V`, :g:`W`, three applications of Planar Menelaus combined with Euclid III.35/36 chord-power identities cancel to :math:`-1`, aligning opposite-side intersections :g:`L`, :g:`M`, :g:`N` on Pascal's Mystic Line :g:`LM <[ L M ]>`.
+* **Pascal's Hexagrammum Mysticum** (:func:`~geometor.menelaus.planar_transversal.construct_pascal_hexagram`, cf. ``geometor/pappus``): on circle :g:`( O P1 )` with rational vertices :g:`P1`, :g:`P2`, :g:`P3`, :g:`P4`, :g:`P5`, :g:`P6` and diagonal triangle :g:`U`, :g:`V`, :g:`W`, three applications of Planar Menelaus combined with :ref:`Euclid III.35 <euclid:iii.35>`–:ref:`36 <euclid:iii.36>` chord-power identities cancel to :math:`-1`, aligning opposite-side intersections :g:`L`, :g:`M`, :g:`N` on Pascal's Mystic Line :g:`LM <[ L M ]>`.
 * **Desargues's Two-Triangle Theorem** (:func:`~geometor.menelaus.planar_transversal.construct_desargues_axis`): proved via three Menelaus applications on perspective ray-triangles.
 * **Monge's Three-Circle Theorem** (:func:`~geometor.menelaus.planar_transversal.construct_monge_exsimilicenters`): proved via :math:`(-r_A/r_B)(-r_B/r_C)(-r_C/r_A) = -1`.
 
@@ -52,3 +50,13 @@ In :func:`~geometor.menelaus.duality_ceva.construct_trilinear_polar`, concurrent
   - ``X(2)`` (**Centroid**): trilinear polar is the **line at infinity** :math:`[0 : 0 : 1]`.
   - ``X(4)`` (**Orthocenter**): trilinear polar is the **orthic axis**—the exact planar counterpart of Menelaus's line :math:`E\Delta\Theta` in *Sphaerica* Prop. III.10!
   - ``X(7)`` (**Gergonne Point**): trilinear polar is the **incircle chordal / Gergonne axis**.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0111``–``0112`` (pp. 95–96) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/prop_10>`_.
+
+.. END_FOLIO_PROVENANCE
