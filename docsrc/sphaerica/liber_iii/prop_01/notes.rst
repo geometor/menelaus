@@ -3,6 +3,7 @@
 :canonical_id: III.1
 :breadcrumb_title: Proposition III.1 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0096
+:folios: halley_1758_menelai_sphaericorum:0096, halley_1758_menelai_sphaericorum:0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-1-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: Exact 3D S² Verification & Radical Cancellation
 ===========================================================================
 
 .. rubric:: *Exact SymPy Verification in geometor.menelaus.spherical*
-
-.. folio:: halley_1758_menelai_sphaericorum:0096
-   :page: 80
 
 1. Gnomonic Projection and Tangent Plane Mechanics
 --------------------------------------------------
@@ -44,3 +42,13 @@ In :func:`~geometor.menelaus.spherical.spherical_menelaus_default` and :func:`~g
   .. math::
 
      \left(\frac{5}{6}\right) \cdot \left(-\frac{18}{5}\right) \cdot \left(\frac{1}{3}\right) \;=\; -1.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0096``–``0097`` (pp. 80–81) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/prop_01>`_.
+
+.. END_FOLIO_PROVENANCE

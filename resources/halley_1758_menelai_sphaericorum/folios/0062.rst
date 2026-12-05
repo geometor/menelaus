@@ -1,0 +1,21 @@
+:folio: 0062
+:page: 46
+:book: I
+:section: Prop. XXXIV–XXXV
+:title: Prop. XXXIV (continued), Corollarium, and Prop. XXXV
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΙΘ``, atque ``ΙΘ`` aequalis est ipsi ``ΒΕ``: quare ``ΔΙ`` major est quam ``ΒΕ``, ac proinde ``ΑΒ``, ``ΒΓ`` multo excedunt ipsas ``ΒΔ``, ``ΒΕ``. Q. E. D.
+
+*Coroll. Quod si latera trianguli simul sumpta majora fuerint semicirculo; è contra arcus qui adjacet majori lateri major erit; arcusque ducti simul sumpti majores erunt lateribus trianguli.*
+
+PROP. XXXV.
+
+*In omni triangulo Sphaerico, cujus sunt duo latera inaequalia & minora semicirculo, si ducantur, ab angulo lateribus istis contento ad latus reliquum, duo arcus qui simul sumpti aequales sint duobus trianguli lateribus simul; constituent hi arcus cum lateribus trianguli angulos inaequales: abscindent etiam è reliquo trianguli latere arcus inaequales; eritque tum angulus major, tum arcus abscissus major, apud latus trianguli minus.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sit arcus ``ΒΓ`` major quam ``ΒΑ``, qui simul sint minores semicirculo, & ducantur arcus ``ΒΔ``, ``ΒΕ`` ipsis ``ΒΑ``, ``ΒΓ`` simul sumptis aequales: dico quod arcus ``ΑΔ`` major est quam ``ΕΓ``, angulusque ``ΑΒΔ`` major angulo ``ΕΒΓ``.
+
+Dividatur ``ΔΕ`` bifariam in ``Ζ``, & ducatur ``ΒΖ`` arcus circuli magni, qui producatur ad ``Ι``, ita ut sint ``ΒΖ``, ``ΖΙ`` aequales; & jungantur arcus circulorum magnorum ``ΑΙ``, ``ΙΔ``. Quoniam itaque arcus ``ΔΖ``, ``ΖΕ``; & ``ΒΖ``, ``ΖΙ`` sunt respective aequales, uti anguli ad ``Ζ`` aequales; erunt arcus ``ΒΕ``, ``ΙΔ`` aequales, atque adeo arcus ``ΒΔ``, ``ΔΙ`` simul aequales arcubus ``ΒΔ``, ``ΒΕ``, hoc est ipsis ``ΑΒ``, ``ΒΓ`` simul: proinde arcus ``ΙΔ``, ``ΔΒ`` simul sunt aequales ipsis ``ΑΒ``, ``ΒΓ``. Sunt autem ``ΙΑ``, ``ΑΒ`` (*per 6*\ :sup:`m` *huj.*) majores ipsis ``ΙΔ``, ``ΔΒ``; quare ``ΙΑ``, ``ΑΒ`` majores sunt quam ``ΑΒ``, ``ΒΓ``: & sublato communi ``ΑΒ``, erit arcus ``ΑΙ`` major ipso ``ΒΓ``. Et quoniam ``ΒΖ`` dividit arcum ``ΔΕ`` bifariam, constabit (*per 30*\ :sup:`m` *hujus*) arcus ``ΕΒ``,

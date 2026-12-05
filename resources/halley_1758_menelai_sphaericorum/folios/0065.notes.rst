@@ -1,0 +1,23 @@
+Folio 0065 — Philological Decision Log
+======================================
+
+- **Witness**: Menelaus of Alexandria, *Sphaericorum Libri III*, ed. Edmund Halley & George Costard (Oxford: Sheldonian Theatre, 1758), Book II, p. 49.
+- **Running header**: ``Sphaericorum Lib. II.`` (``Sphaericorum`` italic, ``Lib. II.`` roman) | ``49`` (top right); omitted from ``0065.rst``.
+- **Quire signature**: ``G`` (centered at bottom); omitted from ``0065.rst``.
+- **Catchword**: ``si`` (bottom right, anticipating ``si...`` on p. 50); omitted from ``0065.rst``.
+- **Section boundaries**:
+  - Top two paragraphs (lines 1–17) complete the construction and proof of Book II, Proposition I (``:unit: sphaerica/liber_ii/prop_01``), ending ``Q. E. D.``
+  - ``.. unit-break:: sphaerica/halley_uncompiled`` inserted directly before ``PROP. II. PROBL.``
+  - Lower three paragraphs contain the full italic enunciation, exposition, and opening construction of Book II, Proposition II.
+- **Diagrams**: None on this page (the diagram for Prop. II.1 appears on p. 48, ``0064.g1.svg``; the diagram for Prop. II.2 appears on a subsequent page).
+- **Orthographic & typographic normalizations**:
+  - Long-s normalized (``ſ`` → ``s``): ``ſint`` → ``sint``, ``reſpective`` → ``respective``, ``eſt`` → ``est``, ``deſcribatur`` → ``describatur``, ``obtuſus`` → ``obtusus``, ``ipſi`` → ``ipsi``, ``tranſeat`` → ``transeat``, ``eſſe`` → ``esse``, ``ſunt`` → ``sunt``, ``ſi`` → ``si``, ``ſubtendentibus`` → ``subtendentibus``, ``poſſumus`` → ``possumus``, ``ſumpto`` → ``sumpto``, ``ſub`` → ``sub``, ``ſit`` → ``sit``, ``poſſibile`` → ``possibile``, ``ſuper`` → ``super``, ``manifeſtum`` → ``manifestum``, ``concurſuros`` → ``concursuros``.
+  - Ligature expanded (``æ`` → ``ae``): ``æqualis`` → ``aequalis``, ``æquales`` → ``aequales``, ``æqualem`` → ``aequalem``, ``Sphærico`` → ``Sphaerico``.
+  - Preserved ampersand ``&``, grave accents on ``è`` (``è lateribus``, ``è puncto``, ``è lateribus``; contrasted with unaccented ``a parte``), and superscript ordinals ``1m`` / ``4m`` rendered as ``1\ :sup:`m``` / ``4\ :sup:`m```.
+  - Tight printed ``aequalis;erit`` (line 13) normalized with standard space ``aequalis; erit``.
+  - Verified geometric point labels in line 14: ``arcus ΑΖ, ΙΘ aequales, & anguli ΔΙΘ, ΛΖΑ`` (distinct ``Α`` with crossbar in ``ΑΖ`` vs. ``Λ`` without crossbar in ``ΛΖ`` and ``ΛΖΑ``, confirmed mathematically by line 9–10 ``arcus ΙΘ ipsi ΑΖ aequalis``).
+  - Uppercase Greek geometric point labels wrapped in double backticks (e.g., ``ΕΑΒ``, ``ΓΔΙ``, ``ΜΛΖ``, ``ΖΘΚ``).
+  - Rejoined line-end hyphenated words: ``interval-lo``, ``aequa-les``, ``ae-qualis``, ``aequa-lis``, ``con-tineat``, ``an-gulo``, ``angu-los``, ``pun-ctum``.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 48 (``0064``): ``... erit (*per* 13mam *hujus*)`` | ``angulus ΕΑΒ major angulo Γ.``
+  - Ends mid-sentence at bottom of p. 49 (``... Jam``), continuing on p. 50 (``0066``) with catchword ``si``.

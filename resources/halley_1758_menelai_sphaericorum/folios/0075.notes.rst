@@ -1,0 +1,13 @@
+Folio 0075 — Philological Notes
+===============================
+
+- **Printed page number:** ``59`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** Signature ``H 2`` centered at foot; catchword ``ΧΒΓ`` at bottom right.
+- **Section / boundaries:** Continuation of Book II, Prop. VI (concluding the first case where angle ``ΒΑΓ`` is not less than a right angle with ``Q. E. D.``, followed by the second case where angle ``ΒΑΓ`` is acute, ``Si vero fuerit angulus ΒΑΓ minor recto``).
+- **Diagrams / non-text elements:** None on this page (the diagram for the acute-angle case appears on the facing/following verso, folio ``0076``, p. 60).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``eſt``, ``conſtituit``, ``ipſi``, ``poteſt``, ``ſitque``, ``ſunt``, ``alios``, ``ſit``, ``utriſque``, ``ipſis``, ``ſimul``, ``ſumpti``, ``ſumptis``, ``Si``, ``exiſtente``, ``tres``, ``iſti``, ``obtuſi``, ``ſe``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``æquales``.
+  - Preserved orthography: ``&``, ``è``, ``Q. E. D.``, missing comma printed between ``ΕΜΓ`` and ``ΖΝΓ`` in ``ΒΧΓ, ΔΛΓ, ΕΜΓ ΖΝΓ``, ink blot partially covering ``os`` in ``angulos`` (line 10).
+- **Cross-folio continuity:** Opens mid-sentence (``ΖΘΕ & ΕΘΙ.``) continuing from folio ``0074`` (p. 58); ends mid-sentence (``Quoniam vero in triangulo ΒΧΓ angulus``), continued by ``ΧΒΓ`` on folio ``0076`` (p. 60).

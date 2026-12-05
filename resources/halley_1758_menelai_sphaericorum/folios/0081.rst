@@ -1,0 +1,19 @@
+:folio: 0081
+:page: 65
+:book: II
+:section: Prop. VIII
+:title: Sphaericorum Lib. II, Prop. VIII (p. 65)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*latere majore quam è basi, segmenta aequalia illis quae lateri minori adjacent; & per puncta divisionum ducatur arcus tertius: erit angulus contentus sub arcu illo tertio & basi major contento sub basi & arcu minore.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sit angulus ``Β`` non major recto, & sit ``ΒΓ`` major quam ``ΒΑ``, haud major vero quadrante; & ducantur arcus ``ΔΙ``, ``ΕΘ``, ``ΖΚ``, ita ut anguli ``ΔΙΓ``, ``ΕΘΓ`` sint aequales angulo ``Α``; fiat autem ``ΘΚ`` aequalis arcui ``ΑΙ``, & ``ΕΖ`` ipsi ``ΒΔ``: dico angulum ``ΖΚΓ`` majorem esse angulo ``Α``.
+
+Fiat ``ΙΛ`` ipsi ``ΓΚ`` aequalis, & ad ``Λ`` super arcum ``ΑΛ`` constituatur angulus ``ΑΛΜ`` aequalis angulo ``Γ``. Quoniam itaque arcus ``ΛΙ`` aequalis est ipsi ``ΓΚ``, & ``ΑΙ`` ipsi ``ΘΚ``; erit totus ``ΛΑ`` toti ``ΓΘ`` aequalis. Anguli autem super arcus illos, in utroque triangulo ``ΕΓΘ``, ``ΝΛΑ`` sunt respective aequales; quare (*per 14*\ :sup:`m` I. *huj.*) arcus ``ΕΓ`` aequalis erit ipsi ``ΝΛ``. Verum ``ΝΜ`` major est quam ``ΕΖ``, quia (*per 3*\ :sup:`m` II. *hujus*) major quam ``ΒΔ``. Fiat igitur ``ΝΧ`` aequalis ipsi ``ΒΔ``, & ducatur ``ΙΧ``. Cum autem reliquus ``ΛΧ`` aequalis sit ipsi ``ΖΓ``, & arcus ``ΓΚ``, ``ΛΙ`` sint aequales, uti & angulus ``Γ`` angulo ``ΧΛΙ`` aequalis; erunt arcus ``ΙΧ``, ``ΖΚ`` aequales, atque angulus ``ΖΚΓ`` angulo ``ΧΙΛ``. Sed angulus ``ΧΙΛ`` major est angulo ``ΜΙΓ`` angulo ``Α`` aequali; angulus igitur ``ΖΚΓ`` major est angulo ``Α``. Q. E. D.
+
+Quod si angulus ``ΖΚΓ`` & alteruter è duobus angulis ``ΔΙΓ``, ``ΕΘΓ`` fuerint aequales angulo ``Α``, caeteris manentibus: dico quod angulus reliquus minor erit angulo ``Α``.
+
+Fiat enim ``ΙΛ`` ipsi ``ΓΚ`` aequalis, & ad ``Λ`` super ``ΑΛ`` constituatur angulus ``ΙΛΜ`` aequalis angulo ``Γ``; & ob arcus ``ΓΚ``, ``ΛΙ`` aequales, sicut & duos angulos super illos arcus, in utroque trian-

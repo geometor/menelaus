@@ -1,0 +1,17 @@
+Folio 0020 — Philological Notes
+===============================
+
+- **Printed page number:** ``4`` (top left).
+- **Running header:** ``Menelai Alexandrini`` (italic, centered at head).
+- **Quire signature / catchword:** No signature; catchword ``(per`` (with italic ``per``) at bottom right.
+- **Section / boundaries:**
+  - Concludes **Prop. II** (pp. 3–4), ending with ``Q. E. D.``
+  - Opens **PROP. III. THEOR.** (enunciation, ekthesis, and beginning of proof; concludes on folio ``0021``, p. 5).
+- **Diagrams / non-text elements:** Two woodcut geometric diagrams inset along the right margin (not yet calibrated as ``.g*.svg``):
+  1. Upper diagram (Prop. II): isosceles spherical triangle ``ΑΒΓ`` with extended crura ``ΑΒΔ``, ``ΓΒΕ`` and arcs ``ΓΔ``, ``ΑΕ``; labeled ``Δ``, ``Ε``, ``Β``, ``Γ``, ``Α``.
+  2. Lower diagram (Prop. III): spherical triangle ``ΑΒΓ`` with pole ``Δ`` of base ``ΑΓ`` and polar great-circle arcs ``ΔΕΖ``, ``ΔΗΘ`` meeting extended sides at ``Ε``, ``Η`` and extended base at ``Ζ``, ``Θ``; labeled ``Δ``, ``Ε``, ``Η``, ``Β``, ``Ζ``, ``Γ``, ``Α``, ``Θ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſuper``, ``ſegmenta``, ``ſunt``, ``ſumuntur``, ``ſemiſſi``, ``ſphærâ``, ``ſub``, ``deſcripti``, ``ſubtenſi``, ``oppoſita``, ``ſi``, ``eſſe``, ``Deſcribantur``, ``ſint``, ``tranſibunt``, ``ſitque``, ``arcuſque``, ``tranſit``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualium``, ``æqualia``, ``æquales``, ``æqualis``, ``ſphærâ``, ``præcedens``, ``Sphærici``, ``Sphærico``, ``æqualibus``, ``æqualem``, ``æquali``.
+  - Preserved orthography: ``à punctis``, ``semissi``, ``sphaerâ`` (with circumflex), ``(*per* 11. II\ :sup:`di` *Theod.*)`` (Theodosius *Sphaerica* II.11, with superscript ``di``), ``(per praecedens)`` (set in upright roman), ``(*per Coroll.* 1 *hujus*)``, uppercase Greek point letters in double backticks.
+- **Cross-folio continuity:** Opens mid-sentence with ``super illum;`` completing ``erit rectus`` from folio ``0019`` (p. 3). Ends mid-sentence with ``erit igitur``, continued by ``(per ...`` on folio ``0021`` (p. 5).

@@ -1,0 +1,15 @@
+:folio: 0101
+:page: 85
+:book: III
+:section: Prop. I (Scholion & Coroll. 1)
+:title: Sphaericorum Lib. III, Prop. I — Corollarium Ptolemaei & Coroll. 1 (p. 85)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΚΛΜ`` *erit linea recta. Ductâ igitur rectâ* ``ΚΛΜ``, *ad duas rectas* ``ΓΚ``, ``ΚΜ`` *ducuntur aliae duae* ``ΛΓ``, ``ΜΕ`` *occurrentes in puncto* ``Ζ``, *adeoque* (*per Lemmatis* I. *part. poster.*) *ratio* ``ΓΚ`` *ad* ``ΚΕ`` *componetur ex ratione* ``ΓΛ`` *ad* ``ΛΖ`` *& ratione* ``ΖΜ`` *ad* ``ΜΕ``. *Sed* (*per Lemma* II.) ``ΓΚ`` *est ad* ``ΚΕ`` *ut Sinus arcus* ``ΑΓ`` *ad Sinum arcus* ``ΑΕ``; *&* ``ΓΛ`` *est ad* ``ΛΖ`` *ut Sinus arcus* ``ΔΓ`` *ad Sinum arcus* ``ΔΖ``; *itemque* ``ΖΜ`` *est ad* ``ΜΕ`` *ut Sinus arcus* ``ΒΖ`` *ad sinum arcus* ``ΒΕ``: *Composita est igitur ratio sinus arcus* ``ΑΓ`` *ad sinum arcus* ``ΑΕ`` *ex ratione sinus arcus* ``ΔΓ`` *ad sinum arcus* ``ΔΖ`` *& ratione sinus arcus* ``ΒΖ`` *ad sinum arcus* ``ΒΕ``. Q. E. D.
+
+*Hoc autem Theorema omisit* Menelaus, *idemque sine demonstratione proposuit* Ptolemaeus, *quasi Propositionis primariae Corollarium, atque ex ea facile demonstrabile. Arcubus enim* ``ΓΑ``, ``ΓΔ`` *ad occursum in* ``Η`` *productis, erunt arcus* ``ΓΑΗ``, ``ΓΔΗ`` *semicirculi; ac proinde Sinus arcuum* ``ΓΑ``, ``ΑΗ``; ``ΓΔ``, ``ΔΗ`` *erunt eaedem rectae. Ad arcus autem* ``ΕΗ``, ``ΒΕ`` *ducuntur duo arcus* ``ΑΒ``, ``ΗΖ``, *concurrentes in puncto* ``Δ``; *atque adeo, per hanc primam Propositionem, erit Sinus arcus* ``ΗΑ``, *hoc est Sinus arcus* ``ΓΑ``, *ad Sinum arcus* ``ΑΕ`` *in ratione composita ex ratione Sinus arcus* ``ΔΗ``, *hoc est Sinus arcus* ``ΔΓ``, *ad Sinum arcus* ``ΔΖ`` *& ratione Sinus arcus* ``ΒΖ`` *ad Sinum arcus* ``ΒΕ``. Q. E. D.
+
+Coroll. 1. *Quoniam autem sinus arcus* ``ΑΔ`` *ad sinum arcus* ``ΔΒ`` *est in ratione composita ex ea quam habet sinus arcus* ``ΑΓ`` *ad sinum* ``ΓΕ``, *& ex ea quam habet sinus arcus* ``ΕΖ`` *ad sinum* ``ΖΒ``; *hoc est, ut rectangulum sub sinubus* ``ΑΓ`` × ``ΕΖ`` *ad rectangulum sub sinubus* ``ΓΕ`` × ``ΒΖ``; *erit solidum sub extremis aequale solido sub mediis. Proinde Solidum sub sinubus* ``ΑΔ`` × ``ΓΕ`` × ``ΖΒ`` *aequale erit solido sub sinubus* ``ΔΒ`` × ``ΑΓ`` × ``ΕΖ``. *Hinc patet hos terminos in diversimodas variari posse Analogias.* Ex. gr. *sinus arcus* ``ΓΕ`` *ad sinum arcus* ``ΕΖ`` *erit ut rectangulum sub sinubus* ``ΔΒ`` × ``ΑΓ`` *ad rectangulum sub sinubus* ``ΑΔ`` × ``ΖΒ``; *hoc est, in ratione composita ex ea quam habet sinus* ``ΔΒ`` *ad sinum* ``ΑΔ``, *& ex ratione sinus* ``ΑΓ`` *ad sinum* ``ΖΒ``: *vel si mavis, ex ratione sinus* ``ΔΒ`` *ad sinum* ``ΖΒ`` *& ratione sinus* ``ΑΓ`` *ad* ``ΑΔ``. *& sic de caeteris. Pari argumento, ex Theoremate nuper de-*

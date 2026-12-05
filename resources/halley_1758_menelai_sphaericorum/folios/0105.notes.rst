@@ -1,0 +1,13 @@
+Folio 0105 — Philological Notes
+===============================
+
+- **Printed page number:** ``89`` (upper right).
+- **Running header:** ``Sphæricorum Lib. III.`` (centered).
+- **Quire signature / catchword:** Signature ``M`` centered at foot; catchword ``fiat`` at bottom right.
+- **Section / boundaries:** Concludes Book III, Prop. IV (ending with ``Q. E. D.``) and opens ``PROP. V. THEOR.`` (complete italicized enunciation, setting-out, and opening clause of the construction).
+- **Diagrams / non-text elements:** One uncropped double geometric diagram set in the right column (beside lines 7–15), depicting spherical triangles ``ΑΒΓ`` and ``ΔΕΖ`` with altitudes ``ΒΗ`` and ``ΕΘ`` produced to poles ``Κ`` and ``Λ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſinum``, ``eſſe``, ``ſicut``, ``ſinus``, ``ſunt``, ``compoſita``, ``Rurſus``, ``iiſdem``, ``Eſt``, ``Si``, ``utriuſque``, ``baſim``, ``ſubtendantur``, ``ſummæ``, ``ſint``, ``ſit``, ``ſimul``, ``ſumptorum``, ``eſt``, ``ipſorum``, ``deſcribatur``, ``ſemicirculus``.
+  - Ligatures (``æ`` -> ``ae``): ``æquales``, ``præcedens``, ``Sphærica``, ``ſummæ``, ``differentiæ``.
+  - Preserved orthography: ``&``, ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence (``dico sinum arcus ΑΗ...``) continuing from folio ``0104`` (p. 88); ends mid-sentence (``describatur semicirculus ΗΒΙ, ut``), continued by ``fiat`` on folio ``0106`` (p. 90).

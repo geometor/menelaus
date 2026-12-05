@@ -1,0 +1,19 @@
+Folio 0055 Notes (p. 39)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``39`` (top right).
+- **Printed page number**: 39.
+- **Quire signature**: none.
+- **Catchword**: ``jor`` (bottom right), completing the split word ``ma-`` at the end of the last line onto p. 40 (folio 0056).
+- **Proposition / section boundaries**:
+  - Begins Book I, ``PROP. XXXI. THEOR.`` (enunciation, setting-out, and first part of proof; continues onto folio 0056).
+- **Diagrams**: One geometric diagram set into the right margin beside the second proof paragraph, depicting spherical triangle ``ΑΒΓ`` with arc ``ΒΔ`` extended to ``Ε``, great-circle arcs ``ΑΕ``, ``ΕΖΙ`` (meeting ``ΑΓ`` at ``Ζ`` and ``ΑΒ`` at ``Ι``), and ``ΒΖ`` (points labeled ``Β``, ``Ι``, ``Α``, ``Ζ``, ``Δ``, ``Γ``, ``Ε``). No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimulque*, *ſumpta*, *ſemicirculo*, *ſemiſſi*, *ſegmenta*, *ipſorum*, *Poſſibile*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Sphaerici*, *inaequalia*, *aequalis*).
+  - Compositor's erratum preserved verbatim: ``Sed ΒΓ major est quam ΒΑ; quare ΑΒ major est dimidio ipsorum ΑΒ, ΒΓ`` (printed ``ΑΒ`` where mathematically ``ΒΓ`` is required, as shown by the immediate inference ``quare ΒΓ major est quam ΔΕ``).
+  - Printed ``inter duo arcus ΑΕ, ΒΔ`` preserved verbatim (invariable *duo* rather than *duos*).
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Begins cleanly with ``PROP. XXXI. THEOR.``
+  - Ends mid-word (``angulus ΒΑΖ ma-``) with catchword ``jor`` continuing directly onto folio 0056 (p. 40).

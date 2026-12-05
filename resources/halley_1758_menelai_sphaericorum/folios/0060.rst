@@ -1,0 +1,17 @@
+:folio: 0060
+:page: 44
+:book: I
+:section: Prop. XXXIII
+:title: Prop. XXXIII (continued) and Corollarium
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*simul minora semicirculo, & ab utrâque extremitate lateris reliqui abscindantur duo arcus aequales, & à punctis sectionum ducantur arcus ad angulum à lateribus semicirculo minoribus contentum: tunc ipsi continebunt cum lateribus illis angulos inaequales, quorum major erit apud latus minus, & minor apud latus majus: & erunt arcus ducti simul sumpti minores lateribus trianguli simul.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sint latera ``ΑΒ``, ``ΒΓ`` minora semicirculo, & ``ΑΒ`` minus quam ``ΒΓ``; & in ``ΓΑ`` capiantur ``ΓΕ``, ``ΑΔ`` aequales, & ducantur arcus ``ΒΔ``, ``ΒΕ``: dico angulum ``ΑΒΔ`` majorem esse angulo ``ΕΒΓ``; quodque arcus ``ΒΔ``, ``ΒΕ`` simul sumpti minores sunt ipsis ``ΑΒ``, ``ΒΓ`` simul sumptis.
+
+Dividatur ``ΔΕ`` bifariam in ``Ζ``, & ductus arcus ``ΒΖ`` producatur ad ``Ι``, ita ut ``ΖΙ``, ``ΖΒ`` sint aequales: & jungantur arcus ``ΑΙ``, ``ΙΔ``. Quoniam itaque ``ΒΖ`` dividit ``ΑΓ`` bifariam, (*per 29*\ :sup:`m` *hujus*) minor erit quadrante: cumque ``ΖΓ``, ``ΖΑ`` sunt aequales, & ``ΒΖ``, ``ΖΙ`` aequales, uti angulus ``ΒΖΓ`` angulo ``ΑΖΙ``; erit arcus ``ΒΓ`` arcui ``ΑΙ`` aequalis: ac pari ratione arcus ``ΒΕ`` ipsi ``ΙΔ``. Est autem ``ΓΕ`` ipsi ``ΑΔ`` aequalis; quare angulus ``ΓΒΕ`` aequalis est angulo ``ΑΙΔ``. ``ΑΙ`` vero ipsi ``ΒΓ`` aequalis est, & ``ΒΓ`` major est arcu ``ΑΒ``, quare ``ΑΙ`` major est arcu ``ΑΒ``: & ``ΒΑ``, ``ΑΙ`` simul sunt minores semicirculo; ``ΑΖ`` autem secat arcum ``ΒΙ`` bifariam, sumiturque in eo punctum ``Δ``, & ducuntur arcus ``ΒΔ``, ``ΔΙ``. Quocirca angulus ``ΑΒΔ`` major est angulo ``ΑΙΔ`` ipsi ``ΕΒΓ`` aequali: unde angulus ``ΑΒΔ`` major erit angulo ``ΕΒΓ``. Praeterea arcus ``ΙΑ``, ``ΑΒ`` simul (*per 6*\ :sup:`m` *hujus*) majores sunt ipsis ``ΒΔ``, ``ΔΙ`` simul: & arcus ``ΙΑ``, ``ΒΓ`` sunt aequales inter se, uti ``ΔΙ``, ``ΒΕ``; quare ``ΑΒ``, ``ΒΓ`` simul majores sunt ipsis ``ΔΒ``, ``ΒΕ`` simul sumptis Q. E. D.
+
+*Coroll. Si vero latera simul sumpta majora fuerint semicirculo: dico angulum majorem adjacere majori lateri; arcusque ductos simul sumptos majores esse lateribus trianguli simul.*

@@ -1,0 +1,28 @@
+:folio: 0128
+:page: 112
+:book: III
+:section: Prop. XV
+:title: Halley 1758 p. 112 — Liber III Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_15
+:kind: body
+:status: verified
+
+.. picture:: 0128.g1.svg
+   :alt: Calibrated vector diagram for folio 0128.g1
+
+aequales sunt arcui ``ΔΕ``. Sed (*per superius demonstrata*) ratio arcus ``ΜΝ`` ad arcum ``ΚΛ``, sive arcus ``ΔΕ`` ad arcum ``ΓΗ``, minor est ratione semidiametri Sphaerae ad sinum arcus ``ΚΖ``; quae quidem ratio eadem est ac ratio sinus arcus ``ΕΖ`` ad semidiametrum circuli circulum ``ΒΕΔ`` contingentis ipsique ``ΒΓ`` aequidistantis. Est igitur ratio arcus ``ΔΕ`` ad ``ΓΗ`` minor dictis rationibus; adeoque invertendo, ratio ``ΓΗ`` ad ``ΔΕ`` major est ratione diametri circuli contingentis circulum ``ΒΔ``, ad diametrum circuli per ``Ε`` transeuntis & plano circuli ``ΒΗΓ`` aequidistantis. **Q. E. D.**
+
+*Si vero punctum* ``Λ`` *cadat inter* ``Δ`` *&* ``Κ``, *res manifesta est.*
+
+Ostendimus igitur quomodo se res habet, quaecunque fuerit ratio arcuum ``ΓΗ`` ad ``ΔΕ``, sive majoris ad minus, sive minoris ad majus.
+
+Constat etiam ex jam dictis, quod si punctum ``Δ`` fuerit terminus quadrantis ``ΒΔ``, ratio arcus ``ΓΗ`` ad ``ΔΕ`` minor erit ratione diametri Sphaerae ad diametrum circuli tangentis circulum ``ΒΕΔ``, ipsique ``ΒΗΓ`` aequidistantis; major vero ratione diametri Sphaerae ad diametrum circuli eidem aequidistantis & per punctum ``Ε`` transeuntis.
+
+Unde si terminus quadrantis fuerit inter puncta ``Δ``, ``Ε``, & arcus ``ΔΕ`` bifariam divisus fuerit; ratio arcus ``ΓΗ`` ad arcum ``ΔΕ`` & minor erit & major rationibus illis.
+
+Si vero terminus quadrantis non fuerit medio loco inter puncta ``Δ``, ``Ε``, erit ratio arcus ``ΓΗ`` ad ``ΔΕ`` minor ratione diametri Sphaerae ad diametrum circuli contingentis ``ΒΔΕ`` planoque ``ΒΗΓ`` aequidistantis; major vero ratione diametri Sphaerae ad diametrum circuli eidem plano aequidistantis, qui vel per punctum ``Δ`` vel ``Ε`` transit, quod scilicet remotius fuerit à puncto termini quadrantis.
+
+*Coroll.* Arcu igitur ``ΒΓ`` motu aequabili describi supposito, momenta arcus ``ΒΔ`` erunt ubique ut quadrata sinuum distantiarum à polo ``Ζ``. Unde etiam constabunt ea omnia, quae in Prop. XIIma plenius demonstrasse oportuit.
+
+**F I N I S.**

@@ -1,0 +1,1917 @@
+{
+  "edition": "halley_1758_menelai_sphaericorum",
+  "book_docsrc": "sphaerica",
+  "title": "Menelai Sphaericorum Libri III (ed. Edmond Halley, 1758)",
+  "author": "Menelaus of Alexandria (ed. Edmond Halley; pref. George Costard)",
+  "publisher": "Sumptibus Academicis, Oxonii (Oxford)",
+  "year": 1758,
+  "language": "la",
+  "total_scans": 129,
+  "folios": {
+    "0001": {
+      "page": "",
+      "kind": "archive_boilerplate",
+      "book": "",
+      "section": "archive",
+      "language": "la",
+      "unit": ""
+    },
+    "0002": {
+      "page": "",
+      "kind": "archive_boilerplate",
+      "book": "",
+      "section": "archive",
+      "language": "la",
+      "unit": ""
+    },
+    "0003": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    },
+    "0004": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    },
+    "0005": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    },
+    "0006": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    },
+    "0007": {
+      "page": "[title]",
+      "kind": "frontmatter",
+      "book": "Title",
+      "section": "Title Page",
+      "language": "la",
+      "unit": "sphaerica/title"
+    },
+    "0008": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    },
+    "0009": {
+      "page": "[i]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0010": {
+      "page": "[ii]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0011": {
+      "page": "[iii]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0012": {
+      "page": "[iv]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0013": {
+      "page": "[v]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0014": {
+      "page": "[vi]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0015": {
+      "page": "[vii]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0016": {
+      "page": "[viii]",
+      "kind": "frontmatter",
+      "book": "Praefatio",
+      "section": "Praefatio Costardi",
+      "language": "la",
+      "unit": "sphaerica/liber_i/praefatio"
+    },
+    "0017": {
+      "page": "1",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 1",
+      "language": "la",
+      "unit": "sphaerica/liber_i/definitiones"
+    },
+    "0018": {
+      "page": "2",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 2",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_01"
+    },
+    "0019": {
+      "page": "3",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 3",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0020": {
+      "page": "4",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 4",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0021": {
+      "page": "5",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 5",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_04"
+    },
+    "0022": {
+      "page": "6",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 6",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_04"
+    },
+    "0023": {
+      "page": "7",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 7",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_05"
+    },
+    "0024": {
+      "page": "8",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 8",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_08"
+    },
+    "0025": {
+      "page": "9",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 9",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_08"
+    },
+    "0026": {
+      "page": "10",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 10",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_10"
+    },
+    "0027": {
+      "page": "11",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 11",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_11"
+    },
+    "0028": {
+      "page": "12",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 12",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0029": {
+      "page": "13",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 13",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0030": {
+      "page": "14",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 14",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0031": {
+      "page": "15",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 15",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0032": {
+      "page": "16",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 16",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0033": {
+      "page": "17",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 17",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0034": {
+      "page": "18",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 18",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_17"
+    },
+    "0035": {
+      "page": "19",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 19",
+      "language": "la",
+      "unit": "sphaerica/liber_i/prop_17"
+    },
+    "0036": {
+      "page": "20",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 20",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0037": {
+      "page": "21",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 21",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0038": {
+      "page": "22",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 22",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0039": {
+      "page": "23",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 23",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0040": {
+      "page": "24",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 24",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0041": {
+      "page": "25",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 25",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0042": {
+      "page": "26",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 26",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0043": {
+      "page": "27",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 27",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0044": {
+      "page": "28",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 28",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0045": {
+      "page": "29",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 29",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0046": {
+      "page": "30",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 30",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0047": {
+      "page": "31",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 31",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0048": {
+      "page": "32",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 32",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0049": {
+      "page": "33",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 33",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0050": {
+      "page": "26 (dup. for 34)",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 26 (duplicate scan for missing p. 34)",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0051": {
+      "page": "27 (dup. for 35)",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 27 (duplicate scan for missing p. 35)",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0052": {
+      "page": "36",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 36",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0053": {
+      "page": "37",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 37",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0054": {
+      "page": "38",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 38",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0055": {
+      "page": "39",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 39",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0056": {
+      "page": "40",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 40",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0057": {
+      "page": "41",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 41",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0058": {
+      "page": "42",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 42",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0059": {
+      "page": "43",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 43",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0060": {
+      "page": "44",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 44",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0061": {
+      "page": "45",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 45",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0062": {
+      "page": "46",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 46",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0063": {
+      "page": "47 [misprinted 67]",
+      "kind": "body",
+      "book": "I",
+      "section": "Liber I p. 47 [misprinted 67]",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0064": {
+      "page": "48",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 48",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_01"
+    },
+    "0065": {
+      "page": "49",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 49",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_01"
+    },
+    "0066": {
+      "page": "50",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 50",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0067": {
+      "page": "51",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 51",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0068": {
+      "page": "52",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 52",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0069": {
+      "page": "53",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 53",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0070": {
+      "page": "54",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 54",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0071": {
+      "page": "55",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 55",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0072": {
+      "page": "56",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 56",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0073": {
+      "page": "57",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 57",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0074": {
+      "page": "58",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 58",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0075": {
+      "page": "59",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 59",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0076": {
+      "page": "60",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 60",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0077": {
+      "page": "61",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 61",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0078": {
+      "page": "62",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 62",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0079": {
+      "page": "63",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 63",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0080": {
+      "page": "64",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 64",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0081": {
+      "page": "65",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 65",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0082": {
+      "page": "66",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 66",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0083": {
+      "page": "67",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 67",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0084": {
+      "page": "68",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 68",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0085": {
+      "page": "69",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 69",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0086": {
+      "page": "70",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 70",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0087": {
+      "page": "71",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 71",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0088": {
+      "page": "72",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 72",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0089": {
+      "page": "73",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 73",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0090": {
+      "page": "74",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 74",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0091": {
+      "page": "75",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 75",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_10"
+    },
+    "0092": {
+      "page": "76",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 76",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_10"
+    },
+    "0093": {
+      "page": "77",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 77",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_11"
+    },
+    "0094": {
+      "page": "78",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 78",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_12"
+    },
+    "0095": {
+      "page": "79",
+      "kind": "body",
+      "book": "II",
+      "section": "Liber II p. 79",
+      "language": "la",
+      "unit": "sphaerica/liber_ii/prop_13"
+    },
+    "0096": {
+      "page": "80",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 80",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_01"
+    },
+    "0097": {
+      "page": "81",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 81",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_01"
+    },
+    "0098": {
+      "page": "82",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 82",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/scholion"
+    },
+    "0099": {
+      "page": "83",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 83",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/lemma_01"
+    },
+    "0100": {
+      "page": "84",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 84",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/lemma_02"
+    },
+    "0101": {
+      "page": "85",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 85",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0102": {
+      "page": "86",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 86",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_02"
+    },
+    "0103": {
+      "page": "87",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 87",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_02"
+    },
+    "0104": {
+      "page": "88",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 88",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_03"
+    },
+    "0105": {
+      "page": "89",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 89",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0106": {
+      "page": "90",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 90",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0107": {
+      "page": "91",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 91",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_06"
+    },
+    "0108": {
+      "page": "92",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 92",
+      "language": "la",
+      "unit": "sphaerica/halley_uncompiled"
+    },
+    "0109": {
+      "page": "93",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 93",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_08"
+    },
+    "0110": {
+      "page": "94",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 94",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_08"
+    },
+    "0111": {
+      "page": "95",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 95",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_09"
+    },
+    "0112": {
+      "page": "96",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 96",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_10"
+    },
+    "0113": {
+      "page": "97",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 97",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_11"
+    },
+    "0114": {
+      "page": "98",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 98",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_11"
+    },
+    "0115": {
+      "page": "99",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 99",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_11"
+    },
+    "0116": {
+      "page": "100",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 100",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_12"
+    },
+    "0117": {
+      "page": "101",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 101",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_12"
+    },
+    "0118": {
+      "page": "102",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 102",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_13"
+    },
+    "0119": {
+      "page": "103",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 103",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_13"
+    },
+    "0120": {
+      "page": "104",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 104",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_13"
+    },
+    "0121": {
+      "page": "105",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 105",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_14"
+    },
+    "0122": {
+      "page": "106",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 106",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_14"
+    },
+    "0123": {
+      "page": "107",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 107",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_14"
+    },
+    "0124": {
+      "page": "108",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 108",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_15"
+    },
+    "0125": {
+      "page": "109",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 109",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_15"
+    },
+    "0126": {
+      "page": "110",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 110",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_15"
+    },
+    "0127": {
+      "page": "111",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 111",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_15"
+    },
+    "0128": {
+      "page": "112",
+      "kind": "body",
+      "book": "III",
+      "section": "Liber III p. 112",
+      "language": "la",
+      "unit": "sphaerica/liber_iii/prop_15"
+    },
+    "0129": {
+      "page": "",
+      "kind": "blank",
+      "book": "",
+      "section": "blank",
+      "language": "la",
+      "unit": ""
+    }
+  },
+  "units": [
+    {
+      "slug": "liber_i/praefatio",
+      "unit_id": "sphaerica/liber_i/praefatio",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 1,
+      "canonical_id": "Praefatio",
+      "la_breadcrumb_title": "Praefatio (Latin)",
+      "la_title": "Benevolo Lectori (*Praefatio Costardi*, Halley 1758)",
+      "la_rubric": "*Ex Praefatione Georgii Costardi, A.M. (Oxonii: Sumptibus Academicis, 1758, pp. [i]–[viii])*",
+      "la_anchors": [
+        "praefatio-costardi-la"
+      ],
+      "en_anchors": [
+        "liber-i-praefatio",
+        "praefatio-costardi"
+      ],
+      "folios": [
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016"
+      ],
+      "pages": "[i]–[viii]"
+    },
+    {
+      "slug": "liber_i/definitiones",
+      "unit_id": "sphaerica/liber_i/definitiones",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 2,
+      "canonical_id": "I.Def",
+      "la_breadcrumb_title": "Definitiones I–VI (Latin)",
+      "la_title": "Lib. I — Definitiones (*Halley 1758, p. 1*)",
+      "la_rubric": "*Textus Diplomaticus ex Editione Halleii (Oxonii, 1758, p. 1)*",
+      "la_anchors": [
+        "definitiones-lib-i-la"
+      ],
+      "en_anchors": [
+        "liber-i-definitiones",
+        "definitiones-lib-i"
+      ],
+      "folios": [
+        "0017"
+      ],
+      "pages": "1"
+    },
+    {
+      "slug": "liber_i/prop_01",
+      "unit_id": "sphaerica/liber_i/prop_01",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 3,
+      "canonical_id": "I.1",
+      "la_breadcrumb_title": "Proposition I.1 (Latin)",
+      "la_title": "Prop. I. Probl. (*Halley 1758, p. 2*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. I (Halley 1758, p. 2)*",
+      "la_anchors": [
+        "sphaerica-i-1-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-1",
+        "sphaerica-i-1"
+      ],
+      "folios": [
+        "0018"
+      ],
+      "pages": "2"
+    },
+    {
+      "slug": "liber_i/prop_04",
+      "unit_id": "sphaerica/liber_i/prop_04",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 4,
+      "canonical_id": "I.4",
+      "la_breadcrumb_title": "Proposition I.4 (Latin)",
+      "la_title": "Prop. IV. Theor. (*Halley 1758, pp. 5–6*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. IV. Theor. (Halley 1758, pp. 5–6)*",
+      "la_anchors": [
+        "sphaerica-i-4-la",
+        "liber-i-prop-04-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-4-5",
+        "liber-i-prop-04",
+        "sphaerica-i-4"
+      ],
+      "folios": [
+        "0021",
+        "0022"
+      ],
+      "pages": "5–6"
+    },
+    {
+      "slug": "liber_i/prop_05",
+      "unit_id": "sphaerica/liber_i/prop_05",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 5,
+      "canonical_id": "I.5",
+      "la_breadcrumb_title": "Proposition I.5 (Latin)",
+      "la_title": "Prop. V. Theor. (*Halley 1758, pp. 6–7*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. V. Theor. (Halley 1758, pp. 6–7)*",
+      "la_anchors": [
+        "sphaerica-i-5-la",
+        "liber-i-prop-05-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-05",
+        "sphaerica-i-5"
+      ],
+      "folios": [
+        "0022",
+        "0023"
+      ],
+      "pages": "6–7"
+    },
+    {
+      "slug": "liber_i/prop_08",
+      "unit_id": "sphaerica/liber_i/prop_08",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 6,
+      "canonical_id": "I.8",
+      "la_breadcrumb_title": "Proposition I.8 (Latin)",
+      "la_title": "Prop. VIII. Theor. (*Halley 1758, pp. 8–9*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. VIII. Theor. (Halley 1758, pp. 8–9)*",
+      "la_anchors": [
+        "sphaerica-i-8-la",
+        "liber-i-prop-08-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-8-10",
+        "liber-i-prop-08",
+        "sphaerica-i-8"
+      ],
+      "folios": [
+        "0024",
+        "0025"
+      ],
+      "pages": "8–9"
+    },
+    {
+      "slug": "liber_i/prop_09",
+      "unit_id": "sphaerica/liber_i/prop_09",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 7,
+      "canonical_id": "I.9",
+      "la_breadcrumb_title": "Proposition I.9 (Latin)",
+      "la_title": "Prop. IX. Theor. (*Halley 1758, p. 9*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. IX. Theor. (Halley 1758, p. 9)*",
+      "la_anchors": [
+        "sphaerica-i-9-la",
+        "liber-i-prop-09-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-09",
+        "sphaerica-i-9"
+      ],
+      "folios": [
+        "0025"
+      ],
+      "pages": "9"
+    },
+    {
+      "slug": "liber_i/prop_10",
+      "unit_id": "sphaerica/liber_i/prop_10",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 8,
+      "canonical_id": "I.10",
+      "la_breadcrumb_title": "Proposition I.10 (Latin)",
+      "la_title": "Prop. X. Theor. (*Halley 1758, pp. 9–10*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. X. Theor. (Halley 1758, pp. 9–10)*",
+      "la_anchors": [
+        "sphaerica-i-10-la",
+        "liber-i-prop-10-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-10",
+        "sphaerica-i-10"
+      ],
+      "folios": [
+        "0025",
+        "0026"
+      ],
+      "pages": "9–10"
+    },
+    {
+      "slug": "liber_i/prop_11",
+      "unit_id": "sphaerica/liber_i/prop_11",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 9,
+      "canonical_id": "I.11",
+      "la_breadcrumb_title": "Proposition I.11 (Latin)",
+      "la_title": "Prop. XI. Theor. — De Excessu Trium Angulorum (*Halley 1758, p. 11*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. XI (Halley 1758, p. 11)*",
+      "la_anchors": [
+        "sphaerica-i-11-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-11",
+        "sphaerica-i-11"
+      ],
+      "folios": [
+        "0027"
+      ],
+      "pages": "11"
+    },
+    {
+      "slug": "liber_i/prop_17",
+      "unit_id": "sphaerica/liber_i/prop_17",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 10,
+      "canonical_id": "I.17",
+      "la_breadcrumb_title": "Proposition I.17 (Latin)",
+      "la_title": "Prop. XVII. Theor. — De Aequalitate Triangulorum Aequiangulorum (*Halley 1758, pp. 18–19*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. XVII (Halley 1758, pp. 18–19)*",
+      "la_anchors": [
+        "sphaerica-i-17-la"
+      ],
+      "en_anchors": [
+        "liber-i-prop-17",
+        "sphaerica-i-17"
+      ],
+      "folios": [
+        "0034",
+        "0035"
+      ],
+      "pages": "18–19"
+    },
+    {
+      "slug": "liber_ii/prop_01",
+      "unit_id": "sphaerica/liber_ii/prop_01",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 1,
+      "canonical_id": "II.1",
+      "la_breadcrumb_title": "Proposition II.1 (Latin)",
+      "la_title": "Prop. I. Probl. (*Halley 1758, pp. 48–49*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. I (Halley 1758, pp. 48–49)*",
+      "la_anchors": [
+        "sphaerica-ii-1-la"
+      ],
+      "en_anchors": [
+        "liber-ii-prop-1",
+        "sphaerica-ii-1"
+      ],
+      "folios": [
+        "0064",
+        "0065"
+      ],
+      "pages": "48–49"
+    },
+    {
+      "slug": "liber_ii/prop_10",
+      "unit_id": "sphaerica/liber_ii/prop_10",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 2,
+      "canonical_id": "II.10",
+      "la_breadcrumb_title": "Proposition II.10 (Latin)",
+      "la_title": "Proposition II.10 — Censura Theodosii & Theorema Universale (Latin)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. X & Censura Theodosii (Halley 1758, pp. 75–76)*",
+      "la_anchors": [
+        "sphaerica-ii-10-la"
+      ],
+      "en_anchors": [
+        "liber-ii-prop-10",
+        "sphaerica-ii-10"
+      ],
+      "folios": [
+        "0091",
+        "0092"
+      ],
+      "pages": "75–76"
+    },
+    {
+      "slug": "liber_ii/prop_11",
+      "unit_id": "sphaerica/liber_ii/prop_11",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 3,
+      "canonical_id": "II.11",
+      "la_breadcrumb_title": "Proposition II.11 (Latin)",
+      "la_title": "Prop. XI. (*Halley 1758, pp. 76–77*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XI (Halley 1758, pp. 76–77)*",
+      "la_anchors": [
+        "sphaerica-ii-11-la",
+        "liber-ii-prop-11-la"
+      ],
+      "en_anchors": [
+        "liber-ii-prop-11-12",
+        "liber-ii-prop-11",
+        "sphaerica-ii-11"
+      ],
+      "folios": [
+        "0092",
+        "0093"
+      ],
+      "pages": "76–77"
+    },
+    {
+      "slug": "liber_ii/prop_12",
+      "unit_id": "sphaerica/liber_ii/prop_12",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 4,
+      "canonical_id": "II.12",
+      "la_breadcrumb_title": "Proposition II.12 (Latin)",
+      "la_title": "Prop. XII. (*Halley 1758, pp. 77–78*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XII (Halley 1758, pp. 77–78)*",
+      "la_anchors": [
+        "sphaerica-ii-12-la",
+        "liber-ii-prop-12-la",
+        "sphaerica-ii-11-12-la"
+      ],
+      "en_anchors": [
+        "liber-ii-prop-12",
+        "sphaerica-ii-12",
+        "sphaerica-ii-11-12"
+      ],
+      "folios": [
+        "0093",
+        "0094"
+      ],
+      "pages": "77–78"
+    },
+    {
+      "slug": "liber_ii/prop_13",
+      "unit_id": "sphaerica/liber_ii/prop_13",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 5,
+      "canonical_id": "II.13",
+      "la_breadcrumb_title": "Proposition II.13 (Latin)",
+      "la_title": "Prop. XIII. (*Halley 1758, pp. 78–79*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XIII (Halley 1758, pp. 78–79)*",
+      "la_anchors": [
+        "sphaerica-ii-13-la",
+        "liber-ii-prop-13-la"
+      ],
+      "en_anchors": [
+        "liber-ii-prop-13",
+        "sphaerica-ii-13"
+      ],
+      "folios": [
+        "0094",
+        "0095"
+      ],
+      "pages": "78–79"
+    },
+    {
+      "slug": "liber_iii/prop_01",
+      "unit_id": "sphaerica/liber_iii/prop_01",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 1,
+      "canonical_id": "III.1",
+      "la_breadcrumb_title": "Proposition III.1 (Latin)",
+      "la_title": "Proposition III.1 — Prop. I. Theor. (Latin, Halley 1758)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. I. Theor. (Halley 1758, pp. 80–82)*",
+      "la_anchors": [
+        "sphaerica-iii-1-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-01",
+        "sphaerica-iii-1"
+      ],
+      "folios": [
+        "0096",
+        "0097"
+      ],
+      "pages": "80–81"
+    },
+    {
+      "slug": "liber_iii/scholion",
+      "unit_id": "sphaerica/liber_iii/scholion",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 2,
+      "canonical_id": "III.scholion",
+      "la_breadcrumb_title": "Halley's Scholion (Latin)",
+      "la_title": "Scholion Edm. Halleii — De Vocibus Sinus, Nekhohoth & Figura Catha (Latin)",
+      "la_rubric": "*Scholion Clarissimi Editoris Edmundi Halleii (Oxford 1758, p. 82)*",
+      "la_anchors": [
+        "sphaerica-iii-scholion-la"
+      ],
+      "en_anchors": [
+        "liber-iii-scholion",
+        "sphaerica-iii-scholion"
+      ],
+      "folios": [
+        "0098"
+      ],
+      "pages": "82"
+    },
+    {
+      "slug": "liber_iii/lemma_01",
+      "unit_id": "sphaerica/liber_iii/lemma_01",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 3,
+      "canonical_id": "III.Lemma.1",
+      "la_breadcrumb_title": "Lemma I (Latin)",
+      "la_title": "Lemma I. (*Halley 1758, p. 83*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*",
+      "la_anchors": [
+        "sphaerica-iii-lemmata-la",
+        "sphaerica-iii-lemma-1-la",
+        "liber-iii-lemma-01-la"
+      ],
+      "en_anchors": [
+        "liber-iii-lemmata",
+        "sphaerica-iii-lemmata",
+        "liber-iii-lemma-01",
+        "sphaerica-iii-lemma-1"
+      ],
+      "folios": [
+        "0099"
+      ],
+      "pages": "83"
+    },
+    {
+      "slug": "liber_iii/lemma_02",
+      "unit_id": "sphaerica/liber_iii/lemma_02",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 4,
+      "canonical_id": "III.Lemma.2",
+      "la_breadcrumb_title": "Lemma II (Latin)",
+      "la_title": "Lemma II. (*Halley 1758, pp. 83–84*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Lemma II (Halley 1758, pp. 83–84)*",
+      "la_anchors": [
+        "sphaerica-iii-lemma-2-la",
+        "liber-iii-lemma-02-la"
+      ],
+      "en_anchors": [
+        "liber-iii-lemma-02",
+        "sphaerica-iii-lemma-2"
+      ],
+      "folios": [
+        "0099",
+        "0100"
+      ],
+      "pages": "83–84"
+    },
+    {
+      "slug": "liber_iii/prop_02",
+      "unit_id": "sphaerica/liber_iii/prop_02",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 6,
+      "canonical_id": "III.2",
+      "la_breadcrumb_title": "Proposition III.2 (Latin)",
+      "la_title": "Prop. II. Theor. (*Halley 1758, pp. 86–87*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. II. Theor. (Halley 1758, pp. 86–87)*",
+      "la_anchors": [
+        "sphaerica-iii-2-3-la",
+        "sphaerica-iii-2-la",
+        "liber-iii-prop-02-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-02-03",
+        "sphaerica-iii-2-3",
+        "liber-iii-prop-02",
+        "sphaerica-iii-2"
+      ],
+      "folios": [
+        "0102",
+        "0103"
+      ],
+      "pages": "86–87"
+    },
+    {
+      "slug": "liber_iii/prop_03",
+      "unit_id": "sphaerica/liber_iii/prop_03",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 7,
+      "canonical_id": "III.3",
+      "la_breadcrumb_title": "Proposition III.3 (Latin)",
+      "la_title": "Prop. III. Theor. (*Halley 1758, pp. 87–88*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. III. Theor. (Halley 1758, pp. 87–88)*",
+      "la_anchors": [
+        "sphaerica-iii-3-la",
+        "liber-iii-prop-03-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-03",
+        "sphaerica-iii-3"
+      ],
+      "folios": [
+        "0103",
+        "0104"
+      ],
+      "pages": "87–88"
+    },
+    {
+      "slug": "liber_iii/prop_06",
+      "unit_id": "sphaerica/liber_iii/prop_06",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 8,
+      "canonical_id": "III.6",
+      "la_breadcrumb_title": "Proposition III.6 (Latin)",
+      "la_title": "Proposition III.6 — De Bisectione Anguli Sphaerici (Latin)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. VI. Theor. (Halley 1758, pp. 91–92)*",
+      "la_anchors": [
+        "sphaerica-iii-6-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-06",
+        "sphaerica-iii-6"
+      ],
+      "folios": [
+        "0107"
+      ],
+      "pages": "91"
+    },
+    {
+      "slug": "liber_iii/prop_08",
+      "unit_id": "sphaerica/liber_iii/prop_08",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 9,
+      "canonical_id": "III.8",
+      "la_breadcrumb_title": "Proposition III.8 (Latin)",
+      "la_title": "Proposition III.8 — De Sectione Harmonica Sphaerica (Latin)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. VIII. Theor. (Halley 1758, pp. 93–95)*",
+      "la_anchors": [
+        "sphaerica-iii-8-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-08",
+        "sphaerica-iii-8"
+      ],
+      "folios": [
+        "0109",
+        "0110"
+      ],
+      "pages": "93–94"
+    },
+    {
+      "slug": "liber_iii/prop_09",
+      "unit_id": "sphaerica/liber_iii/prop_09",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 10,
+      "canonical_id": "III.9",
+      "la_breadcrumb_title": "Proposition III.9 (Latin)",
+      "la_title": "Proposition III.9 — De Concursu Bisectorum (Latin)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. IX. Theor. (Halley 1758, p. 95)*",
+      "la_anchors": [
+        "sphaerica-iii-9-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-09",
+        "sphaerica-iii-9"
+      ],
+      "folios": [
+        "0111"
+      ],
+      "pages": "95"
+    },
+    {
+      "slug": "liber_iii/prop_10",
+      "unit_id": "sphaerica/liber_iii/prop_10",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 11,
+      "canonical_id": "III.10",
+      "la_breadcrumb_title": "Proposition III.10 (Latin)",
+      "la_title": "Proposition III.10 — De Concursu Perpendicularium (Latin)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. X. Theor. (Halley 1758, pp. 95–97)*",
+      "la_anchors": [
+        "sphaerica-iii-10-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-10",
+        "sphaerica-iii-10"
+      ],
+      "folios": [
+        "0111",
+        "0112"
+      ],
+      "pages": "95–96"
+    },
+    {
+      "slug": "liber_iii/prop_11",
+      "unit_id": "sphaerica/liber_iii/prop_11",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 12,
+      "canonical_id": "III.11",
+      "la_breadcrumb_title": "Proposition III.11 (Latin)",
+      "la_title": "Prop. XI. Theor. (*Halley 1758, pp. 97–99*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XI. Theor. (Halley 1758, pp. 97–99)*",
+      "la_anchors": [
+        "sphaerica-iii-11-25-la",
+        "sphaerica-iii-11-la",
+        "liber-iii-prop-11-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-11-25",
+        "sphaerica-iii-11-25",
+        "liber-iii-prop-11",
+        "sphaerica-iii-11"
+      ],
+      "folios": [
+        "0113",
+        "0114",
+        "0115"
+      ],
+      "pages": "97–99"
+    },
+    {
+      "slug": "liber_iii/prop_12",
+      "unit_id": "sphaerica/liber_iii/prop_12",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 13,
+      "canonical_id": "III.12",
+      "la_breadcrumb_title": "Proposition III.12 (Latin)",
+      "la_title": "Prop. XII. (*Halley 1758, pp. 99–101*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XII (Halley 1758, pp. 99–101)*",
+      "la_anchors": [
+        "sphaerica-iii-12-la",
+        "liber-iii-prop-12-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-12",
+        "sphaerica-iii-12"
+      ],
+      "folios": [
+        "0115",
+        "0116",
+        "0117"
+      ],
+      "pages": "99–101"
+    },
+    {
+      "slug": "liber_iii/prop_13",
+      "unit_id": "sphaerica/liber_iii/prop_13",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 14,
+      "canonical_id": "III.13",
+      "la_breadcrumb_title": "Proposition III.13 (Latin)",
+      "la_title": "Prop. XIII. (*Halley 1758, pp. 101–104*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XIII (Halley 1758, pp. 101–104)*",
+      "la_anchors": [
+        "sphaerica-iii-13-la",
+        "liber-iii-prop-13-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-13",
+        "sphaerica-iii-13"
+      ],
+      "folios": [
+        "0117",
+        "0118",
+        "0119",
+        "0120"
+      ],
+      "pages": "101–104"
+    },
+    {
+      "slug": "liber_iii/prop_14",
+      "unit_id": "sphaerica/liber_iii/prop_14",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 15,
+      "canonical_id": "III.14",
+      "la_breadcrumb_title": "Proposition III.14 (Latin)",
+      "la_title": "Prop. XIV. Theor. (*Halley 1758, pp. 104–107*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XIV. Theor. (Halley 1758, pp. 104–107)*",
+      "la_anchors": [
+        "sphaerica-iii-14-la",
+        "liber-iii-prop-14-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-14",
+        "sphaerica-iii-14"
+      ],
+      "folios": [
+        "0120",
+        "0121",
+        "0122",
+        "0123"
+      ],
+      "pages": "104–107"
+    },
+    {
+      "slug": "liber_iii/prop_15",
+      "unit_id": "sphaerica/liber_iii/prop_15",
+      "edition": "halley_1758_menelai_sphaericorum",
+      "order": 16,
+      "canonical_id": "III.15",
+      "la_breadcrumb_title": "Proposition III.15 (Latin)",
+      "la_title": "Prop. XV. Theor. (*Halley 1758, pp. 107–112*)",
+      "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XV. Theor. (Halley 1758, pp. 107–112)*",
+      "la_anchors": [
+        "sphaerica-iii-15-la",
+        "liber-iii-prop-15-la"
+      ],
+      "en_anchors": [
+        "liber-iii-prop-15",
+        "sphaerica-iii-15"
+      ],
+      "folios": [
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128"
+      ],
+      "pages": "107–112"
+    }
+  ],
+  "collections": [
+    {
+      "path": "",
+      "title": "Spherics",
+      "anchors": [
+        "menelaus-index",
+        "sphaerica-index"
+      ],
+      "meta": {
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "layout": "book",
+        "title": "Spherics",
+        "nav_title": "Spherics",
+        "breadcrumb_title": "Spherics",
+        "book_title": "Spherics",
+        "book_subtitle": "Menelai Sphaericorum Libri III — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
+        "author": "Menelaus of Alexandria",
+        "series": "GEOMETOR Classical Canon · Critical 4-Track Book Codex",
+        "publisher": "GEOMETOR Scriptorium (ex Editionibus Halleii 1758, Heiberg 1898 et Björnbo 1902)",
+        "location": "Alexandriae / Romae / Oxonii",
+        "year": "100",
+        "year_label": "ca. 100 CE",
+        "edition_year": "1758",
+        "folio": "halley_1758_menelai_sphaericorum:0007",
+        "folios": "halley_1758_menelai_sphaericorum:0007",
+        "tracks": "English: index | Latin: title-la | Summary: summary",
+        "excerpt": "Menelaus of Alexandria's foundational treatise on spherical geometry, introducing intrinsic spherical triangles, the Menelaus transversal theorem, and harmonic cross-ratios.",
+        "kicker": "Three-Witness Critical Edition · 1758 / 1898 / 1902 · Books I–III · 31 Atomic Sections",
+        "description": "Reconstructed across four synchronized tracks (English · Latin · Summary · Notes) and linked primary-source folios from Edmond Halley's 1758 Oxford Latin edition, J. L. Heiberg's 1898 Greek Almagest witness, and Axel Björnbo's 1902 study.",
+        "card_image": "_static/figures/spherical-menelaus-3d.svg",
+        "media_style": "vector"
+      },
+      "rubric": "*Menelai Sphaericorum Libri III* — Menelaus of Alexandria (ed. Edmond Halley, 1758)",
+      "title_page_lines": [
+        ":person:`MENELAI ALEXANDRINI <menelaus>`",
+        "*(ca. 70 – ca. 140 CE · Observed at Rome, 98 CE)*",
+        "|",
+        "**SPHAERICORUM LIBRI TRES**",
+        "Canonical Books I–III · Halley Oxford Latin (:cite:`1758 <halley-1758>`) & Ptolemy *Syntaxis* I.13 Polytonic Greek (:cite:`Heiberg 1898 <ptolemy-almagest-i-13>`)",
+        "With :person:`George Costard <costard>`'s *Praefatio*, :person:`Francesco Maurolico <maurolico>` (:cite:`1558 <maurolico-1558>`) & :person:`Axel Anthon Björnbo <bjornbo>` (:cite:`1902 <bjornbo-1902>`) Collation",
+        "Original English Translation, Verbatim Latin & Greek Tracks, Analytical Summaries & Exact ``SymPy`` / ``geometor.model`` Commentary"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Treatise Books",
+      "collection": {
+        "docs": [
+          "liber_i/index",
+          "liber_ii/index",
+          "liber_iii/index"
+        ],
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :ref:`Cross-Tradition Concordance (Halley 1758 · Maurolico 1558 · Björnbo 1902 · Almagest I.13 · Euclid · GEOMETOR) <concordance>`\n* :ref:`Bibliography — Public-Domain Critical Editions & Studies (18 Entries) <bibliography>`\n* :ref:`People — Biographical Register of Geometers, Translators & Editors (22 Persons) <persons>`\n* :ref:`Glossary — Greek, Latin, Arabic, Hebrew & Projective Lexicon (15 Terms) <glossary>`",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   summary\n   concordance\n   people/index\n   glossary\n   title-la"
+      ]
+    },
+    {
+      "path": "liber_i",
+      "title": "Book I: Intrinsic Spherical Triangles, Congruence & Excess",
+      "anchors": [
+        "unit-1",
+        "unit-1-en",
+        "unit-1-la",
+        "unit-1-summary",
+        "unit-1-notes",
+        "liber-i",
+        "liber-i-index"
+      ],
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "canonical_id": "Book I",
+        "breadcrumb_title": "Book I",
+        "title": "Book I: Intrinsic Spherical Triangles, Congruence & Excess",
+        "nav_title": "Book I",
+        "folio": "halley_1758_menelai_sphaericorum:0017",
+        "folios": "halley_1758_menelai_sphaericorum:0017",
+        "excerpt": "Intrinsic axiomatic geometry of spherical triangles on S^2, spherical congruence theorems (SAS, SSS, ASA, AAA), and the discovery of positive spherical excess."
+      },
+      "rubric": "*Menelai Alexandrini Sphaericorum Liber Primus* — Edmond Halley (1758, pp. [i]–[viii], 1–47)",
+      "intro": [
+        "In Book I, :person:`Menelaus of Alexandria <menelaus>` creates the intrinsic axiomatic science of spherical geometry on :math:`S^2`. Moving decisively beyond the three-dimensional solid-geometry and plane-slicing methods of :person:`Theodosius of Bithynia <theodosius>`, Menelaus defines a **spherical triangle** (:term:`triangulum sphaericum <triangulum-sphaericum>`) directly upon the curved surface of the sphere as a space enclosed by three arcs of great circles, each strictly less than a semicircle (:term:`circulus magnus <circulus-magnus>`).",
+        "Through a rigorous sequence of direct polar-circle constructions—eliminating bodily superposition and avoiding *reductio ad absurdum* wherever possible—Book I establishes spherical angle transfer, SAS congruence, the spherical triangle inequality, the direct converse Hinge Theorem, the semicircle exterior-angle trichotomy, the historic demonstration of positive spherical angle-sum excess (:math:`A + B + C > \\pi`), and AAA spherical congruence."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Sections & Propositions",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_ii",
+      "title": "Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities",
+      "anchors": [
+        "unit-2",
+        "unit-2-en",
+        "unit-2-la",
+        "unit-2-summary",
+        "unit-2-notes",
+        "liber-ii",
+        "liber-ii-index"
+      ],
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "canonical_id": "Book II",
+        "breadcrumb_title": "Book II",
+        "title": "Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities",
+        "nav_title": "Book II",
+        "folio": "halley_1758_menelai_sphaericorum:0064",
+        "folios": "halley_1758_menelai_sphaericorum:0064",
+        "excerpt": "Cevian transversals across spherical triangles, monotonic arc-difference inequalities, and the universal critique and supersession of Theodosius's Sphaerica Book III."
+      },
+      "rubric": "*Menelai Alexandrini Sphaericorum Liber Secundus* — Edmond Halley (1758, pp. 48–79)",
+      "epigraph": {
+        "quotes": [
+          "*\"Having therefore premised these demonstrations, we have subjoined what follows in order to verify the propositions contained in the book of Theodosius On the Sphere, together with their converses—yet in a manner more universal and such as compels assent, both for establishing the first principles and for demonstrating the things written previously, some of which indeed scarcely appear sufficiently firm.\"*"
+        ],
+        "attribution": ":person:`Menelaus of Alexandria <menelaus>`, *Sphaerica* Book II (Halley 1758, p. 75)"
+      },
+      "intro": [
+        "Where Book I established the pure intrinsic geometry of an isolated spherical triangle, Book II (*Propositions II.1, II.10–II.13*, Halley pp. 48–79) applies those triangle inequalities to families of great circles cutting across an oblique great circle (such as the ecliptic) and systems of parallel circles (diurnal parallels to the celestial equator), collapsing tedious 3D chord cases into universal synthetic theorems on :math:`S^2`."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Sections & Propositions",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_iii",
+      "title": "Book III: The Transversal Theorem, Sines & Harmonic Pencils",
+      "anchors": [
+        "unit-3",
+        "unit-3-en",
+        "unit-3-la",
+        "unit-3-summary",
+        "unit-3-notes",
+        "unit-4",
+        "unit-4-en",
+        "unit-4-la",
+        "unit-4-summary",
+        "unit-4-notes",
+        "liber-iii",
+        "liber-iii-index"
+      ],
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "canonical_id": "Book III",
+        "breadcrumb_title": "Book III",
+        "title": "Book III: The Transversal Theorem, Sines & Harmonic Pencils",
+        "nav_title": "Book III",
+        "folio": "halley_1758_menelai_sphaericorum:0096",
+        "folios": "halley_1758_menelai_sphaericorum:0096",
+        "excerpt": "The foundational quantitative treatise of spherical trigonometry: the Menelaus Transversal Theorem (Figura Catha), the Spherical Law of Sines, harmonic cross-ratio pencils, and the concurrency of spherical altitudes."
+      },
+      "rubric": "*Menelai Alexandrini Sphaericorum Liber Tertius* — Edmond Halley (1758, pp. 80–112) & Claudius Ptolemy (1898, pp. 68–76)",
+      "intro": [
+        "Book III is the mathematical pinnacle of the *Sphaerica* and the foundational cornerstone of spherical trigonometry in world mathematics. Where Books I and II establish the synthetic geometry of spherical triangles and rising-time inequalities, Book III develops the **exact quantitative chord/sine metric**:",
+        "1. **The Menelaus Transversal Theorem (*Theorema Menelai* / *Figura Catha*, Prop. III.1, Halley pp. 80–82)**: Transfers the six-segment complete quadrilateral ratio across great circles via central gnomonic projection from the sphere center to planar chord triangles.\n2. **Foundations of Trigonometry (Lemmata I–II, Ptolemy *Almagest* I.13 & Props. III.2–III.3)**: Establishes the Planar Menelaus Theorem, the Chord-Sine projection lemma, the **Spherical Law of Sines**, and the right-spherical-triangle canon.\n3. **Harmonic Pencils & Concurrencies (Props. III.6, III.8–III.10)**: Proves the internal and external angle-bisector theorem in sines, spherical harmonic division and 4-ray cross-ratio pencil invariance, the concurrence of angle bisectors (incenter), and the crowning three-transversal proof of the **concurrency of spherical altitudes** (orthocenter) fifteen centuries before Ceva and Poncelet.\n4. **Astronomical Rising Times (Props. III.11–III.15)**: Concludes with exact arc-difference ratio bounds and small-circle extremum inequalities (numbered III.11–III.25 in Abū Naṣr Manṣūr's Arabic redaction) governing ancient and medieval spherical astronomy."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Sections & Propositions",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
+}

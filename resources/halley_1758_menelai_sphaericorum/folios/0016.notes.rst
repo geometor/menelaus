@@ -1,0 +1,20 @@
+Folio 0016 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ VIII ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[viii]``).
+- **Running header:** None.
+- **Quire signature / catchword:** None (concluding page of Costard's *Praefatio*).
+- **Section / boundaries:** Final page of George Costard's *Praefatio* (*Benevolo Lectori*): critiques Mersenne's undocumented additions to Menelaus, discusses the variant name *Mileus* / *Milieus* (citing Vossius on Luca Gaurico, the two Bodleian Hebrew manuscripts, and the Arabic Selden manuscripts), and concludes with the valediction (*Vale, & Conatibus nostris fave.*).
+- **Footnotes / citations:** Three numbered footnotes (27–29):
+  27. ``De Mathes. cap. 34. §. 12.`` (Gerhard Johann Vossius, *De Universae Mathesios Natura et Constitutione*).
+  28. ``Hunting. No. 16.``
+  29. ``Hunting. No. 96. Sed duobus illis Codicibus Arabicis Seld. Nomen plenius effertur مانالاوس Manalaus.``
+- **Hebrew & Arabic citations:**
+  - Hebrew (paragraph 2): ``מילאוס`` (*Mīlā'ūs*, glossed *Mileus*, citing *Hunting. No. 16*) and ``מיליאוס`` (*Mīlī'ūs*, glossed *Milieus*, citing *Hunting. No. 96*).
+  - Arabic (footnote 29): ``مانالاوس`` (*Mānālāwus*, glossed *Manalaus*, citing the two Bodleian Selden Arabic manuscripts).
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``eſſet``, ``ſuum``, ``expreſſiſſet``, ``conſtaret``, ``ſaltem``, ``Propoſitionum``, ``longiſſime``, ``Merſenni``, ``Suſpicio``, ``ſit``, ``ſecundum``, ``inſcribat``, ``Merſennus``, ``ſic``, ``Eccleſiaſtico``, ``Voſſius``, ``ſive``, ``utriſque``, ``uſi``, ``ſunt``, ``intereſſe``, ``noſtris``, ``Matheſ.``).
+  - Ligatures (``æ`` -> ``ae``): ``prædictis``, ``Græcis``, ``Hæc``, ``quæ``.
+  - Typography: Hanging line-initial ``“`` marks on lines 15–19 collapsed to standard quotation marks; ``No.`` in footnotes 28–29 transcribed as ``N\ :sup:`o.```.
+- **Cross-folio continuity:** Opens with ``magis`` completing ``Unde`` from folio ``0015``. Closes Costard's *Praefatio*; Book I of Menelaus (*Sphaericorum Lib. I*) opens on folio ``0017`` (p. 1).

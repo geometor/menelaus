@@ -1,0 +1,23 @@
+:folio: 0036
+:page: 20
+:book: I
+:section: Prop. XVIII
+:title: Prop. XVIII (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+sit aequalis semicirculo, erit arcus ``ΑΒ`` aequalis arcui ``ΔΕ``. Quod si fuerint ``ΑΓ``, ``ΕΖ`` simul majores semicirculo, erit arcus ``ΑΒ`` major quam ``ΔΕ``. Si vero ``ΑΓ``, ``ΕΖ`` minores sint semicirculo, erit etiam arcus ``ΑΒ`` minor arcu ``ΔΕ``.
+
+Producatur ``ΑΓ`` ad ``Θ``, ita ut ``ΓΘ`` sit aequalis ipsi ``ΕΖ``; atque etiam ``ΒΓ`` ad ``Ι``, ita ut ``ΓΙ`` sit aequalis arcui ``ΔΖ``; & describatur ``ΘΙ`` arcus circuli magni: ac manifestum est eum aequalem esse arcui ``ΔΕ``, ob angulum ``Ζ`` aequalem angulo ``Γ``.
+
+Sint jam arcus ``ΑΓ``, ``ΕΖ`` aequales semicirculo, adeoque arcus ``ΑΓΘ`` erit semicirculus; quare si producatur arcus ``ΑΒ`` transibit per ``Θ``. Ducatur ille, sitque arcus ``ΒΘ``.
+
+Itaque quoniam angulus ``Ι`` aequalis est angulo ``Δ``, & angulus ``Δ`` aequalis est angulo ``Β``, erit angulus ``Ι`` aequalis angulo ``Β``. Est autem angulus ``Β``, exterior trianguli ``ΒΘΙ``, aequalis interiori & opposito angulo ``Ι``; quare duo arcus ``ΒΘ``, ``ΘΙ`` aequales sunt semicirculo. Sed arcus ``ΑΒΘ`` semicirculus est; quare arcus ``ΑΒΘ`` aequalis est utrisque ``ΒΘ``, ``ΘΙ``; & sublato communi arcu ``ΒΘ``, reliquus ``ΑΒ`` aequalis erit reliquo ``ΘΙ``. Est autem ``ΘΙ`` ipsi ``ΔΕ`` aequalis, quare arcus ``ΑΒ`` aequalis est arcui ``ΔΕ``.
+
+Dico insuper arcum ``ΔΖ`` majorem esse arcu ``ΒΓ``. Etenim angulus ``ΓΘΙ`` aequalis est angulo ``Ε``, & angulus ``Ε`` major est angulo ``Α``; quare angulus ``ΓΘΙ`` major est angulo ``Α``. Constituatur (*per 1*\ :sup:`mam` *huj.*) ad punctum ``Θ`` in arcu ``ΘΙ`` angulus ``ΙΘΚ`` aequalis angulo ``Α``. Cumque angulus ``Ι``, per nuper demonstrata, aequalis sit angulo ``Β``, & angulus ``ΙΘΚ`` aequalis angulo ``Α``, ac duo arcus, super quos sunt aequales anguli, aequales; erunt arcus reliqui aequales arcubus reliquis, quisque relativo suo; ac proinde arcus ``ΚΙ`` aequalis erit arcui ``ΓΒ``. Arcus vero ``ΓΙ`` major est arcu ``ΚΙ``, & ``ΓΙ`` aequalis est arcui ``ΔΖ``; quapropter ``ΔΖ`` major erit arcu ``ΓΒ``.
+
+Rursus sint ``ΑΓ``, ``ΖΕ`` simul sumpti minores semicirculo: dico ``ΑΒ`` esse minorem quam ``ΔΕ``.
+
+Producantur arcus ``ΓΘ``, ``ΓΙ``, eo quo fecimus modo in praecedente figura, & ducatur ``ΘΙ`` arcus circuli magni. Quoniam vero ar-

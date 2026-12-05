@@ -1,0 +1,20 @@
+Folio 0037 Notes (p. 21)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``21`` (top right).
+- **Printed page number**: 21.
+- **Quire signature**: none.
+- **Catchword**: ``ΑΓ,`` (bottom right), continuing ``Quoniam autem duo arcus`` onto p. 22 (folio 0038).
+- **Proposition / section boundaries**:
+  - Continuation of Book I, Prop. XVIII: completes Case 2 (``ΑΓ + ΕΖ <`` semicircle, proving ``ΑΒ < ΔΕ`` and ``ΔΖ > ΒΓ``, ending ``Q. E. D.``), and opens Case 3 (``ΑΓ + ΕΖ >`` semicircle).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside paragraph 2, showing spherical figure ``ΑΒΓΝΙΛΘΚ`` on the left and triangle ``ΔΕΖ`` on the right. No calibrated vector crop exists yet.
+- **Orthographic normalizations & paleographic notes**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *ſunt*, *ſemicirculo*, *tranſit*, *oſtendimus*, *Oſtenſus*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *praecedentibus*, *praeterea*).
+  - Ampersands (`&`) preserved verbatim.
+  - Superscript ordinal citations normalized as ``(*per 10*\ :sup:`m.` *hujus*)`` and ``(*per 14*\ :sup:`m` *hujus*)``.
+  - Compositor slip preserved verbatim: line 32 prints ``ΑΝΙ`` (with horizontal crossbar on ``Α``) for mathematically required ``ΛΝΙ`` (cf. ``ΛΙ`` on the following line).
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-word from folio 0036 (p. 20): ``ar-`` / ``cus ΑΓ, ΕΖ ...``.
+  - Ends mid-sentence at ``Quoniam autem duo arcus``, continuing ``ΑΓ, ΕΖ excedunt ...`` on folio 0038 (p. 22).

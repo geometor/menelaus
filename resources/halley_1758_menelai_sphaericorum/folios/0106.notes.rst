@@ -1,0 +1,13 @@
+Folio 0106 — Philological Notes
+===============================
+
+- **Printed page number:** ``90`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; catchword ``arcûs`` (with 4th-declension genitive circumflex) at bottom right.
+- **Section / boundaries:** Continuation of the proof of Book III, Prop. V (3D stereometric proof using versines ``sinus versus`` and plane sections through the sphere center).
+- **Diagrams / non-text elements:** One full-width double geometric diagram placed between lines 9 and 10 (splitting ``ad angu-`` / ``los rectos``), depicting the two analogous spherical figures: left (``Γ, Α, Η, Λ, Κ, Ι, Β, Ρ, Θ``) and right (``Ζ, Δ, Μ, Π, Ο, Ξ, Ε, Σ, Ν``). Heavy ink bleed-through from folio ``0105`` (p. 89) across lines 17–28, verified at 4x magnification and via the exact point-to-point correspondence between the left and right figures.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſumma``, ``ſectiones``, ``eſt``, ``ipſi``, ``ſe``, ``oſtenſa``, ``utriuſque``, ``inſiſtit``, ``ſectio``, ``ſuper``, ``exiſtente``, ``ſive``, ``ſinus``, ``ejuſdemque``, ``verſus``, ``ſemicirculum``, ``ſinum``, ``verſum``, ``ſummæ``, ``ſit``, ``eſſe``, ``ſunt``, ``verſi``, ``ſicut``, ``oſtenſum``.
+  - Ligatures (``æ`` -> ``ae``): ``Sphæræ``, ``æqualis``, ``Sphærico``, ``ſummæ``, ``differentiæ``, ``æqualem``, ``æquales``.
+  - Preserved orthography: ``&``, ablative circumflexes ``Completâ``, ``alterâ``, ``Figurâ`` (line 20), upright Roman non-parenthetical citation ``per ostensa in prima I. hujus.`` (line 8).
+- **Cross-folio continuity:** Opens mid-sentence (``fiat ΑΙ summa...``) continuing ``ut`` from folio ``0105`` (p. 89); ends mid-sentence (``arcuum ΕΖ, ΖΔ, sive``), continued by ``arcûs`` on folio ``0107`` (p. 91).

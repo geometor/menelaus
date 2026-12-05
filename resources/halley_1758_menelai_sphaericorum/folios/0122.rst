@@ -1,0 +1,20 @@
+:folio: 0122
+:page: 106
+:book: III
+:section: Prop. XIV
+:title: Halley 1758 p. 106 — Liber III Prop. XIV
+:language: la
+:unit: sphaerica/liber_iii/prop_14
+:kind: body
+:status: verified
+
+.. picture:: 0122.g1.svg
+   :alt: Calibrated vector diagram for folio 0122.g1
+
+constabit arcum ``ΑΔ`` majorem habere rationem ad arcum ``ΔΒ`` quam habet arcus ``ΗΚ`` ad ``ΚΒ``, atque hanc rationem majorem esse ea quam habet ``ΘΛ`` ad ``ΛΒ``.
+
+Est enim sinus arcus ``ΑΜ`` ad sinum arcus ``ΗΝ`` sicut sinus arcus ``ΜΔ`` ad sinum ``ΚΝ``, & sinus arcus ``ΗΝ`` ad sinum ``ΘΣ`` sicut sinus ``ΚΝ`` ad sinum ``ΛΣ``, quia sunt inter se sicut sinus arcus ``ΜΒ`` ad sinum ``ΒΝ``, & ut sinus ``ΒΝ`` ad sinum ``ΒΣ``; ac proinde, argumento Scholii praecedentis, erit differentia arcuum ``ΑΜ``, ``ΗΝ`` ad differentiam arcuum ``ΗΝ``, ``ΘΣ`` in majori ratione quam differentia arcuum ``ΔΜ``, ``ΚΝ`` ad differentiam arcuum ``ΚΝ``, ``ΛΣ``; hoc est, differentia arcuum ``ΑΗ``, ``ΜΝ`` ad differentiam arcuum ``ΗΘ``, ``ΝΣ`` in majori erit ratione quam differentia arcuum ``ΔΚ``, ``ΜΝ`` ad differentiam arcuum ``ΚΛ``, ``ΝΣ``. Unde & ex praecedentibus consequitur, rationem arcus ``ΑΗ`` ad arcum ``ΗΘ`` majorem esse ratione arcus ``ΔΚ`` ad arcum ``ΚΛ``.
+
+Rursus, si fuerit angulus ``Α`` trianguli ``ΑΒΓ`` acutus, qui vero ad ``Β`` obtusus, ac latus ``ΑΓ`` non sit majus quadrante circuli; ac ducatur de puncto ``Γ`` ad basim ``ΑΒ`` arcus ``ΓΔ``, & capiantur in latere ``ΑΓ`` arcus ``ΓΕ``, ``ΕΖ``, & ducantur arcus ``ΕΗ``, ``ΖΘ`` continentes cum basi ``ΑΒ`` angulos aequales angulo ad ``Β``; ducantur quoque alii arcus ``ΕΚ``, ``ΖΛ`` continentes cum basi angulos aequales angulo ``Δ``: dico rationem arcus ``ΔΚ`` ad ``ΚΛ`` majorem esse ratione arcus ``ΒΗ`` ad ``ΗΘ``.
+
+Demittantur enim arcus ad basim perpendiculares ``ΓΜ``, ``ΕΝ``, ``ΖΣ``; & (*per 4am III. hujus*) erit ut sinus arcus ``ΑΜ`` ad sinum arcus ``ΜΒ``, ita sinus arcus ``ΑΝ`` ad sinum arcus ``ΝΗ``, & sinus arcus ``ΑΣ`` ad sinum arcus ``ΣΘ``: pariterque erit ut sinus arcus ``ΑΜ`` ad sinum arcus ``ΜΔ``, ita sinus arcus ``ΑΝ`` ad sinum arcus ``ΝΚ``; & ita sinus arcus ``ΑΣ`` ad sinum arcus ``ΣΛ``: erit igitur ratio differentiae arcuum ``ΔΑ``, ``ΑΚ`` ad differentiam arcuum ``ΚΑ``, ``ΑΛ`` major ratione quam habet differentia arcuum ``ΒΑ``, ``ΑΗ`` ad differentiam arcuum ``ΗΑ``, ``ΑΘ``. **Q. E. D.** Unde etiam consequitur rationem arcus ``ΑΔ`` ad ``ΔΒ`` majorem

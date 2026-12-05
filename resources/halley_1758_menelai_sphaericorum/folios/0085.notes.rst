@@ -1,0 +1,14 @@
+Folio 0085 — Philological Notes
+===============================
+
+- **Printed page number:** ``69`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``ad`` at bottom right.
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.`` on the diorism of Book II, Props. VI–IX and the rising-time problem of the zodiacal signs, citing Euclid's *Phaenomena*, Hipparchus, and Pappus (*Collect. Math.* VI, Prop. 56) in Greek, and introducing an infinitesimal spherical construction (`arcus momentaneus`).
+- **Diagrams / non-text elements:** One full-width centered geometric diagram placed between lines 20 and 21 (between ``Arcui`` and ``autem ΑΒ``), showing the spherical lune bounded by semicircles ``ΔΕΒΘΓ`` and ``ΔΖΑΗΓ``, midpoint arc ``ΕΖ``, arc ``ΑΒ`` and neighboring arc ``ΘΗ`` produced to meet at ``Μ``, small-circle arc ``ΒΛ``, and great-circle arc ``ΑΚ``.
+- **Greek quotation (lines 5–6):** Verified at high magnification against the Oxford Fell Greek type ligatures (``γὰρ``, ``καὶ``, ``οὺ``, ``ού``): ``ἐπαναβέβηκε γὰρ ἡ ζήτησις καὶ ἀνετράπη εἰς τοὺς ἀνατολικοὺς διορισμούς.``
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``riſmum``, ``ſatis``, ``inacceſſum``, ``poſt``, ``ſignis``, ``ejuſque``, ``teſtatur``, ``noſtri``, ``exſtitiſſe``, ``diſſertationem``, ``periiſſe``, ``deſideraretur``, ``Dioriſmum``, ``aſſecuti``, ``ſumus``, ``conſtituimus``, ``Ignoſcat``, ``ſi``, ``aſſumpſerimus``, ``baſim``, ``eſſe``, ``conſtantes``, ``indiviſum``, ``diviſum``, ``ſit``, ``occurſum``, ``biſecetur``, ``ſemicirculus``, ``conſtituens``, ``ſub``, ``deſcribatur``, ``ſimul``, ``ſumpti``, ``ſunt``, ``ſemicirculo``, ``ſicut``, ``ſemidiameter``, ``ſemidiametrum``, ``eſt``, ``ſinum``, ``Eſt``, ``ſinus``.
+  - Ligatures (``æ`` -> ``ae``): ``Sphæricis``, ``Phænomenis``, ``hæc``, ``quæ``, ``Sphærica``, ``ævo``, ``æqualem``, ``æquales``, ``Sphæræ``, ``æquo``.
+  - Preserved orthography: ``&``, grave accent on ``proximè`` (line 21), lowercase ``erit`` after period ``semicirculo.`` (lines 26–27), upright Roman proper names and citation ``(per 10m I. huj.)`` inside italic Scholion prose.
+- **Cross-folio continuity:** Opens mid-word (``rismum``) completing ``Dio-`` from folio ``0084`` (p. 68); ends mid-sentence (``ex aequo itaque arcus ΑΚ``), continued by ``ad`` on folio ``0086`` (p. 70).

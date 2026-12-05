@@ -1,0 +1,16 @@
+Folio 0051 Notes (p. 27 — duplicate scan for missing p. 35)
+===========================================================
+
+- **Archival defect**: Folio ``0051.png`` is a re-scanned duplicate of **printed page 27** (the same physical leaf/opening already imaged on folio ``0043.png``, with minor scan-registration shift), inserted in place of **printed page 35** (which should precede p. 36 on folio 0052 and contain the conclusion of Book I, Prop. XXVIII and the opening of Prop. XXIX). Together with folio ``0050.png`` (duplicate of p. 26 in place of p. 34), printed pages 34–35 are missing from this archival scan set.
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``27`` (top right).
+- **Printed page number**: 27 (appearing in sequence where p. 35 is expected).
+- **Quire signature**: ``D 2`` (bottom center).
+- **Catchword**: ``angulum`` (bottom right), belonging to p. 28 (folio 0044), not to p. 36 (folio 0052).
+- **Proposition / section boundaries**:
+  - Verbatim duplicate of Book I, Prop. XXII (enunciation end, ecthesis, construction, Case 1, and start of Case 2; identical in text to folio 0043).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside paragraph 4 (identical to folio 0043: spherical triangle ``ΒΔΖ`` with ``Α``, ``Γ``, ``Ε``, ``Ι``). No calibrated vector crop exists yet.
+- **Orthographic normalizations & paleographic notes**:
+  - Identical to folio 0043: historical long-s normalized (`ſ` -> `s`), `æ` -> `ae`, lowercase *sphaerico* (line 5) and ampersands (`&`) preserved verbatim, citations normalized as ``(*per 1*\ :sup:`m` *III. Theod.*)`` and ``(*per praeced.*)``, uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Continuous with folio 0050 (duplicate scan of p. 26): ``*non fue-*`` / ``*rit minor recto ...*``.
+  - Discontinuous with folio 0052 (p. 36, conclusion of Prop. XXIX starting ``& eidem opposito ...``) because pp. 34–35 are missing from the source PDF.

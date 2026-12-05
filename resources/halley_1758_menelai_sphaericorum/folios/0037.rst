@@ -1,0 +1,17 @@
+:folio: 0037
+:page: 21
+:book: I
+:section: Prop. XVIII
+:title: Prop. XVIII (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+cus ``ΑΓ``, ``ΕΖ`` simul minores sunt semicirculo, & ``ΕΖ`` aequalis est ipsi ``ΓΘ``, erit arcus ``ΑΓΘ`` minor semicirculo. Cumque hic arcus ``ΑΒ`` productus transit ultra punctum ``Θ``, producantur ``ΑΒ``, ``ΘΙ`` ad occursum in puncto ``Κ``. Demonstratum autem est in praecedentibus angulum ``Β`` aequalem esse angulo ``Ι``, quare (*per 10*\ :sup:`m.` *hujus*) ``ΒΚ``, ``ΚΙ`` aequales sunt semicirculo. Quoniam vero angulus ``ΓΘΙ`` aequalis est angulo ``Ε``, qui major est angulo ``Α``, erit angulus ``ΓΘΙ`` major angulo ``Α``; ac proinde duo arcus ``ΑΚ``, ``ΚΘ`` minores erunt semicirculo: quare duo arcus ``ΒΚ``, ``ΚΙ`` majores sunt duobus ``ΑΚ``, ``ΚΘ``: & sublatis communibus arcubus ``ΒΚ``, ``ΚΘ``, erit reliquus arcus ``ΑΒ`` minor arcu ``ΙΘ`` ipsi ``ΔΕ`` aequali; quapropter arcus ``ΑΒ`` minor erit arcu ``ΔΕ``.
+
+Dico praeterea quod arcus ``ΔΖ`` major est arcu ``ΒΓ``. Capiatur enim in arcu ``ΙΘ``, quem ostendimus majorem arcu ``ΑΒ``, arcus aequalis ipsi ``ΑΒ``; sitque arcus ille ``ΙΛ``, & ducatur ``ΑΛ`` arcus circuli magni, occurrens arcui ``ΙΓΒ`` in puncto ``Ν``. Jam quoniam arcus ``ΙΛ`` aequalis est arcui ``ΑΒ``, si ponamus duos arcus ``ΒΚ``, ``ΚΛ`` communes, manifestum est duos arcus ``ΑΚ``, ``ΚΛ`` aequales esse duobus ``ΒΚ``, ``ΚΙ``, qui aequales sunt semicirculo; quare duo arcus ``ΑΚ``, ``ΚΛ`` sunt aequales semicirculo, atque adeo angulus exterior ``ΑΛΙ``, in triangulo ``ΑΚΛ``, aequalis est angulo opposito & interiori ``ΚΑΛ``. Ostensus autem est angulus ``Ι`` aequalis ipsi ``ΑΒΓ``, arcusque super quos sunt anguli aequales in duobus triangulis ``ΑΒΝ``, ``ΑΝΙ``, nempe arcus ``ΑΒ``, ``ΛΙ``, sunt aequales; quare (*per 14*\ :sup:`m` *hujus*) arcus reliqui aequales erunt arcubus reliquis: ideo ``ΙΝ`` aequalis erit ipsi ``ΒΝ``, ac proinde arcus ``ΙΓ`` major erit arcu ``ΒΓ``. Sed arcus ``ΙΓ`` aequalis est arcui ``ΔΖ``, adeoque arcus ``ΔΖ`` major est arcu ``ΒΓ``. Q. E. D.
+
+Porro sint arcus ``ΑΓ``, ``ΕΖ`` simul sumpti majores semicirculo: dico ``ΑΒ`` majorem esse arcu ``ΔΕ``.
+
+Producantur arcus ``ΓΙ``, ``ΓΘ``, ut in praecedentibus, & describatur arcus circuli magni ``ΙΘ``. Quoniam autem duo arcus

@@ -3,6 +3,7 @@
 :canonical_id: Ptolemy I.13
 :breadcrumb_title: Ptolemy Almagest I.13 (Notes)
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
+:folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-ptolemy-i-13-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: The Menelaus–Ptolemy Chronology & Witness
 =====================================================================
 
 .. rubric:: *Philological Context of the Almagest I.13 Witness*
-
-.. folio:: ptolemy_1898_syntaxis_vol1_pt1:0078
-   :page: 68
 
 1. Historical Witness and Relative Chronology
 ---------------------------------------------
@@ -31,3 +29,13 @@ The text in `ptolemy_1898_syntaxis_vol1_pt1:0078` is based on Johan Ludvig Heibe
 - Codex Parisinus Graecus 2389 (9th century, ms. A).
 - Codex Vaticanus Graecus 1594 (9th century, ms. B).
 - Codex Marcianus Graecus 313 (10th century, ms. C).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0078``–``0086`` (pp. 68–76) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/ptolemy_1898_syntaxis_vol1_pt1/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/ptolemy_i_13>`_.
+
+.. END_FOLIO_PROVENANCE

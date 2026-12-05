@@ -1,0 +1,20 @@
+:folio: 0121
+:page: 105
+:book: III
+:section: Prop. XIV
+:title: Halley 1758 p. 105 — Liber III Prop. XIV
+:language: la
+:unit: sphaerica/liber_iii/prop_14
+:kind: body
+:status: verified
+
+.. enunciation-cont::
+
+   *basi & latere majore, ubicunque sumantur, major erit ratione arcuum interceptorum ab aliis illis arcubus ductis: posito scilicet quod in omnibus his rationibus antecedentes sint arcus illi qui adjacent lateri majori, consequentes vero qui ab eodem remotiores sunt.*
+
+.. picture:: 0121.g1.svg
+   :alt: Calibrated vector diagram for folio 0121.g1
+
+Sit ``ΑΒΓ`` triangulum Sphaericum, cujus latus ``ΑΓ`` majus sit latere ``ΒΓ``, sed non majus quadrante circuli, & à vertice ``Γ`` ducatur ad basim ``ΑΒ`` arcus quilibet ``ΓΔ``, qui non minor sit quam ``ΒΓ``; & in ``ΒΓ`` capiantur duo arcus ``ΓΕ``, ``ΕΖ``, & ducantur per eorum extremitates ad basim arcus ``ΕΗ``, ``ΖΘ``, continentes cum ea angulos aequales angulo ``Α``; ducantur etiam alii arcus ``ΕΚ``, ``ΖΛ`` facientes cum eadem basi angulos aequales angulo ad ``Δ``: dico rationem arcus ``ΑΗ`` ad arcum ``ΗΘ`` majorem esse ratione arcus ``ΔΚ`` ad ``ΚΛ``.
+
+Nam si fuerit angulus ``ΑΒΓ`` rectus, erit, (*per quartam hujus*) sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΗ`` sicut sinus arcus ``ΔΒ`` ad sinum arcus ``ΒΚ``: pariterque sinus arcus ``ΒΗ`` est ad sinum arcus ``ΒΘ`` sicut sinus arcus ``ΒΚ`` ad sinum arcus ``ΒΛ``; unde & ex praecedente manifesta sunt ea omnia quae dicta sunt. Quod si angulus ad ``Β`` non fuerit rectus, ducantur ad basim arcus normales ``ΓΜ``, ``ΕΝ``, ``ΖΣ``: quoniam vero ``ΓΔ`` non minor est quam ``ΓΒ``, erit ``ΔΜ`` non minor quam ``ΜΒ``; & argumento superius usurpato, probabitur sinum arcus ``ΑΜ`` esse ad sinum arcus ``ΜΒ`` sicut sinus arcus ``ΗΝ`` ad sinum arcus ``ΝΒ``, & ita sinus arcus ``ΘΣ`` ad sinum ``ΣΒ``; erit etiam sinus arcus ``ΔΜ`` ad sinum arcus ``ΜΒ`` sicut sinus arcus ``ΚΝ`` ad sinum arcus ``ΝΒ``, & sicut sinus arcus ``ΛΣ`` ad sinum arcus ``ΣΒ``. Sed arcus ``ΑΜ`` major est quam ``ΒΜ``, & arcus ``ΔΜ`` non minor est quam ``ΒΜ``, & nec arcus ``ΑΜ`` neque ``ΑΓ`` major est quadrante circuli: erit igitur ratio arcus ``ΑΗ`` sive differentia arcuum ``ΑΒ``, ``ΒΗ``, ad ``ΗΘ`` sive differentiam arcuum ``ΒΗ``, ``ΒΘ``, major ratione quam habet ``ΔΚ`` differentia arcuum ``ΔΒ``, ``ΒΚ``, ad arcum ``ΚΛ`` differentiam arcuum ``ΚΒ``, ``ΒΛ``. Pariterque etiam

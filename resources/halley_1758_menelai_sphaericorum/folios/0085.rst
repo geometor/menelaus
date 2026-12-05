@@ -1,0 +1,15 @@
+:folio: 0085
+:page: 69
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 69)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*rismum in Sphaericis satis difficilem, & ut videtur Veterum methodis inaccessum.* Euclides *enim in Phaenomenis, & post eum* Hipparchus, *nihil protulere de Zodiaci signis maximo tempore orientibus: ejusque rei rationem reddens* Pappus *Prop. 56. Lib.* VI. Collect. Math. *haec habet,* ἐπαναβέβηκε γὰρ ἡ ζήτησις καὶ ἀνετράπη εἰς τοὺς ἀνατολικοὺς διορισμούς. *Idemque* Pappus *eo loci testatur* Menelai *nostri hac de re exstitisse dissertationem, quae temporum injuria olim periisse videtur.*
+
+*Nequid autem hac in parte desideraretur, Diorismum hunc plenius assecuti sumus; ac rem Sphaerica tractantibus adhuc intactam accuratius perpendere constituimus. Ignoscat tamen Lector si in hoc Parergo nonnulla assumpserimus Auctoris nostri aevo nondum comperta:*
+
+*Pone arcum* ``ΑΓ`` *basim esse trianguli* ``ΑΒΓ``, *apud quam fiunt constantes anguli, latus indivisum* ``ΑΒ``, *divisum vero* ``ΒΓ``; *ac sit uterque angulus* ``Α``, ``Γ`` *acutus,* ``Α`` *vero primo major sit quam* ``Γ``. *Producantur arcus* ``ΑΓ``, ``ΓΒ`` *ad occursum in* ``Δ``, *& bisecetur semicirculus* ``ΓΔ`` *in puncto* ``Ε``, *& ducatur arcus* ``ΕΖ``, *constituens cum* ``ΑΓ`` *angulum aequalem angulo* ``Α``; *& erit* ``ΕΖ``, *maximus arcuum sub eodem angulo inter arcus* ``ΔΒΓ``, ``ΔΑΓ`` *ducendorum. Arcui autem* ``ΑΒ`` *quam proximè ducatur sub eodem angulo arcus* ``ΘΗ``, *qui productus occurrat arcui* ``ΑΒ`` *producto in puncto* ``Μ``: *& centro* ``Μ``, *intervallo* ``ΜΒ``, *describatur arcus circuli minoris* ``ΒΛ``; *eodemque centro & intervallo* ``ΜΑ`` *describatur arcus circuli* ``ΑΚ``; *qui magnus erit circulus, quia* (per 10\ :sup:`m` I. huj.) *arcus* ``ΑΜ``, ``ΜΗ`` *simul sumpti sunt aequales semicirculo. erit igitur arcus momentaneus* ``ΑΚ`` *ad momentaneum* ``ΒΛ`` *sicut semidiameter Sphaerae ad semidiametrum circuli cujus arcus est* ``ΒΛ``, *hoc est ad sinum arcus* ``ΜΒ``, *qui complementum est arcus* ``ΑΒ`` *ad quadrantem. Est autem arcus* ``ΒΛ`` *ad arcum* ``ΘΒ`` *sicut sinus anguli* ``Β`` *ad radium: ex aequo itaque arcus* ``ΑΚ``

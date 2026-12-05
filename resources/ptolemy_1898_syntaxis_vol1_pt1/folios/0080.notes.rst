@@ -1,0 +1,36 @@
+Folio 0080 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 70.
+- **Running header**: ``70`` (top left) | ``ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ`` (centered); omitted from ``0080.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20``, ``25`` printed in the left margin (25 lines total).
+- **Section boundaries**:
+  - Lines 1–16 conclude the second planar lemma (*κατὰ διαίρεσιν*), ending ``ὅπερ ἔδει δεῖξαι.``
+  - Lines 17–25 open the third lemma (first circular / chord-ratio lemma: interior chord ``ΑΓ`` cut by radius ``ΔΕΒ``).
+- **Diagrams**:
+  - ``0080.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0080.g1.svg``): planar figure on the right beside lines 3–10 illustrating the division lemma, with auxiliary parallel ``ΑΗ ∥ ΒΕ`` meeting ``ΓΔ`` extended at ``Η``.
+  - ``0080.g2.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0080.g2.svg``): circle ``ΑΒΓ`` on the right beside lines 17–25 with center ``Δ``, diameter through ``Β``, chord ``ΑΓ`` meeting ``ΔΒ`` at ``Ε``, and perpendiculars ``ΑΖ`` and ``ΓΗ`` dropped onto the diameter.
+  - Pre-existing ``0080.json`` graphics array (2 entries) preserved verbatim.
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's exact letter ordering (``ΖΔ`` in lines 2, 5; ``ΔΖ`` in lines 6, 7, 12, 15) and bracketed citation ``[Eucl. VI, 2]`` (line 2).
+  - Rejoined line-end hyphenated words: ``σύγ-κειται`` (lines 14–15), ``τυ-χόντα`` (lines 19–20), ``ἡμι-κυκλίου`` (lines 22–23).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 69 (``0079``): ``... παράλληλός`` | ``ἐστιν ἡ ΑΗ τῇ ΕΖ...`` (diagram ``0080.g1.svg`` placed immediately after paragraph 1 so cross-folio sentence stitching remains clean).
+  - Ends at a complete sentence boundary (``... αἱ ΑΓ καὶ ΔΕΒ.``); the claim (``λέγω, ὅτι...``) opens p. 71 (``0081``).
+
+Heiberg Critical Apparatus (p. 70)
+----------------------------------
+
+- **1.** ``τῇ] τῆς BC.``
+- **2.** ``πρός] bis D.``
+- **3.** ``λαμβανομένης] corr. ex λαμβαμομένης B².`` | ``προ^σ D.``
+- **6.** ``ΔΖ] ΖΔ D.``
+- **12.** ``ΔΖ] ΖΔ D.`` | ``ΔΒ] ΒΔ D, ΔΒ mg. D³.``
+- **14.** ``καί — ΕΑ] om. BC.`` | ``ΕΑ (alt.)] corr. ex Α D³.``
+- **15.** ``ΓΖ — τῆς] mg. A¹.`` | ``ΓΖ] ΖΓ D.`` | ``ΔΖ] ΖΔ D.``
+- **16.** ``ὅπερ ἔδει δεῖξαι] om. D.``
+- **17.** ``γ΄ λῆμμα κυκλικόν mg. BC.``
+- **20.** ``τά] om. D.``
+- **24.** ``λαμβανομένων] λ corr. ex ε D.``
+- **25.** ``ὅμοιον] αὐτό corr. ex αὐτῷ D.`` | ``αἱ] bis C.``

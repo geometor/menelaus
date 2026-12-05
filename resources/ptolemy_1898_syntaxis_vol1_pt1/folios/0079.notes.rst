@@ -1,0 +1,36 @@
+Folio 0079 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 69.
+- **Running header**: ``ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ Α΄.`` (centered) | ``69`` (top right); omitted from ``0079.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20``, ``25`` printed in the right margin (25 lines total).
+- **Section boundaries**:
+  - Lines 1–20 complete the first planar lemma (*κατὰ σύνθεσιν*, Plane Menelaus Theorem in composition form), ending ``ὅπερ προέκειτο δεῖξαι.``
+  - Lines 21–25 open the second planar lemma (*κατὰ διαίρεσιν*, Plane Menelaus Theorem in division form).
+- **Diagrams**:
+  - ``0079.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0079.g1.svg``): planar figure on the left beside lines 6–15 showing triangle ``ΑΒΓ`` with ``Ε`` on ``ΑΓ``, ``Δ`` and ``Η`` on ``ΑΒ``, auxiliary parallel ``ΗΕ ∥ ΔΓ``, and intersecting transversals ``ΒΕ`` and ``ΓΔ`` meeting at ``Ζ``. Pre-existing ``0079.json`` graphics array preserved verbatim.
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's exact letter orderings (``ΕΑ`` in line 7; ``ΗΕ`` in lines 12, 15, 16) and bracketed Euclidean references ``[Eucl. VI, 4]`` (lines 8, 17).
+  - Rejoined line-end hyphenated words: ``σύγ-κειται`` (lines 13–14), ``διαί-ρεσιν`` (lines 21–22).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 68 (``0078``): ``... διαχθεῖσαι`` | ``δύο εὐθεῖαι...``
+  - Ends mid-sentence at line 25 (``ἐπεὶ γὰρ πάλιν παράλληλός``), continuing directly on p. 70 (``0080``) line 1 (``ἐστιν ἡ ΑΗ τῇ ΕΖ...``).
+
+Heiberg Critical Apparatus (p. 69)
+----------------------------------
+
+- **1.** ``ΓΔ] ΔΓ D.``
+- **7.** ``ΕΑ] ΑΕ D.``
+- **9.** ``ἔξωθεν δέ] καὶ ἔξωθεν D.``
+- **10.** ``πρός] corr. ex πρό D³.``
+- **11.** ``ΔΖ] ΖΔ D.``
+- **12.** ``ΔΖ] ΖΔ D.`` | ``ΗΕ] ΕΗ D.``
+- **15.** ``ΗΕ] ΕΗ D.``
+- **16.** ``ΗΕ] ΕΗ D.``
+- **17.** ``ΖΒ] ΒΖ D.``
+- **20.** ``ΖΒ] ΒΖ D.``
+- **21.** ``β΄ λῆμμα κατὰ διαίρεσιν mg. BC.``
+- **23.** ``ΔΖ] ΖΔ D.`` | ``ΔΒ] ΒΔ D, ΔΒ mg. D³.``
+- **24.** ``τῇ] seq. ras. 1 litt. B.`` | ``παραλλήλου] παλλήλου [ἄ supra α] D.``
+- **25.** ``ΓΔΗ] corr. ex ΓΔ D³``

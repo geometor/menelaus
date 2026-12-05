@@ -1,0 +1,20 @@
+:folio: 0084
+:page: 68
+:book: II
+:section: Prop. IX, Scholion
+:title: Sphaericorum Lib. II, Prop. IX & Scholion (p. 68)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+modo quia ``ΟΘ`` duplus est arcûs ``ΟΝ``, & ``ΚΧ`` duplus ipsius ``ΞΧ``; excessus arcus ``ΘΟ`` supra ``ΚΧ``, hoc est ``ΟΧ``, ``ΚΘ`` simul, duplus erit excessûs dimidii ipsius ``ΟΘ`` sive ``ΟΝ`` supra dimidium ipsius ``ΚΧ`` sive ``ΧΞ``, hoc est ``ΝΞ``, ``ΟΧ`` simul. Quoniam vero angulus ``ΓΒΛ`` minor est recto, manifestum est arcum ``ΒΓ`` majorem esse arcu ``ΒΛ``; nec ``ΒΛ`` neque ``ΒΓ`` excedere quadrantem. Sed ``ΒΔ`` aequalis est ipsi ``ΕΖ``; & arcus ``ΔΜ``, ``ΕΝ``, ``ΖΞ`` faciunt angulos aequales angulo ``Λ``: quare (*per 6*\ :sup:`m` II. *huj.*) arcus ``ΛΜ`` major est quam ``ΝΞ``. Et quoniam in triangulo ``ΑΒΠ`` normalis de ``Β`` demissus cadit inter puncta ``Α``, ``Γ``, erit angulus ``ΠΒΓ`` minor dimidio anguli ``ΑΒΠ``, adeoque angulus ``ΠΒΓ`` non est major recto. Uterque autem arcuum ``ΓΒ``, ``ΒΠ`` minor est quadrante, & arcus ``ΒΔ`` aequalis est ipsi ``ΕΖ``, ac ducuntur arcus ``ΔΣ``, ``ΕΟ``, ``ΖΧ`` sub angulis angulo ``Π`` aequalibus super arcum ``ΠΓ``; erit igitur (*per 6*\ :sup:`m` II. *hujus*) arcus ``ΠΣ`` major quam ``ΟΧ``. Nuper autem demonstravimus ``ΑΙ``, ``ΠΣ`` simul duplum esse ipsorum ``ΜΛ``, ``ΣΠ`` simul, hoc est duplum arcus ``ΛΜ`` cum duplo ipsius ``ΠΣ`` simul aequalem esse arcubus ``ΑΙ``, ``ΠΣ`` simul; ac sublato communi ``ΠΣ``, restabit ``ΑΙ`` aequalis ipsi ``ΠΣ`` una cum duplo ipsius ``ΛΜ``. Eodem argumento erit ``ΚΘ`` aequalis arcui ``ΟΧ`` cum duplo ipsius ``ΞΝ``. Ostensum autem est ``ΛΜ`` majorem esse quam ``ΞΝ``, adeoque duplum ipsius ``ΛΜ`` majorem duplo ipsius ``ΝΞ``, & ``ΠΣ`` majorem quam ``ΟΧ``: quapropter ``ΠΣ`` una cum duplo ipsius ``ΜΛ``, qui simul aequales sunt arcui ``ΑΙ``, major est arcu ``ΟΧ`` una cum duplo ipsius ``ΞΝ``, qui simul aequales sunt ipsi ``ΘΚ``: quare ``ΑΙ`` major est quam ``ΘΚ``. Q. E. D.
+
+NB. *Has novem Propositiones nonnulli è Codicibus olim Libro primo tribuerunt; adeoque in Codice Hebraeo, unde facta est haec traductio, duplici ordine numerantur; atque haec ultima tam ut IX*\ :sup:`na` *secundi quam XLIV*\ :sup:`ta` *primi signata est. Dein quasi hic inciperet Liber secundus, sub novo Titulo, novaque Propositionum serie, subjiciuntur quatuor Theoremata, eadem ipsa quae in quatuor praecedentibus ostensa sunt quasi ad verbum referentia, eodemque modo demonstrata.*
+
+*Qui sit usus hujus recapitulationis sane non liquet, quapropter loco haud alieno visum est Scholion inserere, totius rei summam paulo plenius & accuratius exhibiturum.*
+
+SCHOLION.
+=========
+
+*Recte quidem cautum est à Menelao in ultimis Propositionibus, ne angulus sub cruribus contentus major sit recto; neve crus majus, in quo sumuntur arcus aequales, vel ad quem ducuntur arcus cum basi angulos aequales constituentes, excedat circuli quadrantem: aliter enim incidisset in ambiguum, ob Dio-*

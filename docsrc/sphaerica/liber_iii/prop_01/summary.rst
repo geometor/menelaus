@@ -3,6 +3,7 @@
 :canonical_id: III.1
 :breadcrumb_title: Proposition III.1 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0096
+:folios: halley_1758_menelai_sphaericorum:0096, halley_1758_menelai_sphaericorum:0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-1-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Gnomonic Reduction & the Transversal Metric
 ===============================================================
 
 .. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.1*
-
-.. folio:: halley_1758_menelai_sphaericorum:0096
-   :page: 80
 
 1. Synthetic Architecture
 -------------------------

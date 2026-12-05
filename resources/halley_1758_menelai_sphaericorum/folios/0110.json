@@ -1,0 +1,39 @@
+{
+  "folio": "0110",
+  "page": "94",
+  "kind": "body",
+  "language": "la",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0110.g1.png",
+      "svg_file": "0110.g1.svg",
+      "bbox": [
+        885,
+        375,
+        589,
+        330
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Calibrated vector diagram for folio 0110.g1"
+    },
+    {
+      "id": "g2",
+      "file": "0110.g2.png",
+      "svg_file": "0110.g2.svg",
+      "bbox": [
+        900,
+        1410,
+        575,
+        355
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Calibrated vector diagram for folio 0110.g2"
+    }
+  ]
+}

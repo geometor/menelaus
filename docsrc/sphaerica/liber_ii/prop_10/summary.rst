@@ -3,6 +3,7 @@
 :canonical_id: II.10
 :breadcrumb_title: Proposition II.10 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0091
+:folios: halley_1758_menelai_sphaericorum:0091, halley_1758_menelai_sphaericorum:0092
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-ii-10-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Universal Rising-Time Theorem & Theodosian Critique
 ========================================================================
 
 .. rubric:: *Modern Elements-2.0 Decomposition of Proposition II.10*
-
-.. folio:: halley_1758_menelai_sphaericorum:0091
-   :page: 75
 
 1. The Epistemological Break
 ----------------------------

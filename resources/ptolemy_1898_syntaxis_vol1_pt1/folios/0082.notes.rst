@@ -1,0 +1,34 @@
+Folio 0082 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 72.
+- **Running header**: ``72`` (top left) | ``ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ`` (centered); omitted from ``0082.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15`` printed in the left margin (17 lines total).
+- **Section boundaries**:
+  - Lines 1–10 conclude the converse corollary to the first chord-ratio lemma, ending ``ὅπερ ἔδει δεῖξαι.``
+  - Lines 11–17 set up the fourth lemma (second circular / exterior chord-ratio lemma: secant ``ΓΒ`` and radius ``ΔΑ`` extended to meet outside the circle at ``Ε``).
+- **Diagrams**:
+  - One centered geometric diagram appears on the page between lines 13 and 14: circle ``ΑΒΓ`` with center ``Δ``, horizontal diameter extended leftwards through ``Α`` to exterior point ``Ε``, chord ``ΓΒ`` extended to ``Ε``, and perpendiculars ``ΒΖ`` and ``ΓΗ`` dropped onto diameter ``ΑΔΗ``. No calibrated SVG crop has yet been extracted for this folio (``graphics: []`` in ``0082.json``).
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's bracketed citation to Euclid's *Data*: ``[dat. 7]`` (line 6).
+  - Rejoined line-end hyphenated word: ``λαμ-βανομένων`` (lines 14–15).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 71 (``0081``): ``... ἥ τε ὑπὸ ΑΔΖ`` | ``γωνία τὴν ἡμίσειαν...``
+  - Ends at a complete sentence boundary (``... κατὰ τὸ Ε σημεῖον.``); the claim (``λέγω, ὅτι...``) opens p. 73 (``0083``).
+
+Heiberg Critical Apparatus (p. 72)
+----------------------------------
+
+- **1.** ``δεδομένη] seq. ras. 1 litt. D.``
+- **2.** ``τρίγωνον] τρίγωνον ὀρθογώνιον D.`` | ``δέ] δὲ καί D.``
+- **3.** ``ὁ] supra scr. D³.`` | ``ΑΕ] seq. ras. 3 litt. D.``
+- **5.** ``ΒΓ] ΓΒ D.``
+- **6.** ``ΖΕ] ΕΖ, Ε in ras., D.``
+- **7.** ``δεδομένης] alt. δ supra scr. D³.``
+- **8.** ``γωνία τοῦ ΕΔΖ] om. D.``
+- **10.** ``ὅπερ ἔδει δεῖξαι] om. D.``
+- **11.** ``ΑΒΓ] ΑΓΒ D.`` | ``Mg. τρίτον τῶν κυκλικῶν B³.``
+- **12.** ``σημεῖα] ση|μεῖα, post η ras. 1 litt., A.``
+- **13.** ``ὥστε — 15. ὑπακουέσθω] om. D.`` | ``Supra ΑΓ scr. ΒΓ C².``
+- **16.** ``ἐπιζευχθεῖσα D.`` | ``ΓΒ] ΒΓ D.``

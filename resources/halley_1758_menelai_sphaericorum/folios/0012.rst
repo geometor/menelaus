@@ -1,0 +1,17 @@
+:folio: 0012
+:page: [iv]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [iv])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+Quod ad Isaacum hunc Honaini Filium, Aetatem ejus ad Saeculum 13 primo retulit *Wolfius*. [8]_ Sed postea seipsum Erroris arguens, Saeculo 9 vixisse fatetur. "Cum enim, inquit ille, Pater Saeculo 9 medio claruerit, Filium non multo recentiorem necesse est." Et recte quidem; nam claruit Pater, Teste *Abulfaragio*, [9]_ regnante *Motawaccelo*, qui interfectus est An. Heg. 247. (X\ :sup:`ti.` 861.) Duos habuit Filios, Davidem nempe & Isaacum. David Artem medendi professus est; Isaac vero noster وخدم علي الترجمة وتولاها واتقنها واحسن فيها وكانت نفسه اميل الي الفلسفة i. e. vertente Cl. Pocockio, [10]_ "*Interpretationi inserviit, eique Operam navans, solide optimeque praestitit: fuitque Animo in Philosophiam propensiore.*" Linguam Graecam calluisse non constat. Traductiones itaque suas ex Lingua Arabica, vel Syriaca factas censendum est; quod satis, ut opinor, monere videtur Bartoloccius. [11]_ "R. Isaac Ben. Honain, inquit, & R. Moses Ben Samuelis, Ben Judae, Aben Tibbon, quindecim Libros Elementorum Euclidis ex Lingua Agarenica in Linguam Hebraeam transtulerunt, quos olim Ibn Korra ex Graeco Agarenos fecerat." Nec contra facit Bar Hebraeus, [12]_ a quo, Patrem ejus Honainum Graece scivisse dicitur, Filio, in hoc Genere Laudis, (modo talem consequutus esset) minime praetereundo.
+
+.. [8] Bibliothec. Heb. Vol. 3. p. 562.
+.. [9] Hist. Dyn. p. 171.
+.. [10] Hist. Dyn. p. 174.
+.. [11] Bibliothec. Rab. Part. 3. pag. 900.
+.. [12] Asseman. Bibliothec. Orient. Tom. 2. p. 271. De Librorum Graecorum Interpretibus Arab. praecipue Philosophiam spectantium vid. Hottinger. Smeg. Oriental. L. 3. part. 2. pag. 216. Nec dubitandum est, quin excussis Bibliothecis, alios, & forsan praestantiores invenias.

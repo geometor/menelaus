@@ -1,0 +1,18 @@
+Folio 0070 Notes (p. 54)
+========================
+
+- **Running header**: ``54`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 54.
+- **Quire signature**: none.
+- **Catchword**: ``Fiat`` (bottom right), continuing onto p. 55 (folio 0071).
+- **Proposition / section boundaries**:
+  - Continues Book II, Prop. IV (completes setting-out, proves both claims of Part 1 with two ``Q. E. D.`` conclusions, and introduces the converse Part 2 whose proof continues onto folio 0071).
+- **Diagrams**: One geometric diagram set into the right margin beside the lower half of paragraph 2, depicting isosceles spherical triangle ``ΑΒΓ`` with division points ``Δ``, ``Ε``, ``Ζ`` on ``ΒΓ``, equal-angle arcs ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` to base ``ΑΓ``, auxiliary arc ``ΛΜΝ`` meeting ``ΑΒ`` at ``Ν``, and dashed arc ``ΧΠ``. Labels on diagram: ``Β``, ``Δ``, ``Ε``, ``Ζ``, ``Ν``, ``Κ`` (engraver's slip for text's ``Χ``), ``Μ``, ``Α``, ``Π``, ``Ι``, ``Θ``, ``Λ``, ``Κ``, ``Γ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *ſumpti*, *ſunt*, *ipſis*, *ipſi*, *ſumptis*, *ſub*, *ſuper*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequales*, *aequalis*, *aequalem*, *praecedentem*).
+  - Grave accent preserved in *è puncto*.
+  - Uppercase Greek point letters wrapped in double backticks, carefully distinguishing ``Α``, ``Λ``, ``Δ``, ``Χ``, ``Κ``, ``Π``, ``Θ``, ``Μ``, ``Ν``.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0069 (p. 53): ``... continentes cum ea angulos ...``.
+  - Ends cleanly at the close of the setting-out of Part 2; its proof begins on folio 0071 (p. 55) with catchword ``Fiat``.

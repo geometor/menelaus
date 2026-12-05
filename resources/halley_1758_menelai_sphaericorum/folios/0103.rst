@@ -1,0 +1,25 @@
+:folio: 0103
+:page: 87
+:book: III
+:section: Prop. II / Prop. III
+:title: Halley 1758 p. 87 — Liber III Prop. II / Prop. III
+:language: la
+:unit: sphaerica/liber_iii/prop_02
+:kind: body
+:status: verified
+
+ti duobus rectis aequales, erunt arcus ``ΓΚ``, ``ΚΗ`` vel simul semicirculo aequales, vel aequales inter se; ac proinde Sinus arcus ``ΓΚ`` Sinui arcus ``ΚΗ`` aequalis. Sed, per Figuram Propositionis praecedentis, ratio sinus arcus ``ΓΚ`` ad sinum arcus ``ΒΓ`` componitur ex ratione sinus arcus ``ΚΗ`` ad sinum arcus ``ΗΘ`` & ratione sinus arcus ``ΘΑ`` ad sinum arcus ``ΑΒ``: deletis autem aequalibus sinubus arcuum ``ΓΚ``, ``ΚΗ``, erit sinus arcus ``ΗΘ`` ad sinum arcus ``ΒΓ`` sicut sinus arcus ``ΑΘ`` ad sinum arcus ``ΑΒ``, κὰτ ἐναλλάξ. Verum arcus ``ΗΘ`` aequalis est arcui ``ΕΖ``, uti ``ΑΘ`` arcui ``ΔΕ``: erit igitur ut sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΓ`` ita sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``. **Q. E. D.**
+
+Porro si ponamus angulos ``Α``, ``Δ`` esse aequales, ac sit ut sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΓ`` ita sinus arcus ``ΔΕ`` ad sinum arcus ``ΕΖ``: dico angulos ``Γ``, ``Ζ`` vel aequales esse, vel simul sumptos duobus rectis aequales.
+
+Fiant ea quae prius facta sunt; ac sit ut sinus arcus ``ΓΒ`` ad sinum arcus ``ΑΒ``, ita sinus arcus ``ΗΘ`` ad sinum arcus ``ΑΘ``, κὰτ ἐναλλάξ: & collatis rationibus Figurae Prop. I. congruis, consequetur, è converso superioris argumenti, sinum arcus ``ΚΗ`` aequalem esse sinui arcus ``ΚΓ``; ac proinde angulum ``ΘΗΑ`` aequalem esse angulo ``ΑΓΒ``, hoc est, angulum ``Ζ`` angulo ``Γ``, vel simul sumptos duobus rectis esse aequales. **Q. E. D.**
+
+*Coroll. In omni igitur Triangulo Sphaerico sinus laterum sunt ut sinus angulorum ipsis oppositorum.*
+
+.. unit-break:: sphaerica/liber_iii/prop_03
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 87*)
+
+   *Si duo triangula Sphaerica duos habeant angulos ad utramque basim rectos, duos vero alios angulos ad bases aequales quidem sed non rectos: erunt sinus duorum laterum, angulum rectum in triangulorum altero continentium, inter se in ratione composita ex ratione quam habent sinus laterum in altero triangulo angulum rectum continentium, & eodem modo sumptorum, & ex ratione quam habet sinus arcus inter Verticem trianguli prioris & polum basis ejus intercepti, ad sinum arcus inter Verticem alterius trianguli & basis ejus polum intercepti.*
+
+Sint duo triangula Sphaerica ``ΑΒΓ``, ``ΔΕΖ``, quorum duo anguli

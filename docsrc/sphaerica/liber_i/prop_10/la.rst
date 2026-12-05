@@ -3,6 +3,7 @@
 :canonical_id: I.10
 :breadcrumb_title: Proposition I.10 (Latin)
 :folio: halley_1758_menelai_sphaericorum:0025
+:folios: halley_1758_menelai_sphaericorum:0025, halley_1758_menelai_sphaericorum:0026
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-10-la:
@@ -13,23 +14,12 @@ Prop. X. Theor. (*Halley 1758, pp. 9–10*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. X. Theor. (Halley 1758, pp. 9–10)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0025
-   :page: 9
-
 .. admonition:: Enuntiatio (*Halley 1758, pp. 9–10*)
 
-   *In omni triangulo Sphaerico, si duo latera simul sumpta aequalia fuerint semicirculo; producto reliquo latere, angulus exterior aequalis erit interiori & opposito super latus productum. Si vero duo latera simul minora sint semicirculo, tum angulus exterior major erit interiore & opposito super latus productum. Quod si*
+   *In omni triangulo Sphaerico, si duo latera simul sumpta aequalia fuerint semicirculo; producto reliquo latere, angulus exterior aequalis erit interiori & opposito super latus productum. Si vero duo latera simul minora sint semicirculo, tum angulus exterior major erit interiore & opposito super latus productum. Quod si duo latera simul majora fuerint semicirculo, erit angulus exterior minor interiore sibi opposito.*
 
-   .. folio:: halley_1758_menelai_sphaericorum:0026
-      :page: 10
-
-   .. picture:: 0026.g1.svg
-      :alt: Calibrated vector diagram for folio 0026.g1
-
-   .. picture:: 0026.g1.png
-      :alt: Archival scan of folio 0026.g1
-
-   *duo latera simul majora fuerint semicirculo, erit angulus exterior minor interiore sibi opposito.*
+.. picture:: 0026.g1.svg
+   :alt: Calibrated vector diagram for folio 0026.g1
 
 Sit ``ΑΒΓ`` triangulum Sphaericum, & duo latera ejus ``ΑΒ``, ``ΒΓ`` simul sumpta sint aequalia semicirculo, & producatur arcus ``ΑΓ``: dico angulum ``ΒΓΔ`` exteriorem aequalem esse angulo ``Α`` interiori eidemque opposito. Ac si fuerint duo arcus ``ΑΒ``, ``ΒΓ`` minores semicirculo, erit angulus ``ΒΓΔ`` major angulo ``Α``. Si vero arcus ``ΑΒ``, ``ΒΓ`` majores fuerint semicirculo, erit angulus ``ΒΓΔ`` minor angulo ``Α``.
 

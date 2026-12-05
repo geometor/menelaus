@@ -1,0 +1,21 @@
+Folio 0012 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ IV ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[iv]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``Codex`` at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: biographical discussion of Isḥāq ibn Ḥunayn (dating him to the 9th century under Caliph al-Mutawakkil rather than the 13th century, citing Wolf, Bar Hebraeus / Abulfaragius via Pococke, Bartolocci, and Assemani).
+- **Footnotes / citations:** Five numbered footnotes (8–12):
+  8. ``Bibliothec. Heb. Vol. 3. p. 562.`` (Johann Christoph Wolf, *Bibliotheca Hebraea*).
+  9. ``Hist. Dyn. p. 171.`` (Abulfaragius / Bar Hebraeus, ed. Pococke).
+  10. ``Hist. Dyn. p. 174.`` (same).
+  11. ``Bibliothec. Rab. Part. 3. pag. 900.`` (Giulio Bartolocci, *Bibliotheca Magna Rabbinica*).
+  12. ``Asseman. Bibliothec. Orient. Tom. 2. p. 271.`` + reference to Johann Heinrich Hottinger, *Smegma Orientale* (L. 3, part. 2, p. 216).
+- **Arabic citation:**
+  - Lines 11–13 quote Bar Hebraeus's Arabic notice of Isḥāq ibn Ḥunayn: ``وخدم علي الترجمة وتولاها واتقنها واحسن فيها وكانت نفسه اميل الي الفلسفة`` (*Wa-khadama ʿalā l-tarjama wa-tawallāhā wa-atqanahā wa-aḥsana fīhā wa-kānat nafsuhu amyal ilā l-falsafa*), preserving the dotted final ``ي`` in ``علي`` and ``الي`` as set in the Oxford Oriental fount, followed by Pococke's Latin translation.
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``Iſaacum``, ``poſtea``, ``ſeipſum``, ``vixiſſe``, ``neceſſe``, ``Teſte``, ``interfectus``, ``profeſſus``, ``noſter``, ``inſerviit``, ``ſolide``, ``præſtitit``, ``propenſiore``, ``calluiſſe``, ``conſtat``, ``ſuas``, ``factas``, ``cenſendum``, ``ſatis``, ``Moſes``, ``tranſtulerunt``, ``ſciviſſe``, ``conſequutus``, ``eſſet``, ``Hiſt.``, ``Aſſeman.``, ``Philoſophiam``, ``ſpectantium``, ``excuſſis``, ``forſan``, ``præſtantiores``).
+  - Ligatures (``æ`` -> ``ae``): ``Ætatem``, ``Sæculum``, ``Sæculo``, ``præſtitit``, ``Græcam``, ``Judæ``, ``Hebræam``, ``Græco``, ``Hebræus``, ``Græce``, ``prætereundo``, ``Græcorum``, ``præcipue``, ``præſtantiores``.
+  - Typography: 18th-century hanging line-initial double quotation marks (``“``) on each continuation line of the quotations from Wolf, Pococke, and Bartolocci are collapsed to standard opening and closing quotation marks. ``(Xti. 861.)`` uses superscript ``ti.`` (``X\ :sup:`ti.```). Preserved ``Ben.`` (with period) before ``Honain`` vs. ``Ben`` (without period) before ``Samuelis`` and ``Judae``, and ``consequutus``. After ``dicitur,`` (line 27) there is a stray ink dot/period before ``Filio``; transcribed as comma ``dicitur,`` matching the ablative absolute syntax.
+- **Cross-folio continuity:** Opens with complete sentence matching catchword ``Quod`` from folio ``0011``. Ends with complete sentence ``...minime praetereundo.``; catchword ``Codex`` leads into folio ``0013``.

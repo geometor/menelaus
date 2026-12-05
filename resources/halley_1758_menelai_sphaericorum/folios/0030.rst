@@ -1,0 +1,20 @@
+:folio: 0030
+:page: 14
+:book: I
+:section: Prop. XIII (cont.), Prop. XIV
+:title: Sphaericorum Lib. I, Prop. XIII (cont.) & Prop. XIV (p. 14)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+insistunt igitur super diametros circulorum aequalium ``ΑΒ``, ``ΔΕ`` segmenta aequalia à punctis ``Α``, ``Δ`` inchoata, quorum portiones aequales sunt ``ΑΓ``, ``ΔΖ``. Et ob arcum ``ΓΒ`` aequalem arcui ``ΖΕ``, erit juncta recta ``ΓΒ`` aequalis junctae ``ΖΕ``: quapropter (*per eandem* 11\ :sup:`m` II. *Theod.*) arcus ``ΑΒ`` aequalis est arcui ``ΔΕ``. Cumque arcus omnes comprehendentes triangula ``ΑΒΓ``, ``ΔΕΖ`` sint inter se aequales, unusquisque relativo suo; manifestum est (*ex* 4\ :sup:`ta` *hujus*) angulos etiam eorum aequales esse, unumquemque relativo suo. Q. E. D.
+
+PROP. XIV. THEOR.
+=================
+
+*Si duo triangula Sphaerica habeant duos angulos unius duobus angulis alterius aequales, unumquemque suo relativo; itemque arcus, apud quos sunt aequales illi anguli in utroque, aequales: erunt reliqui duo arcus unius aequales duobus reliquis alterius, unusquisque suo relativo, reliquusque angulus angulo reliquo aequalis.*
+
+Sint duo triangula Sphaerica ``ΑΒΓ``, ``ΔΕΖ``, quorum angulus ``Δ`` sit aequalis angulo ``Α``, & angulus ``Ζ`` angulo ``Γ``, arcus autem ``ΔΖ`` ipsi ``ΑΓ`` aequalis: dico arcum ``ΕΔ`` aequalem esse arcui ``ΑΒ``, arcumque ``ΖΕ`` arcui ``ΓΒ``, atque etiam angulum ``Β`` angulo ``Ε``.
+
+Vel fuerit uterque angulus ``Α``, ``Δ`` rectus, vel non. Sint primo recti, & sit punctum ``Γ`` polus arcus ``ΑΒ``, & erit quoque punctum ``Ζ`` polus arcus ``ΔΕ``; unde manifestum est arcum ``ΓΒ`` aequalem esse arcui ``ΕΖ``, & arcum ``ΑΒ`` arcui ``ΔΕ``. Quod si punctum ``Γ`` non fuerit polus arcus ``ΑΒ``, neque erit ``Ζ`` polus arcus ``ΔΕ``. Cum autem angulus ``Α`` sit rectus, arcus ``ΑΓ`` transibit per polos circuli ``ΑΒ``; producatur itaque ``ΑΓ`` ad polum ejus ``Θ``. Pariterque arcus ``ΔΖ`` productus transibit per polos arcus ``ΔΕ``; producatur itaque ad polum ejus ``Η``; ac ducantur duo arcus quadrantes circulorum magnorum, ``ΘΒ``, ``ΗΕ``. Quoniam vero arcus ``ΘΑ`` aequalis est arcui ``ΗΔ``, & arcus ``ΑΓ`` arcui ``ΔΖ``; ideo reliquus arcus ``ΘΓ`` aequalis

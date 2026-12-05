@@ -1,0 +1,13 @@
+Folio 0082 — Philological Notes
+===============================
+
+- **Printed page number:** ``66`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; catchword ``arcus`` at bottom right.
+- **Section / boundaries:** Concludes Book II, Prop. VIII (ending with ``Q. E. D.``) and opens ``PROP. IX. THEOR.`` (complete italicized enunciation, setting-out, and beginning of the first case of the proof where ``ΑΒ = ΒΓ``).
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 23–30), depicting spherical triangle ``ΑΒΓ`` with divisions ``Β, Δ, Ε, Ζ, Γ`` on ``ΒΓ``, oblique arcs ``ΔΙ, ΕΘ, ΖΚ``, and perpendicular arcs ``ΒΛ, ΔΜ, ΕΝ, ΖΞ`` dropped onto base ``ΑΓ``. Moderate ink heaviness / verso show-through from folio ``0081`` (p. 65) in lines 1–3, 12, and 33–36, verified both optically and geometrically.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ipſi``, ``eſt``, ``ſunt``, ``ipſis``, ``reſpective``, ``baſis``, ``baſi``, ``Si``, ``baſim``, ``eoſdem``, ``ſubtendentium``, ``ſub``, ``indiviſo``, ``abſcindent``, ``ſit``, ``ſuper``, ``ipſius``, ``exceſſus``, ``ſupra``, ``exceſſûs``.
+  - Ligatures (``æ`` -> ``ae``): ``æquales``, ``æqualis``, ``Sphærici``, ``inæquales``, ``quæ``, ``Sphærico``, ``æqualibus``.
+  - Preserved orthography: ``&``, ``à``, ``è``, ``quartâ``, ``ea`` (printed without circumflex in line 15), 4th-declension genitive circumflex ``excessûs`` (line 36), ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-word (``gulo``) completing ``trian-`` from folio ``0081`` (p. 65); ends mid-sentence (``supra dimidium``), continued by ``arcus`` on folio ``0083`` (p. 67).

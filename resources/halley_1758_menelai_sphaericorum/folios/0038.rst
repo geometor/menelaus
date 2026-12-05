@@ -1,0 +1,13 @@
+:folio: 0038
+:page: 22
+:book: I
+:section: Prop. XVIII
+:title: Prop. XVIII (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΑΓ``, ``ΕΖ`` excedunt semicirculum, & ``ΕΖ`` aequalis est ipsi ``ΓΘ``; erit arcus ``ΑΓΘ`` major semicirculo. Cumque arcus ``ΑΒ`` productus occurrat arcui ``ΓΘ`` citra punctum ``Θ``, producatur ``ΑΒ`` usque dum occurrat arcui ``ΙΘ`` in ``Λ``, & arcui ``ΑΓΘ`` in ``Κ``; & ob angulum ``ΑΒΓ`` aequalem angulo ``ΓΙΘ``, erunt (*per 10*\ :sup:`m.` *hujus*) duo arcus ``ΒΛ``, ``ΛΙ`` aequales semicirculo. Sed arcus ``ΑΒΚ`` est semicirculus, quare duo arcus ``ΒΛ``, ``ΛΙ`` aequales sunt arcui ``ΑΒΚ``; & sublato communi arcu ``ΒΚ``, erit reliquus arcus ``ΑΒ`` aequalis arcubus ``ΚΛ``, ``ΛΙ``. Et quoniam angulus ``Θ``, qui aequalis est angulo ``Ε`` (*ex hypothesi*) major est angulo ``Α``, & angulus ``Α`` aequalis est angulo ``Κ``; erit angulus ``Θ`` major angulo ``ΘΚΛ``, quare (*per 7*\ :sup:`m` *huj.*) arcus ``ΚΛ`` major erit arcu ``ΛΘ``, arcusque ``ΙΛ``, ``ΛΚ`` simul majores erunt arcu ``ΙΘ``. Ostendimus autem eos aequales arcui ``ΑΒ``; quare arcus ``ΑΒ`` major est arcu ``ΙΘ`` arcui ``ΔΕ`` aequali. Q. E. D.
+
+Dico quoque arcum ``ΔΖ`` majorem esse arcu ``ΒΓ``. Quoniam enim arcus ``ΙΘ`` minor est arcu ``ΑΒ``, fiat arcus ``ΙΘΜ`` aequalis arcui ``ΑΒ``; & per puncta ``Μ``, ``Κ`` transeat arcus circuli magni, qui productus, ut manifestum est, perveniet ad punctum ``Α``. Sit ille arcus ``ΜΚΑ``, occurrens arcui ``ΒΙ`` in puncto ``Ν``. Cumque angulus ``Ι`` aequalis est angulo ``ΑΒΓ``, erunt duo arcus ``ΒΛ``, ``ΛΙ`` aequales semicirculo; & arcus ``ΑΒΚ`` est semicirculus, quare arcus ``ΑΒΚ`` aequalis est utrisque ``ΒΛ``, ``ΛΙ``: & ablato arcu communi ``ΒΚ``, erit reliquus arcus ``ΑΒ`` aequalis duobus arcubus ``ΚΛ``, ``ΛΙ``. Arcus autem ``ΑΒ`` aequalis est arcui ``ΙΘΜ``, quare arcus ``ΙΛ``, ``ΛΚ`` simul aequales sunt arcui ``ΙΘΜ``. Auferatur utrinque arcus ``ΙΛ``, & reliquus arcus ``ΑΚ`` aequalis erit arcui ``ΛΜ``, unde (*per 2*\ :sup:`dam` *huj.*) angulus ``Μ`` aequalis erit angulo ``ΛΚΜ``, hoc est angulo ``ΒΑΝ``: quare angulus ``ΒΑΝ`` aequalis est angulo ``Μ``, & arcus ``ΑΒ`` aequalis est arcui ``ΙΜ``, super quos sunt anguli aequales; quare (*per 14*\ :sup:`m` *hujus*) arcus reliqui aequales erunt arcubus re-

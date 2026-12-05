@@ -1,0 +1,13 @@
+Folio 0090 — Philological Notes
+===============================
+
+- **Printed page number:** ``74`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``tuor`` at bottom right (completing ``qua-tuor``).
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.`` (remarking that the two bounding values of ``Α`` plus ``Γ`` sum to a right angle, treating the case ``Α ≤ Γ`` without diorism, and summarizing the inequalities on the sums of extreme vs. intermediate arcs in Book II, Props. VI–VII).
+- **Diagrams / non-text elements:** One full-width centered geometric diagram placed between lines 9 and 10 (between ``quo lon-`` and ``gius``), repeating the spherical lune diagram from folio ``0088`` (p. 72) with ``Λ, Ζ, Ε, Δ, Α, Δ, Ε, Ζ, Γ`` and ``Κ, Θ, Ι, Β, Ι, Θ, Κ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``Obſervandum``, ``ſimul``, ``ſumptos``, ``demonſtrationem``, ``aſſecutus``, ``ſum``, ``ipſa``, ``deſcriptis``, ``ſed``, ``abſque``, ``Dioriſmo``, ``ſi``, ``deſcripti``, ``abſunt``, ``obtuſus``, ``ipſi``, ``eſt``, ``diviſus``, ``caſu``, ``eſſe``, ``ſinus``, ``ſicut``, ``ſinum``, ``exiſtente``, ``ſcilicet``, ``Reſtat``, ``ſubjiciam``, ``Propoſitionum``, ``baſim``, ``conſtituentes``, ``ſumpti``, ``ſumantur``, ``ſumptis``, ``ſit``, ``ſive``, ``indiviſus``, ``poteſt``, ``neceſſario``, ``baſi``, ``cujuſcunque``.
+  - Ligatures (``æ`` -> ``ae``): ``hæc``, ``æqualis``, ``quæ``, ``æquabili``, ``æqualibus``, ``æquales``, ``VIImae``, ``Sphærici``.
+  - Preserved orthography: ``&``, ``à``, ``è``, grave accent ``accuratè`` (line 2), ``quatuor``, upright Roman ``Menelao`` and ``Prop. VIImae`` inside italic Scholion prose.
+- **Cross-folio continuity:** Opens mid-word (``gulus``) completing ``an-`` from folio ``0089`` (p. 73); ends mid-word (``qua-``), completed by ``tuor`` on folio ``0091`` (p. 75).

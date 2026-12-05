@@ -1,0 +1,17 @@
+:folio: 0070
+:page: 54
+:book: II
+:section: Prop. IV
+:title: Prop. IV (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+continentes cum ea angulos aequales angulo ``Α``: dico quod ``ΑΙ`` major est quam ``ΘΚ``; quodque arcus ``ΑΒ``, ``ΖΚ`` simul sumpti sunt aequales ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis.
+
+Fiat ``ΙΛ`` aequalis ipsi ``ΚΓ``: cumque uterque angulus ``Α``, ``Γ`` est minor recto, erit utrumque crurum ``ΑΒ``, ``ΒΓ`` minus quadrante, adeoque arcus è puncto ``Λ`` ductus, qui contineat cum ``ΑΛ`` angulum aequalem angulo ``Γ``, occurret arcui ``ΑΒ``. Sit ille angulus ``ΑΛΜ`` aequalis angulo ``Γ``; & erit ``ΙΜ`` ipsi ``ΚΖ`` aequalis, & ``ΜΛ`` ipsi ``ΓΖ``; quia arcus ``ΙΛ`` aequalis est ipsi ``ΓΚ``, & anguli qui sunt apud arcus aequales sunt etiam aequales. Angulus autem ``Β`` non est major recto, ac utrumque latus ``ΑΒ``, ``ΒΓ`` est minus quadrante, & angulus ``ΜΛΙ`` est aequalis angulo ``Γ``, uti angulus ``ΜΙΛ`` angulo ``Α``; erit igitur (*per praecedentem*) arcus ``ΜΝ`` major quam ``ΒΔ``. ``ΒΔ`` autem est aequalis ipsi ``ΕΖ``: quare ``ΜΝ`` major est quam ``ΕΖ``. Sit ``ΜΧ`` ipsi ``ΕΖ`` aequalis, & ducatur arcus ``ΧΠ``, continens cum ``ΑΓ`` angulum ``ΧΠΓ`` aequalem angulo ``Α``. Quoniam vero ``ΓΖ`` aequalis est ipsi ``ΛΜ``, & ``ΖΕ`` aequalis ipsi ``ΜΧ``; erit totus arcus ``ΓΕ`` aequalis toti ``ΧΛ``. Atqui ``ΧΛ`` est aequalis ipsi ``ΧΠ``, quare ``ΧΠ`` aequalis est ipsi ``ΓΕ``, & ``ΓΕ`` ipsi ``ΕΘ``; quare arcus ``ΧΠ`` aequalis est ipsi ``ΕΘ``, atque adeo ``ΓΘ`` aequalis ipsi ``ΛΠ``. Fecimus autem ``ΓΚ`` aequalem ipsi ``ΛΙ``; quare ``ΙΠ`` aequalis erit ipsi ``ΘΚ``. Sed punctum ``Π`` cadit inter ``Α``, ``Ι``; adeoque ``ΑΙ`` major est quam ``ΘΚ``. Q. E. D.
+
+Dico jam quod ``ΑΒ``, ``ΖΚ`` simul aequales sunt ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis. Quoniam enim ``ΒΔ`` aequalis est ipsi ``ΕΖ``, & ``ΔΕ`` communis est, erit ``ΒΕ`` aequalis ipsi ``ΔΖ``. Adjiciatur utrinque ``ΖΓ``; & arcus ``ΒΕ``, ``ΖΓ`` simul aequales erunt arcui ``ΔΓ``. His addatur communis arcus ``ΕΓ``, & erunt ``ΒΓ``, ``ΓΖ`` simul aequales ipsis ``ΔΓ``, ``ΓΕ`` simul. Verum ``ΒΓ`` aequalis est ipsi ``ΒΑ``, & ``ΔΓ`` ipsi ``ΔΙ``, & ``ΓΕ`` ipsi ``ΕΘ``, uti & ``ΓΖ`` ipsi ``ΖΚ``; quare arcus ``ΑΒ``, ``ΖΚ`` simul sumpti sunt aequales arcubus ``ΔΙ``, ``ΕΘ`` simul sumptis. Q. E. D.
+
+Porro si fuerit ``ΑΙ`` ipsi ``ΘΚ`` aequalis, ac ducantur arcus ``ΙΔ``, ``ΘΕ``, ``ΚΖ``, sub eodem angulo quo ``ΑΒ`` super arcum ``ΑΓ``: dico quod ``ΒΔ`` minor est quam ``ΕΖ``; quodque arcus ``ΑΒ``, ``ΖΚ`` simul minores sunt arcubus ``ΙΔ``, ``ΘΕ`` simul sumptis.

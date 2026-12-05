@@ -3,6 +3,7 @@
 :canonical_id: III.3
 :breadcrumb_title: Proposition III.3 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0103
+:folios: halley_1758_menelai_sphaericorum:0103, halley_1758_menelai_sphaericorum:0104
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-3-summary:
@@ -12,9 +13,6 @@ Analytical Summary: Rule of Four Quantities & Spherical Tangents
 ================================================================
 
 .. rubric:: *Deductive Decomposition of Proposition III.3 (Halley 1758, pp. 87–88)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0103
-   :page: 87
 
 1. **Right-Triangle Proportion**:
    In two right-angled spherical triangles :math:`\triangle AB\Gamma` (right at :math:`A`) and :math:`\triangle \Delta EZ` (right at :math:`\Delta`) with equal acute angle :math:`\angle \Gamma = \angle Z`, using the polar complements :math:`\widehat{BH} = 90^\circ - \widehat{AB}` and :math:`\widehat{\Theta E} = 90^\circ - \widehat{\Delta E}` gives:

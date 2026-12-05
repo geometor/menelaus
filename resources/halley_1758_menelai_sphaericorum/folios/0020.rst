@@ -1,0 +1,20 @@
+:folio: 0020
+:page: 4
+:book: I
+:section: Prop. II (cont.), Prop. III
+:title: Sphaericorum Lib. I, Prop. II (cont.) & Prop. III (p. 4)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+super illum; pariterque arcus ``ΓΒΕ`` rectus super arcum ``ΑΕ``. Jam quoniam super duas diametros duorum circulorum aequalium, quorum arcus ``ΑΕ``, ``ΓΔ``, segmenta erecta sunt aequalia, à punctis ``Δ``, ``Ε`` inchoata, nempe arcus ``ΔΒΑ``, ``ΕΒΓ`` continuati, in quibus sumuntur portiones aequales ``ΒΔ``, ``ΒΕ`` minores semissi eorundem, & recta jungens puncta ``Β``, ``Γ`` aequalis est jungenti puncta ``Α``, ``Β``: erit (*per* 11. II\ :sup:`di` *Theod.*) arcus ``ΓΔ`` aequalis arcui ``ΑΕ``. Itaque quoniam in sphaerâ duo anguli ``ΒΑΓ``, ``ΑΓΒ`` continentur sub arcubus circulorum magnorum, & ad duo puncta ``Α``, ``Γ`` eodem intervallo descripti sunt duo arcus ``ΓΔ``, ``ΑΕ``, subtensi duobus illis angulis, & arcus ``ΓΔ`` aequalis est arcui ``ΑΕ``; erit (per praecedens) angulus ``ΒΑΓ`` aequalis angulo ``ΑΓΒ``. Q. E. D.
+
+PROP. III. THEOR.
+=================
+
+*Si trianguli Sphaerici duo anguli fuerint aequales, crura quoque aequalibus angulis opposita erunt aequalia.*
+
+In triangulo Sphaerico ``ΑΒΓ``, si angulus ``Α`` fuerit aequalis angulo ``Γ``: dico arcum ``ΑΒ`` aequalem esse arcui ``ΓΒ``.
+
+Describantur polis ``Α``, ``Γ`` arcus circulorum magnorum ``ΔΕΖ``, ``ΔΗΘ``, qui, cum magni sint, transibunt per polum arcus ``ΑΓ``; sitque polus ille arcus ``ΑΓ`` in ``Δ``: erit igitur arcus ``ΔΖ`` aequalis arcui ``ΔΘ``, arcusque ``ΑΕ`` arcui ``ΓΗ``. Quoniam vero angulus ``Α`` aequalis est angulo ``Γ``; & ad duo puncta ``Α``, ``Γ`` aequali intervallo descripti sunt arcus ``ΕΖ``, ``ΗΘ``, subtensi duobus illis angulis aequalibus: erit (*per Coroll.* 1 *hujus*) arcus ``ΕΖ`` aequalis arcui ``ΗΘ``: atque adeo reliquus ``ΔΕ`` aequalis erit reliquo arcui ``ΔΗ``. Circulus autem ``ΑΒΕ`` transit per polum circuli ``ΔΕΖ``; erit igitur

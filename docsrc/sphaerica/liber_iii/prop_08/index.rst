@@ -3,7 +3,9 @@
 :canonical_id: III.8
 :breadcrumb_title: Proposition III.8
 :folio: halley_1758_menelai_sphaericorum:0109
+:folios: halley_1758_menelai_sphaericorum:0109, halley_1758_menelai_sphaericorum:0110
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Spherical harmonic division and projective invariance of the four-ray cross-ratio pencil across great circles, anticipating modern projective geometry.
 
 .. _liber-iii-prop-08:
 .. _sphaerica-iii-8:
@@ -12,9 +14,6 @@ Proposition III.8 — Spherical Harmonic Division & Pencils
 =========================================================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VIII. Theor. (Halley 1758, pp. 93–95)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0109
-   :page: 93
 
 Proposition III.8 — Theorem: Spherical Harmonic Division (pp. 93–94)
 --------------------------------------------------------------------
@@ -49,18 +48,5 @@ Four great circles concurrent at vertex :g:`V` cut great circles :g:`X1X4 <[ X1 
 .. picture:: 0110.g1.svg
    :alt: Calibrated vector diagram for folio 0110.g1
 
-.. picture:: 0110.g1.png
-   :alt: Archival scan of folio 0110.g1
-
 .. picture:: 0110.g2.svg
    :alt: Calibrated vector diagram for folio 0110.g2
-
-.. picture:: 0110.g2.png
-   :alt: Archival scan of folio 0110.g2
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

@@ -1,0 +1,23 @@
+:folio: 0116
+:page: 100
+:book: III
+:section: Prop. XII
+:title: Halley 1758 p. 100 — Liber III Prop. XII
+:language: la
+:unit: sphaerica/liber_iii/prop_12
+:kind: body
+:status: verified
+
+.. picture:: 0116.g1.svg
+   :alt: Calibrated vector diagram for folio 0116.g1
+
+.. picture:: 0116.g2.svg
+   :alt: Calibrated vector diagram for folio 0116.g2
+
+ad angulos rectos super basim ``ΑΒ``, ducantur arcus ``ΔΕ``, ``ΖΗ``, ``ΘΚ``: dico quod si arcus ``ΓΔ``, ``ΖΘ`` fuerint aequales, arcus ``ΑΕ`` major erit arcu ``ΗΚ``; quodque si duo arcus ``ΑΕ``, ``ΓΔ`` simul sumpti fuerint aequales duobus ``ΗΚ``, ``ΖΘ`` simul sumptis, erit arcus ``ΓΔ`` minor arcu ``ΖΘ``: quod si differentia arcuum ``ΑΕ``, ``ΓΔ`` aequalis fuerit differentiae inter arcus ``ΘΖ``, ``ΚΗ``, auferendo scilicet minorem ex majore, erit arcus ``ΓΔ`` major arcu ``ΖΘ``. Universim vero ratio quam habet arcus ``ΑΕ`` ad ``ΗΚ`` major erit ratione ``ΓΔ`` ad ``ΖΘ``.
+
+Quoniam enim arcus ``ΒΓ`` minor est quadrante circuli, angulus autem qui ad ``Β`` acutus est, qui vero ad ``Α``, ``Ε``, ``Η``, ``Κ`` sunt recti; erit (*per 5am. III. hujus*) ut sinus summae arcuum ``ΑΒ``, ``ΒΓ`` ad sinum differentiae eorundem, ita sinus summae arcuum ``ΔΒ``, ``ΒΕ`` ad sinum differentiae arcuum ``ΔΒ``, ``ΒΕ``; & ita sinus summae arcuum ``ΖΒ``, ``ΒΗ`` ad sinum differentiae eorundem, ac denique ita sinus summae arcuum ``ΘΒ``, ``ΒΚ`` ad sinum differentiae ipsorum; quae cum ita se habeant, evenient ea omnia quae in praemissis dicta sunt.
+
+Rursus si fuerit arcus ``ΒΓ`` quadrans circuli, adeoque ``ΑΒ`` ipsi ``ΒΓ`` aequalis, eadem ipsa etiam hoc in casu consequentur, juxta ea quae demonstravimus in parte prima *Libri Lemmatum Cyclicorum*.
+
+Sed & eadem alio modo ex hoc tertio Libro probabuntur. Producantur enim arcus ``ΑΓ``, ``ΕΔ``, ``ΗΖ``, ``ΚΘ`` ad polum arcus ``ΑΒ``, qui sit ad punctum ``Λ``; & (*per 3am. III. hujus*) ratio sinus arcus ``ΑΒ`` ad sinum arcus ``ΒΕ``, componetur ex ratione sinus arcus ``ΑΓ`` ad sinum arcus ``ΕΔ``; hoc est, ex ratione sinus arcus ``ΒΓ`` ad sinum arcus ``ΒΔ``, & ratione sinus arcus ``ΛΔ`` ad sinum arcus ``ΛΓ``. Sed ``ΛΔ`` major est quam ``ΛΓ``, & uterque minor quadrante circuli; quare ratio sinus ``ΑΒ`` ad sinum arcus ``ΒΕ`` major est

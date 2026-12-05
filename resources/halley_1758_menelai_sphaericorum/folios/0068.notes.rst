@@ -1,0 +1,20 @@
+Folio 0068 Notes (p. 52)
+========================
+
+- **Running header**: ``52`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 52.
+- **Quire signature**: none.
+- **Catchword**: ``ΙΒΔ`` (bottom right), continuing onto p. 53 (folio 0069).
+- **Proposition / section boundaries**:
+  - Continues Book II, Prop. III (remainder of enunciation, setting-out, and main body of proof; completes on folio 0069).
+- **Diagrams**: One geometric diagram set into the right margin beside the second and third paragraphs, showing spherical triangle ``ΑΒΓ``, interior point ``Δ``, arcs ``ΖΔΘΛ`` and ``ΕΔΙΚ`` meeting ``ΑΒ`` and ``ΓΒ`` produced at ``Λ`` and ``Κ`` respectively, and arc ``ΒΔ``. Points labeled ``Λ``, ``Κ``, ``Β``, ``Θ``, ``Ι``, ``Δ``, ``Α``, ``Ζ``, ``Ε``, ``Γ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſubtenſum*, *reſpective*, *abſciſſum*, *oppoſito*, *ſit*, *ſumpto*, *tranſeat*, *conſtituens*, *abſciſſa*, *ſunt*, *iiſdem*, *Conſpicuum*, *ipſis*, *ſupra*, *ſimul*, *ſemicirculo*, *ſupponimus*, *eſſe*, *demonſtratum*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequales*, *figurae*, *quadrilaterae*, *Sphaerico*, *praeced*, *aequalem*, *quae*, *aequalis*).
+  - Grave accents preserved in *è lateribus* (twice), *à ductis*, and *è sumpto*.
+  - Singular verb *ducatur* with plural subject *duo arcus* (enunciation line 1) preserved verbatim.
+  - Citations preserved verbatim with/without trailing periods as printed: ``(*per praeced*)``, ``(*per* 10\ :sup:`m` I. *huj*)``, ``(*per* 10\ :sup:`m` I. *huj.*)``, ``(*per* 11\ :sup:`m` *huj.*)``.
+  - Uppercase Greek point letters wrapped in double backticks (including ``Θ``, ``Λ``).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0067 (p. 51): ``... *intra triangulum* ...``.
+  - Ends mid-sentence (``&, per jam dicta, angulus``) with catchword ``ΙΒΔ`` continuing onto folio 0069 (p. 53).

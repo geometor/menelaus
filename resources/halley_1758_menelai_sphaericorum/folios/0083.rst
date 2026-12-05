@@ -1,0 +1,15 @@
+:folio: 0083
+:page: 67
+:book: II
+:section: Prop. IX
+:title: Sphaericorum Lib. II, Prop. IX (p. 67)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+arcus ``ΓΙ``, sive ipsius ``ΛΓ`` supra ``ΓΜ``; & excessus ``ΑΓ`` supra ``ΓΙ`` est arcus ``ΑΙ``, uti excessus arcus ``ΛΓ`` supra ``ΓΜ`` est arcus ``ΛΜ``, erit ``ΑΙ`` duplus ipsius ``ΛΜ``. Pari argumento cum ``ΓΘ`` duplus sit ipsius ``ΓΝ``, & ``ΓΚ`` duplus arcus ``ΓΞ``, erit excessus ipsius ``ΓΘ`` supra ``ΓΚ`` duplus excessûs dimidiorum eorundem, sive arcus ``ΓΝ`` supra ``ΓΞ``: erit igitur arcus ``ΘΚ`` duplus ipsius ``ΝΞ``. Jam quoniam triangulum ``ΛΒΓ`` habet angulum ``Β`` dimidium anguli ``ΑΒΓ``, adeoque non majorem recto; & latus ``ΓΒ`` majus quam ``ΒΛ``, & ``ΓΒ`` non major est quartâ circuli; & ``ΒΔ`` aequalis est ipsi ``ΕΖ``, & ``ΔΜ``, ``ΕΝ``, ``ΖΞ`` cadunt super arcum ``ΛΓ`` ad angulos aequales angulo ``ΒΛΓ``: erit (*per prius demonstrata, in 6*\ :sup:`ta` II. *hujus*) arcus ``ΛΜ`` major quam ``ΝΞ``. Sed ``ΑΙ`` duplus est ipsius ``ΛΜ``, & ``ΘΚ`` duplus ipsius ``ΝΞ``: quocirca major erit arcus ``ΑΙ`` quam ``ΘΚ``. Q. E. D.
+
+Sit jam arcus ``ΒΓ`` minor quam ``ΒΑ``: dico quod sic etiam ``ΑΙ`` major erit quam ``ΘΚ``
+
+Quoniam ``ΒΓ`` minor est quam ``ΒΑ``, angulus ``Α`` minor est angulo ``Γ``, & anguli ``ΔΙΓ``, ``ΕΘΓ``, ``ΖΚΓ`` sunt singuli aequales angulo ``Α``, adeoque minores angulo ``Γ``; unde ``ΓΔ`` minor est quam ``ΔΙ``, & ``ΓΕ`` quam ``ΕΘ``, & ``ΓΖ`` quam ``ΖΚ``: quare fieri potest ut ducantur à punctis ``Β``, ``Δ``, ``Ε``, ``Ζ`` arcus aequales arcubus ``ΑΒ``, ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` ad arcum ``ΑΓ``, qui cadant extra punctum ``Γ``. Sint hi arcus ``ΒΠ``, ``ΔΣ``, ``ΕΟ``, ``ΖΧ``: & de punctis ``Β``, ``Δ``, ``Ε``, ``Ζ`` demittantur arcus normales ad ``ΑΓ``. Quoniam vero angulus ``ΒΓΑ`` est acutus, erit arcus ``ΑΓ`` major quam ``ΠΓ``, uti ``ΙΓ`` quam ``ΓΣ``, & ``ΓΘ`` quam ``ΓΟ``, & ``ΓΚ`` quam ``ΓΧ``; cadentque normales inter puncta ``Α``, ``Γ``. Sint normales hi arcus ``ΒΛ``, ``ΔΜ``, ``ΕΝ``, ``ΖΞ``: erit igitur arcus ``ΑΠ`` duplus arcus ``ΠΛ``, & arcus ``ΙΣ`` duplus ipsius ``ΣΜ``; ac propterea excessus ipsius ``ΑΠ`` supra ``ΙΣ``, hoc est arcus ``ΑΙ``, ``ΠΣ`` simul, duplus erit excessûs dimidii ipsius ``ΑΠ`` supra dimidium ipsius ``ΣΙ``, hoc est ipsius ``ΠΛ`` supra ``ΣΜ``, nempe arcus ``ΜΛ``, ``ΣΠ`` simul. Pari

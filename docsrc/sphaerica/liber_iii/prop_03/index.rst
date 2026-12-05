@@ -3,7 +3,9 @@
 :canonical_id: III.3
 :breadcrumb_title: Proposition III.3
 :folio: halley_1758_menelai_sphaericorum:0103
+:folios: halley_1758_menelai_sphaericorum:0103, halley_1758_menelai_sphaericorum:0104
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Compound sine-ratio proportionality across right-angled spherical triangles, grounding the classical Rule of Four Quantities and tangent identities.
 
 .. _liber-iii-prop-03:
 .. _sphaerica-iii-3:
@@ -13,23 +15,14 @@ Proposition III.3 — Theorem: Rule of Four Quantities & Tangents
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. III. Theor. (Halley 1758, pp. 87–88)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0103
-   :page: 87
-
 .. admonition:: Enunciation (*Halley 1758, p. 87*)
 
    *If two spherical triangles have two angles at either base right, and two other angles at the bases equal indeed yet not right: the sines of the two sides containing the right angle in one of the triangles shall be to one another in the ratio compounded of the ratio which the sines of the sides containing the right angle in the other triangle have to one another, taken in the same manner, and of the ratio which the sine of the arc intercepted between the vertex of the first triangle and the pole of its base has to the sine of the arc intercepted between the vertex of the other triangle and the pole of its base.*
 
 Let :math:`\triangle \mathrm{AB\Gamma}` and :math:`\triangle \mathrm{\Delta EZ}` be two spherical triangles, of which the two angles
 
-.. folio:: halley_1758_menelai_sphaericorum:0104
-   :page: 88
-
 .. picture:: 0104.g1.svg
    :alt: Calibrated vector diagram for folio 0104.g1
-
-.. picture:: 0104.g1.png
-   :alt: Archival scan of folio 0104.g1
 
 :math:`\angle \mathrm{A}, \angle \mathrm{\Delta}` are right, while the two other angles at :math:`\mathrm{\Gamma}, \mathrm{Z}` are equal yet not right, and let points :math:`\mathrm{H}, \mathrm{\Theta}` be the :term:`poles <polus>` of each base :math:`\mathrm{\Gamma A}, \mathrm{Z\Delta}`: I say that the sine of arc :math:`\widehat{\mathrm{AB}}` is to the sine of arc :math:`\widehat{\mathrm{A\Gamma}}` in the ratio compounded of the ratio of the sine of arc :math:`\widehat{\mathrm{E\Delta}}` to the sine of arc :math:`\widehat{\mathrm{\Delta Z}}` and the ratio of the sine of arc :math:`\widehat{\mathrm{HB}}` to the sine of arc :math:`\widehat{\mathrm{E\Theta}}`.
 
@@ -42,10 +35,3 @@ For let arc :math:`\widehat{\mathrm{\Gamma K}}` be made equal to arc :math:`\wid
    \frac{\tan \widehat{\mathrm{AB}}}{\tan \widehat{\mathrm{\Delta E}}}
    \;=\;
    \frac{\sin \widehat{\mathrm{A\Gamma}}}{\sin \widehat{\mathrm{\Delta Z}}}.
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

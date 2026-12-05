@@ -1,0 +1,13 @@
+:folio: 0028
+:page: 12
+:book: I
+:section: Prop. XII (cont.)
+:title: Sphaericorum Lib. I, Prop. XII (cont.) (p. 12)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+arcui ``ΔΖ``, & arcum ``ΑΒ`` arcui ``ΔΕ``, angulumque ``Β`` angulo ``Ε`` aequalem.
+
+Producatur ``ΒΓ`` ad ``Η``, & fiat ``ΓΗ`` aequalis ipsi ``ΒΓ``, hoc est ipsi ``ΕΖ``; & producatur ``ΑΓ`` ad ``Θ``, & ponatur ``ΓΘ`` ipsi ``ΔΖ`` aequalis; & descripto circulo magno per puncta ``Η``, ``Θ``, producatur usque dum occurrat arcui ``ΑΒ`` producto in ``Κ``. Quoniam itaque arcus ``ΗΓ`` est aequalis arcui ``ΕΖ``, & arcus ``ΓΘ`` arcui ``ΔΖ``, angulusque ``ΗΓΘ`` angulo ``ΔΖΕ`` (est enim ex hypothesi angulus ``ΔΖΕ`` aequalis angulo ``ΑΓΒ``, cui aequalis est angulus ``ΗΓΘ`` ad verticem sito) erit igitur (*per* 4\ :sup:`tam` *hujus*) arcus ``ΗΘ`` aequalis arcui ``ΔΕ``, & angulus ``ΗΘΓ`` aequalis angulo ``Δ``. Sed angulus ``Δ`` est rectus; quare angulus ``ΗΘΓ`` est rectus. Et quoniam arcus ``ΚΘΗ`` intersecat arcum ``ΑΓΘ`` ad angulos rectos, transibit (*per* 13\ :sup:`m` I. *Theod.*) per polos ejus; sicut & arcus ``ΑΒΚ`` erit per polos ejus: quare punctum ``Κ`` polus est arcus ``ΑΓΘ``. Transeat per puncta ``Κ``, ``Γ`` arcus circuli magni, qui producatur ad occursum arcus ``ΚΘΗ`` etiam producti in puncto ``Λ``; & erunt utrique arcus ``ΛΘΚ``, ``ΛΓΚ`` semicirculi. Est autem punctum ``Κ`` polus circuli ``ΑΓΘ``; quare ``Λ`` est polus alter: unde arcus ``ΚΓ`` aequalis est arcui ``ΛΓ``: & arcus ``ΗΓ`` aequalis est arcui ``ΓΒ``; adeoque duo arcus ``ΛΓΗΓ`` aequales sunt duobus ``ΚΓ``, ``ΓΒ``, ac angulus ``ΗΓΛ`` aequalis est angulo ``ΚΓΒ``; quare arcus ``ΚΒ`` aequalis est arcui ``ΛΗ``. Verum arcus ``ΛΗΘ`` aequalis est arcui ``ΚΒΑ``; reliquus igitur arcus ``ΑΒ`` aequalis est arcui ``ΗΘ``. Constat autem arcum ``ΗΘ`` aequalem esse arcui ``ΔΕ``; quare arcus ``ΔΕ`` aequalis est arcui ``ΑΒ``. Porro angulus ``ΚΒΓ`` aequalis est angulo ``ΛΗΓ``: reliquus igitur angulus ``ΑΒΓ`` aequalis est angulo ``ΓΗΘ``. Arcus autem ``ΗΓ`` aequalis est arcui ``ΓΒ``, & arcus ``ΗΘ`` arcui ``ΑΒ``; quare arcus ``ΑΓ`` aequalis est arcui ``ΓΘ``. Sed arcus ``ΓΘ`` aequalis est arcui ``ΔΖ``; quare ``ΑΓ`` aequalis est arcui ``ΔΖ``. Demonstravimus autem arcum ``ΑΒ`` aequalem ipsi ``ΔΕ``; angulus igitur ``Β`` aequalis erit angulo ``Ε``. Q. E. D.

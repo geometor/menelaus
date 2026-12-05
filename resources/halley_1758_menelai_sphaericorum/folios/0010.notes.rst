@@ -1,0 +1,18 @@
+Folio 0010 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ II ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[ii]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``Scripſit`` (``Scripsit``) at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: explains Halley's death before publishing Menelaus, why Costard is bringing the already-printed sheets to light, Menelaus's date (first year of Trajan, AD 97, observations cited by Ptolemy), Mersenne's remark, and Menelaus's lost six books *de Subtensis* (chords).
+- **Footnotes / citations:** Three numbered footnotes at bottom of page:
+  1. ``Syntax. pag. 170. 171. Edit Basil. 1538.`` (Ptolemy's *Almagest*, Basel 1538 Greek editio princeps).
+  2. ``Praefat. in Menelaum.`` (Marin Mersenne's *Universae Geometriae Synopsis*, 1644).
+  3. ``Ricciol. Almagest. Nov. in Script. Catalog.`` (Giovanni Battista Riccioli, *Almagestum Novum*, 1651).
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſe``, ``Cauſa``, ``fuiſſe``, ``ſimilis``, ``habuiſſet``, ``conceſſit``, ``ſatis``, ``ipſe``, ``ſolus``, ``expoſuiſſet``, ``Conſilio``, ``noſtro``, ``reſtituendo``, ``uſus``, ``ſed``, ``luctuoſa``, ``inſignem``, ``Clauſtris``, ``concluſum``, ``deliteſcere``, ``Theſaurum``, ``noſtris``, ``invidiſſe``, ``ſtatuimus``, ``ſtipatum``, ``præſertim``, ``ſperamus``, ``Noſtri``, ``conſtat``, ``ſive``, ``Chriſto``, ``obſervandis``, ``vacâſſe``, ``Obſervationes``, ``ſuis``, ``hauſiſſe``, ``Merſennus``, ``ſex``, ``Subtenſis``, ``ſcripſiſſe``, ``Verſionibus``, ``ſaltem``, ``Baſil.``, ``Almageſt.``).
+  - Ligatures (``æ`` -> ``ae``): ``præfando``, ``præſertim``, ``Ævum``, ``Romæ``, ``Ptolemæo``, ``Sphærieis``, ``Præter``, ``Præfat.``.
+  - Printer's typo preserved verbatim: ``Sphaerieis`` (printed ``Sphærieis`` for *Sphaericis*) in paragraph 3.
+  - Preserved orthography: ``MSS,`` (without period), ``vacâsse`` (with circumflex), ``e`` and ``a`` without grave accent.
+- **Cross-folio continuity:** Opens mid-word with ``se`` completing ``prodiis-`` from folio ``0009`` (``prodiisse``). Ends with complete sentence ``...omnino deperditos.``; catchword ``Scripsit`` leads into folio ``0011``.

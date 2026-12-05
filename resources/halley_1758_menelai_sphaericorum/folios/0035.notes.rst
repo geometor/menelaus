@@ -1,0 +1,22 @@
+Folio 0035 — Philological Decision Log
+======================================
+
+- **Witness**: Menelaus of Alexandria, *Sphaericorum Libri III*, ed. Edmund Halley & George Costard (Oxford: Sheldonian Theatre, 1758), Book I, p. 19.
+- **Running header**: ``Sphaericorum Lib. I.`` (``Sphaericorum`` italic, ``Lib. I.`` roman) | ``19`` (top right); omitted from ``0035.rst``.
+- **Quire signature**: ``C 2`` (centered at bottom); omitted from ``0035.rst``.
+- **Catchword**: ``sit`` (bottom right, anticipating ``sit aequalis semicirculo...`` on p. 20); omitted from ``0035.rst``.
+- **Section boundaries**:
+  - Top block (lines 1–21) concludes Book I, Proposition XVII (``:unit: sphaerica/liber_i/prop_17``), ending ``Quod erat demonstrandum.``
+  - ``.. unit-break:: sphaerica/halley_uncompiled`` inserted immediately before ``PROP. XVIII. THEOR.``
+  - Lower block contains the full italic enunciation and opening exposition of Book I, Proposition XVIII.
+- **Diagrams**:
+  - ``0035.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0035.g1.svg``): figure for Prop. I.17 positioned on the right beside lines 5–15, depicting spherical triangles ``ΔΕΖ`` and ``ΑΒΓ`` extended via ``ΒΙ = ΔΕ`` and ``ΒΘ = ΕΖ`` with great-circle arc ``ΘΙΚ`` meeting ``ΑΓ`` produced at ``Κ``. Pre-existing ``0035.json`` graphics array preserved verbatim.
+- **Orthographic & typographic normalizations**:
+  - Long-s normalized (``ſ`` → ``s``): ``eſt`` → ``est``, ``ſimul`` → ``simul``, ``ſumpti`` → ``sumpti``, ``ſemicirculo`` → ``semicirculo``, ``ſit`` → ``sit``, ``ſunt`` → ``sunt``, ``demonſtrandum`` → ``demonstrandum``, ``ſubtendens`` → ``subtendens``, ``ſuo`` → ``suo``, ``ſumpto`` → ``sumpto``, etc.
+  - Ligature expanded (``æ`` → ``ae``): ``æqualis`` → ``aequalis``, ``æquales`` → ``aequales``, ``Sphærica`` → ``Sphaerica``, etc.
+  - Preserved ampersand ``&``, grave accent on ``unà`` (Prop. XVIII enunciation; contrasted with unaccented ``una`` in exposition), superscript ordinal ``14m.`` rendered as ``14\ :sup:`m.```, and upright roman ``Quod erat demonstrandum.``
+  - Uppercase Greek geometric point labels wrapped in double backticks (e.g., ``ΑΒΓ``, ``ΔΕΖ``, ``ΘΚΓ``). Tight printed ``ΘΚ,ΚΓ`` normalized to ``ΘΚ``, ``ΚΓ``.
+  - Rejoined line-end hyphenated words: ``semicir-culo``, ``angu-lus``, ``semi-circulo``, ``duo-bus``, ``Aufe-rantur``, ``ar-cus``, ``aequa-lis``, ``ae-quales``, ``subten-dente``, ``aequa-lis``, ``ar-cui``, ``semicir-culo``, ``mi-nor``.
+- **Cross-folio continuity**:
+  - Opens mid-word from p. 18 (``0034``): ``... ae-`` | ``qualis est angulo Α;...``
+  - Ends mid-sentence at bottom of p. 19 (``... simul sumpto``), continuing on p. 20 (``0036``) with catchword ``sit``.

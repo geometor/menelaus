@@ -1,0 +1,23 @@
+:folio: 0035
+:page: 19
+:book: I
+:section: Prop. XVII–XVIII
+:title: Conclusion of Prop. I.17 and Opening of Prop. I.18
+:language: la
+:unit: sphaerica/liber_i/prop_17
+:kind: body
+:status: transcribed
+
+qualis est angulo ``Α``; quare angulus ``Ι`` aequalis est angulo ``Α``: angulus vero ``Θ`` aequalis est angulo ``Ζ``, qui aequalis est angulo ``Γ``; adeoque angulus ``Θ`` aequalis est angulo ``Γ``. Et quoniam angulus ``Γ`` exterior trianguli ``ΘΚΓ`` aequalis est interiori & opposito angulo ``Θ``, erunt (*per decimam hujus*) arcus ``ΘΚ``, ``ΚΓ`` simul sumpti aequales semicirculo: pariterque cum angulus ``Ι`` exterior trianguli ``ΑΙΚ`` aequalis sit opposito & interiori angulo ``Α``, erunt quoque duo arcus ``ΑΚ``, ``ΚΙ`` aequales semicirculo; ac proinde duo arcus ``ΚΘ``, ``ΚΓ`` sunt aequales duobus arcubus ``ΙΚ``, ``ΚΑ``. Auferantur utrinque duo arcus communes ``ΙΚ``, ``ΚΓ``, ac reliquus arcus ``ΘΙ`` erit aequalis arcui ``ΑΓ``. Sed arcus ``ΘΙ`` aequalis est arcui ``ΖΔ``; quare arcus ``ΖΔ`` aequalis est arcui ``ΑΓ``: & angulus ``Α`` aequalis est angulo ``Δ``, uti angulus ``Γ`` angulo ``Ζ``: quapropter (*per* 14\ :sup:`m.` *hujus*) arcus ``ΑΒ`` aequalis est arcui ``ΔΕ``, & ``ΒΓ`` arcui ``ΕΖ``. Quod erat demonstrandum.
+
+.. picture:: 0035.g1.svg
+   :alt: Calibrated vector diagram for folio 0035.g1
+
+.. unit-break:: sphaerica/halley_uncompiled
+
+PROP. XVIII. THEOR.
+-------------------
+
+*Si duo triangula Sphaerica duos habeant angulos unius aequales duobus angulis alterius, quemque relativo suo; reliquum vero angulum unius majorem reliquo alterius: erit arcus subtendens majorem angulum major subtendente minorem. Si vero fuerit unus reliquorum arcuum unius trianguli, unà cum relativo suo in altero, aequalis semicirculo; erit arcus reliquus in uno aequalis arcui relativo in altero. Si vero fuerint majores semicirculo; erit arcus reliquus trianguli, cujus angulus minor est, major arcu relativo trianguli alterius. At si fuerint minores semicirculo, minor erit eodem.*
+
+Sint duo triangula Sphaerica ``ΑΒΓ``, ``ΔΕΖ``, in quibus angulus ``Β`` aequalis sit angulo ``Δ``, & angulus ``Γ`` angulo ``Ζ``; angulus autem ``Ε`` excedat angulum ``Α``: dico quod arcus ``ΖΔ`` major est arcu ``ΒΓ``. Ac si arcus ``ΑΓ`` una cum relativo suo ``ΕΖ`` simul sumpto

@@ -1,0 +1,21 @@
+Folio 0041 Notes (p. 25)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``25`` (top right).
+- **Printed page number**: 25.
+- **Quire signature**: ``D`` (bottom center).
+- **Catchword**: ``Sit`` (bottom right), anticipating the ecthesis of Prop. XXI on p. 26 (folio 0042).
+- **Proposition / section boundaries**:
+  - Conclusion of Book I, Prop. XX: finishes Case 1 (``Q. E. D.``), proves Case 2 (``∠Β > ∠Α + ∠Γ``), states Case 3 (``∠Β < ∠Α + ∠Γ``), and proves the non-obtuse subcase (``∠Β ≤`` right angle).
+  - Italicized *Coroll.* on the angle inscribed in a spherical semicircle.
+  - Opening of ``PROP. XXI.`` (printed without ``THEOR.``) with its italicized enunciation.
+- **Diagrams**: None on this folio.
+- **Orthographic normalizations & paleographic notes**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſemiſſis*, *ſimul*, *propoſitum*, *biſectionem*, *ſubtenſi*, *proceſſu*, *cujuſcunque*, *ſuperficie*, *inſcripti*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *Sphaerici*, *Sphaerae*).
+  - Ampersands (`&`) preserved verbatim; printed form *demonstraberis* (line 21) preserved verbatim.
+  - Superscript citation normalized as ``(*per 11*\ :sup:`mam` *hujus*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0040 (p. 24): ``... aequales igitur sunt anguli ΔΕΒ,`` / ``ΔΕΓ; ...``.
+  - Ends cleanly at the end of the enunciation of Prop. XXI; proof begins on folio 0042 (p. 26).

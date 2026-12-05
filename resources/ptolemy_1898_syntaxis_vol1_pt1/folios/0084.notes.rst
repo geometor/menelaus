@@ -1,0 +1,33 @@
+Folio 0084 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 74.
+- **Running header**: ``74`` (top left) | ``ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ`` (centered); omitted from ``0084.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20`` printed in the left margin (24 lines total).
+- **Section boundaries**:
+  - Lines 1–8 conclude the converse corollary to the second circular chord-ratio lemma.
+  - Lines 9–24 state and begin the proof of the Spherical Menelaus Theorem (Sector Theorem, *θεώρημα κατὰ διαίρεσιν*): setting up the spherical quadrilateral of great-circle arcs ``ΑΒ``, ``ΑΓ``, ``ΒΕ``, ``ΓΔ`` intersecting at ``Ζ``, stating the compound chord-ratio enunciation (lines 15–19), and beginning the central projection from sphere center ``Η`` (lines 20–24).
+- **Diagrams**: None on this page (the spherical sector diagram appears on p. 75, ``0085.g1.svg``).
+- **Orthographic & typographic notes**:
+  - Rejoined line-end hyphenated words: ``περι-φερείας`` (lines 15–16), ``ἐπι-ζευχθεῖσα`` (lines 22–23).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 73 (``0083``): ``... ἡ μὲν`` | ``ὑπὸ ΒΔΖ γωνία...``
+  - Ends mid-sentence at line 24 (``... ὁμοίως δὲ``), continuing directly on p. 75 (``0085``) line 1 (``ἐπιζευχθεῖσαι αἱ ΔΓ καὶ ΑΓ...``).
+
+Heiberg Critical Apparatus (p. 74)
+----------------------------------
+
+- **2.** ``ἄρα] supra scr. D³.``
+- **3.** ``ὀρθογώνιον] τρίγωνον D.``
+- **5.** ``ὥστε καί, ἐπεί] ὥστ’ ἐπεὶ καί D.``
+- **7.** ``ὀρθογωνίου] τριγώνου D.``
+- **9.** ``θεώρημα κατὰ διαίρεσιν mg. B.``
+- **11.** ``γραφείσας] corr. ex γραφθείσας C².``
+- **12.** ``σημεῖον] om. D.``
+- **13.** ``ἐλάττων D.`` | ``δέ] δ’ D.``
+- **14.** ``ὑπακουέσθω] ὑπακουέσθω ἡμῖν D.``
+- **16.** ``τῆς — 17. διπλῆν] D, mg. A⁴BC³, κείμενον add. B³.`` | ``ΕΑ] ΕΔ B, γρ. εα B³.``
+- **18.** ``ὑπὸ τήν (pr.)] bis A.``
+- **21.** ``ἀπὸ τοῦ Η] ἀπ’ αὐτοῦ D.`` | ``Β, Ζ, Ε] Β Ε Ζ D.``
+- **22.** ``ἡ (pr.)] om. BC.`` | ``καί (tert.)] ςˋ καί D.``

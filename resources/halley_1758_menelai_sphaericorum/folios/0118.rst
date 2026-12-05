@@ -1,0 +1,20 @@
+:folio: 0118
+:page: 102
+:book: III
+:section: Prop. XIII
+:title: Halley 1758 p. 102 — Liber III Prop. XIII
+:language: la
+:unit: sphaerica/liber_iii/prop_13
+:kind: body
+:status: verified
+
+.. enunciation-cont::
+
+   *arcus, intercepti inter illos qui aequales angulos cum basi constituunt, fuerint aequales, inaequales erunt arcus in basi inter normales intercepti; & eorum major adjacebit lateri trianguli minori. Quod si fuerint duo arcus è basi à normalibus abscissi aequales inter se, tum arcus, intercepti inter eos qui faciunt cum basi angulos aequales, erunt inaequales; & eorum major conterminus erit lateri majori; & evenient caetera accidentia, prout diximus, ad exemplum praecedentium.*
+
+.. picture:: 0118.g1.svg
+   :alt: Calibrated vector diagram for folio 0118.g1
+
+Sit triangulum Sphaericum ``ΑΒΓ``, ac sit latus ``ΑΓ`` majus quam ``ΓΒ``, sed non majus quadrante circuli; ac capiantur in ``ΒΓ`` arcus ``ΓΔ``, ``ΔΖ``, à quorum terminis ducantur ad basim ``ΑΒ`` arcus continentes cum ea angulos aequales angulo ad ``Α`` iisdem relativo, sicut arcus ``ΔΕ``, ``ΖΗ``; uti etiam arcus ``ΓΘ``, ``ΔΚ``, ``ΖΛ`` basi ``ΑΒ`` perpendiculares: dico quod si fuerit arcus ``ΑΕ`` aequalis arcui ``ΕΗ``, erit arcus ``ΘΚ`` minor arcu ``ΚΛ``; ac si fuerit arcus ``ΘΚ`` aequalis arcui ``ΚΛ`` major erit arcus ``ΑΕ`` arcu ``ΕΗ``; evenientque caetera modo dicta. Et universim ratio quam habet arcus ``ΑΕ`` ad ``ΕΗ`` major erit ratione arcus ``ΘΚ`` ad ``ΚΛ``.
+
+Quoniam in duobus triangulis Sphaericis ``ΑΒΓ``, ``ΕΒΔ``, anguli apud puncta ``Α``, ``Ε`` sunt aequales; angulus autem apud ``Β`` communis est utrique, & inter eos ducuntur arcus ad ``ΑΒ`` normales, ut ``ΓΘ``, ``ΔΚ``; erit (*per 4am. III. hujus*) sinus arcus ``ΑΘ`` ad sinum arcus ``ΘΒ`` sicut sinus arcus ``ΕΚ`` ad sinum ipsius ``ΚΒ``; pariterque erit ut sinus arcus ``ΕΚ`` ad sinum arcus ``ΚΒ`` ita sinus arcus ``ΗΛ`` ad sinum arcus ``ΒΛ``: ac permutando sinus ``ΑΘ`` ad sinum ``ΕΚ`` erit ut sinus ``ΘΒ`` ad sinum arcus ``ΒΚ``; & ut sinus ``ΕΚ`` ad sinum ``ΗΛ`` ita sinus ``ΚΒ`` ad sinum ``ΒΛ``: & ubicunque duxeris normalem, hi sinus erunt semper proportionales. Arcus autem ``ΑΘ`` major est quam ``ΘΒ``, ob arcum ``ΑΓ`` majorem arcu ``ΓΒ``. Jam si fuerit arcus ``ΘΚ`` aequalis arcui ``ΚΛ``, erit differentia arcuum ``ΑΘ``, ``ΕΚ``; hoc est, differentia

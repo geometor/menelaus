@@ -1,0 +1,11 @@
+:folio: 0023
+:page: 7
+:book: I
+:section: Prop. V
+:title: Halley 1758 p. 7 — Liber I Prop. V
+:language: la
+:unit: sphaerica/liber_i/prop_05
+:kind: body
+:status: verified
+
+arcus ``ΒΔ``, ``ΔΓ``, hoc est ``ΒΓ``: quapropter duo quilibet arcus qui comprehendunt triangulum Sphaericum ``ΑΒΓ`` simul sumpti majores sunt arcu reliquo. **Q. E. D.**

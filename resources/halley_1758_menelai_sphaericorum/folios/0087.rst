@@ -1,0 +1,15 @@
+:folio: 0087
+:page: 71
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 71)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*erit angulus* ``Β`` *semper obtusus; vel si majores recto fuerint, in ea saltem parte quadrantis* ``ΓΕ``, *quae versus* ``Ε``, *erit angulus ille obtusus; ac proinde minuitur sinus ejus, interea dum sinus arcus* ``ΜΒ`` *etiam decrescit. Quoties igitur fieri potest ut inter* ``Ε``, ``Γ`` *inveniatur situs arcus* ``ΑΒ``, *talis ut sinus arcus* ``ΜΒ`` *in eadem ratione minuatur qua sinus anguli* ``Β``; *angulus* ``ΑΒΓ`` *semper obtusus sit, arcusque* ``ΒΓ`` *quadrante minor. Si igitur* ``ΒΓ`` *minor fuerit quadrante, ac simul angulus* ``ΑΒΓ`` *recto major; vel si angulus* ``ΑΒΔ`` *fuerit recto minor, & arcus* ``ΒΔ`` *quadrante major, incidere possumus in ambiguum supra dictum:* Menelaus *igitur in praecedentibus Propositionibus non sine causa admonuit arcum divisum* ``ΒΓ`` *quadrante majorem non esse debere, neque angulum* ``ΑΒΓ`` *majorem recto.*
+
+*Ut autem in omni casu cognoscatur punctum* ``Β``, *tale ut arcus momentaneus* ``ΑΗ`` *ad arcum* ``ΒΘ`` *maximam obtineat rationem, manentibus scilicet angulis* ``Α`` *&* ``Γ``, *compositione satis expedita habebitur universim, ad hunc modum.*
+
+*Centro* ``Δ`` *describatur circulus* ``ΑΓΗΚ``, *ac fiat angulus* ``ΑΔΒ`` *aequalis angulo* ``Γ``, *angulusque* ``ΑΔΓ`` *angulo* ``Α`` *aequalis; & ponatur arcus* ``ΑΚ`` *arcui* ``ΑΓ`` *aequalis, & jungatur recta* ``ΓΚ`` *occurrens ductae* ``ΑΔ`` *in puncto* ``Ε``, *quo bisecta est* ``ΓΚ``: *& per* ``Β`` *ipsi* ``ΑΔ`` *parallela ducatur recta* ``ΒΗ`` *occurrens ipsi* ``ΓΚ`` *ad angulos rectos in puncto* ``Ζ``. *Dein centro* ``Ε``, *radio* ``ΕΓ``, *describatur semicirculus* ``ΓΘΜΚ``, *cui conveniat recta* ``ΒΗ`` *producta in puncto* ``Θ``; *& erit* ``ΖΘ`` *media proportionalis tam inter* ``ΖΗ``, ``ΖΒ``, *quam inter* ``ΖΓ``, ``ΖΚ``. *Capiatur etiam* ``ΖΛ`` *media proportionalis inter* ``ΖΘ``, ``ΖΗ``; *& erit* ``ΖΛ`` *maxima è tribus mediis proportionalibus inter* ``ΖΗ``, ``ΖΒ``, *sive inter summam & differentiam sinuum complementorum arcuum* ``ΑΒ``, ``ΑΓ`` *ad quadrantes. Denique centro* ``Ζ``, *intervallo* ``ΖΛ``, *describatur arcus circuli* ``ΛΜ``, *occurrens semicirculo* ``ΓΘΚ`` *in* ``Μ``, *& ducatur recta* ``ΖΜ``: *dico*

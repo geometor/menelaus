@@ -3,6 +3,7 @@
 :canonical_id: III.8
 :breadcrumb_title: Proposition III.8 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0109
+:folios: halley_1758_menelai_sphaericorum:0109, halley_1758_menelai_sphaericorum:0110
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-8-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Spherical Harmonic Division & Projective Invariance
 ========================================================================
 
 .. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.8*
-
-.. folio:: halley_1758_menelai_sphaericorum:0109
-   :page: 93
 
 1. Geometric Architecture of Harmonic Division on S²
 -----------------------------------------------------

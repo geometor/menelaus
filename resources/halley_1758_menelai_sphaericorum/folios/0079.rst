@@ -1,0 +1,17 @@
+:folio: 0079
+:page: 63
+:book: II
+:section: Prop. VII
+:title: Sphaericorum Lib. II, Prop. VII (p. 63)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+re arcus ``ΒΛ`` (*per 8*\ :sup:`m` I. *hujus*) major erit quam ``ΖΝ``, atque adeo ``ΒΙ`` multo major quam ``ΖΝ``. Manifestum autem est angulum ``ΝΕΓ`` majorem esse angulo ``ΒΔΙ``: fiat igitur angulus ``ΝΕΧ`` aequalis angulo ``ΒΔΙ``, & erit ``ΧΝ`` minor quam ``ΒΙ``. Sed ``ΒΙ`` major est quam ``ΔΙ``, hoc est, quam ``ΝΕ``; quare arcus eductus de ``Ν``, ad circulum cujus arcus est ``ΕΧ``, & arcui ``ΒΙ`` aequalis, non cadet inter puncta ``Ε``, ``Χ``. Cadat itaque extra, ad modum arcus ``ΝΠ``. Et quoniam duo triangula ``ΒΔΙ``, ``ΝΕΠ`` duos habent angulos aequales, nempe angulos ``ΝΕΠ``, ``ΒΔΙ``; aequales autem sunt arcus comprehendentes duos alios eorum angulos, hoc est, ``ΒΙ`` arcui ``ΝΠ``, & ``ΔΙ`` ipsi ``ΝΕ`` aequalis; reliqui vero anguli non sunt recti, sed uterque acutus: manifestum est (*per 13*\ :sup:`m` I. *hujus*) quod arcus ``ΕΠ`` aequalis est ipsi ``ΒΔ``. Sed ``ΕΠ`` major est quam ``ΕΖ``, ob ``ΝΠ`` majorem quam ``ΖΝ``; atque adeo ``ΒΔ`` major est quam ``ΕΖ``. Q. E. D.
+
+"*His praemonstratis, quod in propositione sexta omissum videatur hic demonstrare licet: nempe quod, si fuerit latus trianguli divisum minus indiviso, erit latus indivisum, una cum arcu qui adjacet angulo lateri indiviso opposito, majus duobus reliquis intermediis. Si vero, iisdem positis, arcus extremi aequales fuerint intermediis simul sumptis, erit arcus è latere minore abscissus, qui adjacet majori, minor eo qui adjacet angulo eidem majori lateri opposito.*"
+
+Jam vero in triangulo Sphaerico ``ΑΒΓ`` sit angulus ``Β`` non major recto, & latus ``ΑΒ`` minus quam ``ΒΓ``, & ``ΒΓ`` non majus quadrante; & capiatur in ``ΑΒ`` arcus ``ΒΔ`` aequalis arcui ``ΕΖ``, & ducantur ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` sub angulis angulo ``Γ`` aequalibus: dico quod ``ΓΒ``, ``ΖΚ`` simul sumpti superant ipsos ``ΔΙ``, ``ΕΘ`` simul sumptos.
+
+Capiantur ``ΓΛ`` ipsi ``ΙΔ``, & ``ΓΜ`` ipsi ``ΘΕ``, & ``ΓΝ`` ipsi ``ΖΚ`` aequales, & ducantur arcus ``ΛΧ``, ``ΜΠ``, ``ΝΞ``, sub angulis angulo ``Α`` aequalibus. Jam quoniam ``ΒΔ`` est aequalis ipsi ``ΕΖ``, erunt ``ΒΑ``, ``ΑΖ`` aequales ipsis ``ΔΑ``, ``ΑΕ`` simul. Cum autem duo triangula ``ΓΛΧ``, ``ΑΙΔ``

@@ -1,0 +1,7 @@
+Folio 0034 Notes (Halley 1758, p. 18)
+=====================================
+
+- **Witness**: Edmond Halley & George Costard, *Menelai Sphaericorum Libri III* (Oxford, 1758), Book I, printed p. 18.
+- **Sections / Units**: Prop. XVI (cont.) / Prop. XVII (``sphaerica/halley_uncompiled``, ``sphaerica/liber_i/prop_17``).
+- **Calibrated Diagrams**: none (routine geometric diagrams calibrated as ``.euclid-graphic`` SVGs with archival PNG crops preserved in ``resources/`` for side-by-side ``publish folio`` verification).
+- **Orthographic Normalization**: Historical long-s (``ſ`` -> ``s``) and Latin diphthongs (``æ`` -> ``ae``, ``œ`` -> ``oe``) normalized; uppercase Greek geometric point letters preserved verbatim in monospace spans.

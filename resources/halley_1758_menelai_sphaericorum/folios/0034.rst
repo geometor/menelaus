@@ -1,0 +1,23 @@
+:folio: 0034
+:page: 18
+:book: I
+:section: Prop. XVI (cont.) / Prop. XVII
+:title: Halley 1758 p. 18 — Liber I Prop. XVI (cont.) / Prop. XVII
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: verified
+
+Quoniam itaque duo arcus ``ΚΙ``, ``ΙΘ`` sunt aequales arcubus ``ΔΖ``, ``ΔΕ``; & angulus ``Δ`` aequalis est angulo ``Ι`` (ob angulum ``Ι`` angulo ``Α`` aequalem, qui ex hypothesi aequalis est angulo ``Δ``) erit (*per 4m. hujus*) arcus ``ΘΚ`` aequalis arcui ``ΖΕ``. Arcus autem ``ΖΕ`` aequalis est arcui ``ΒΓ``; quare ``ΘΚ`` aequalis est arcui ``ΒΓ``: & angulus ``ΘΚΙ`` aequalis est angulo ``ΔΖΕ``, qui quidem aequalis est angulo ``ΑΓΒ``; quare anguli ``ΑΓΒ``, ``ΘΚΙ`` sunt aequales, ac proinde angulus ``ΛΓΚ`` angulo ``ΛΚΓ`` aequalis; adeoque (*per 3m hujus*) arcus ``ΓΛ`` aequalis est arcui ``ΛΚ``. Sed arcus ``ΓΒ`` aequalis est arcui ``ΘΚ``; quare arcus ``ΛΘ`` aequalis est arcui ``ΛΒ``, ac propterea angulus ``ΑΒΓ`` aequalis est angulo ``ΙΘΚ``. Angulus autem ``ΙΘΚ`` aequalis est angulo ``ΔΕΖ``; quare angulus ``ΑΒΓ`` est aequalis angulo ``ΔΕΖ``: atque angulus ``Ζ`` ex hypothesi aequalis est angulo ``Γ``, sicut arcus ``ΕΖ`` arcui ``ΔΖ``; quare (*per 14tam hujus*) arcus ``ΑΒ`` aequalis est arcui ``ΔΕ``, & arcus ``ΑΓ`` arcui ``ΔΖ``. Et jam demonstratum est angulum ``Β`` aequalem esse angulo ``Ε``. Q. E. D.
+
+.. unit-break:: sphaerica/liber_i/prop_17
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 18*)
+
+   *Si duo triangula Sphaerica habeant tres angulos unius aequales tribus angulis alterius, quemque suo relativo; erunt quoque arcus triangula illa continentes inter se aequales, quisque relativo suo.*
+
+**[§1.5 · Demonstratio, pp. 18–19]** Sint ``ΑΒΓ``, ``ΔΕΖ`` duo triangula Sphaerica, in quibus angulus ``Α`` sit aequalis angulo ``Δ``, & angulus ``Β`` angulo ``Ε``, sicut angulus ``Γ`` angulo ``Ζ``: dico arcum ``ΑΒ`` aequalem esse arcui ``ΔΕ``, & arcum ``ΒΓ`` arcui ``ΕΖ``, arcumque ``ΑΓ`` arcui ``ΔΖ``.
+
+Producatur arcus ``ΑΒ`` ad ``Ι``, & fiat ``ΒΙ`` ipsi ``ΔΕ`` aequalis; & producto ``ΒΓ`` ad ``Θ``, fiat ``ΒΘ`` aequalis arcui ``ΕΖ``; & ducatur ``ΙΘ`` arcus circuli magni, qui producatur ad occursum arcus ``ΑΓ`` etiam producti in puncto ``Κ``.
+
+Jam duo arcus ``ΘΒ``, ``ΒΙ`` aequales sunt duobus ``ΔΕ``, ``ΕΖ``, & angulo ``Ε`` aequalis est angulo ``Β``: quare arcus ``ΙΘ`` aequalis est arcui ``ΔΖ``, & angulus ``Ι`` angulo ``Δ``, qui ae-

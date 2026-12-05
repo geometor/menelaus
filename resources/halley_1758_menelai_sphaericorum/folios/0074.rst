@@ -1,0 +1,15 @@
+:folio: 0074
+:page: 58
+:book: II
+:section: Prop. VI
+:title: Prop. VI (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+cus ``ΓΖ`` aequalis arcui ``ΛΜ``, & ``ΚΖ`` ipsi ``ΙΜ``. Cumque arcus ``ΑΒ``, ``ΒΓ`` simul minores sint semicirculo; erunt anguli ``Α``, ``Γ`` simul minores duobus rectis, ac proinde arcus ``ΛΜ`` occurret ipsi ``ΑΒ``. Occurrat ei ad ``Ν``; & erit ``ΜΝ`` (*per* 3\ :sup:`m` II. *hujus*) major arcu ``ΔΒ``. Fiat ``ΜΧ`` ipsi ``ΔΒ`` aequalis, & è puncto ``Χ`` ducatur arcus ``ΧΠ``, continens cum ``ΑΓ`` angulum ``ΧΠΓ`` aequalem angulo ``Α``. Quoniam vero ``ΜΧ``, ``ΔΒ`` sunt aequales, uti sunt ``ΔΒ``, ``ΖΕ`` aequales; erunt quoque ``ΖΕ``, ``ΜΧ`` aequales: & ``ΓΖ``, ``ΛΜ`` sunt aequales, quare totus arcus ``ΓΕ`` est aequalis toti ``ΛΧ``. Angulo autem ``Γ`` aequalis est angulus ``ΧΛΠ``, & angulus ``ΧΠΛ`` aequalis est angulo ``ΕΘΓ``; & arcus ``ΧΠ``, ``ΕΘ`` sunt singuli minores arcu ``ΑΒ`` quadrante minore; quare arcus ``ΧΠ``, ``ΕΘ`` simul non sunt aequales semicirculo: proinde arcus ``ΧΠ`` (*per* 16\ :sup:`m` I. *hujus*) aequalis est ipsi ``ΕΘ``. Est etiam ``ΓΘ`` ipsi ``ΛΠ`` aequalis, uti ``ΓΚ`` ipsi ``ΛΙ``; restabit igitur arcus ``ΚΘ`` aequalis ipsi ``ΙΠ``, quo major est ``ΑΙ``: adeoque arcus ``ΑΙ`` major est arcu ``ΘΚ``. Q. E. D.
+
+Sit jam ``ΒΓ`` major quam ``ΒΑ``, & capiantur in ``ΒΓ`` arcus aequales ``ΒΔ``, ``ΕΖ``, & ducantur ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` continentes cum ``ΑΓ`` angulos aequales angulo ``Α``: dico quod arcus ``ΑΒ``, ``ΖΚ`` simul minores erunt ipsis ``ΙΔ``, ``ΕΘ`` simul sumptis.
+
+Primo sit angulus ``ΒΑΓ`` non minor recto; & producatur arcus ``ΑΒ`` ad ``Μ``, ita ut ``ΑΜ`` sit aequalis ipsi ``ΖΚ``. Jam autem ostensum est, quod ``ΑΙ`` major est quam ``ΚΘ``: fiat igitur ``ΑΛ`` aequalis ipsi ``ΚΘ``, & ducantur arcus circulorum magnorum ``ΜΛ``, ``ΖΘ``. Quoniam itaque anguli ``ΖΚΓ``, ``ΒΑΓ`` sunt aequales; erit angulus ``ΖΚΘ`` aequalis angulo ``ΛΑΜ``. Et ``ΑΛ``, ``ΑΜ`` sunt aequales ipsis ``ΚΘ``, ``ΖΚ`` respective: erit igitur basis ``ΖΘ`` aequalis basi ``ΛΜ``, & angulus ``ΚΖΘ`` angulo ``ΑΜΛ``. Cum autem omnis trianguli Sphaerici tres anguli sint majores duobus rectis, erunt anguli ``ΘΖΚ``, ``ΖΘΚ``, ``ΖΚΘ`` sive ``ΕΘΙ``, majores duobus rectis: quare anguli ``ΘΖΚ``, ``ΖΘΚ``, ``ΕΘΙ`` majores sunt angulis ``ΖΘΚ``

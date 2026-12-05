@@ -1,0 +1,19 @@
+:folio: 0051
+:page: 27
+:book: I
+:section: Prop. XXII (duplicate scan)
+:title: Duplicate scan of p. 27 (Prop. XXII) in place of missing p. 35
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*rit minor recto, ac uterque arcuum alium quemlibet angulum continentium fuerit minor quadrante: erit latus reliquum quadrante minus, & quilibet reliquorum angulorum acutus.*
+
+In triangulo sphaerico ``ΑΒΓ`` sit angulus ``Α`` non minor recto, arcus autem ``ΑΒ``, ``ΒΓ`` sint quadrante circuli minores: dico arcum ``ΑΓ`` minorem esse quadrante circuli, & utrumque angulum ``Β``, ``Γ`` minorem esse recto.
+
+Quoniam duo arcus ``ΑΒ``, ``ΒΓ`` sunt minores quadrantibus, producantur ``ΑΒ`` ad ``Δ`` & ``ΒΓ`` ad ``Ε``, ita ut ``ΒΔ``, ``ΒΕ`` sint quadrantes; & per puncta ``Δ``, ``Ε`` describatur arcus circuli magni, cujus polus, per jam demonstrata, est punctum ``Β``: & producantur arcus ``ΑΓ``, ``ΔΕ`` usque dum conveniant in puncto ``Ι``.
+
+Quoniam angulus ``ΒΑΓ`` non est minor recto, erit vel rectus vel recto major. Sit primum major recto, & ducatur arcus ``ΑΖ`` ad rectos angulos arcui ``ΒΔ``, qui occurrat ``ΔΕΙ`` producto in puncto ``Ζ``: quapropter ``Ζ`` erit polus arcus ``ΒΔ``. Per puncta ``Β``, ``Ζ``, transeat arcus circuli magni ``ΒΖ``, & erit angulus ``ΑΒΖ`` rectus, ac proinde angulus ``ΑΒΓ`` minor recto. Quoniam vero arcus ``ΕΙ`` ad rectos angulos insistit super arcum ``ΒΓΕ``, ac minor est quadrante circuli; erit (*per 1*\ :sup:`m` *III. Theod.*) recta linea jungens puncta ``Ι``, ``Ε`` minor jungente puncta ``Ι``, ``Γ``; adeoque arcus ``ΙΓ`` major erit arcu ``ΙΕ``, & angulus ``ΓΕΙ`` major angulo ``ΕΓΙ``. Sed angulus ``ΓΕΙ`` est rectus, quare angulus ``ΕΓΙ`` minor est recto. Est autem angulus ``ΑΓΒ`` aequalis angulo ``ΕΓΙ``; quare angulus ``ΑΓΒ`` minor est recto. Demonstravimus itaque utrumque angulum ``Β``, ``Γ`` esse minorem recto. Quoniam vero arcus ``ΑΔ`` insistit ad angulos rectos super ipsum ``ΔΕΙ``, erit juncta recta linea ``ΑΙ`` minor jungente puncta ``Α``, ``Ζ``; ac propterea arcus ``ΑΖ`` major arcu ``ΑΙ``. Est autem ``ΑΖ`` quadrans, quare arcus ``ΑΙ``, & multo magis arcus ``ΑΓ``, minor erit quadrante.
+
+Quod si angulus ``Α`` sit rectus, manifestum est punctum ``Ι`` devenire polum arcus ``ΔΑΒ``; adeoque (*per praeced.*) utrumque

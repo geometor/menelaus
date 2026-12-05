@@ -3,6 +3,7 @@
 :canonical_id: I.5
 :breadcrumb_title: Proposition I.5 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0022
+:folios: halley_1758_menelai_sphaericorum:0022, halley_1758_menelai_sphaericorum:0023
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-5-summary:
@@ -12,9 +13,6 @@ Analytical Summary: Spherical Triangle Inequality
 =================================================
 
 .. rubric:: *Deductive Decomposition of Proposition I.5 (Halley 1758, pp. 6–7)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0022
-   :page: 6
 
 1. **Enunciation & Scope**:
    Proposition I.5 proves the spherical triangle inequality: for any spherical triangle :math:`\triangle AB\Gamma`, any two great-circle sides taken together exceed the remaining side (:math:`\widehat{BA} + \widehat{A\Gamma} > \widehat{B\Gamma}`).

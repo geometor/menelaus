@@ -1,0 +1,32 @@
+Folio 0078 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 68.
+- **Running header**: ``68`` (top left) | ``ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ`` (centered); omitted from ``0078.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20`` printed in the left margin (23 lines total).
+- **Section boundaries**:
+  - Lines 1–13 conclude Book I, Chapter 12 (on the arc between the tropics and terrestrial latitude; ``:unit: ptolemy_i_12``).
+  - ``.. unit-break:: sphaerica/liber_iii/ptolemy_i_13`` inserted directly before line 14, where Chapter 13 begins: ``ιγ΄. Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις.``
+  - Line 23 opens the first planar Menelaus lemma (by composition, *κατὰ σύνθεσιν*).
+- **Diagrams**: None on this page.
+- **Orthographic & typographic notes**:
+  - Overbarred Greek numerals in lines 1, 5, and 6 are rendered with combining overlines: ``μ̅ζ̅`` (47), ``ι̅α̅`` (11), ``π̅γ̅`` (83).
+  - Preserved iota subscript in ``ζῳδίων`` (line 18), ``τῷ`` (line 3), ``ᾧ`` (line 4), and ``ᾗ`` (line 12).
+  - Rejoined line-end hyphenated words: ``Ἐρα-τοσθένους``, ``παρατηρή-σεως``, ``ποιώ-μεθα``, ``περιφε-ρειῶν``, ``λημ-μάτια``.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 67 (``0077``): ``τμημάτων, πάντοτε γινομένην...``
+  - Ends mid-sentence at line 23 (``... διαχθεῖσαι``), continuing directly on p. 69 (``0079``) line 1 (``δύο εὐθεῖαι...``).
+
+Heiberg Critical Apparatus (p. 68)
+----------------------------------
+
+- **2.** ``δέ] δὲ ἢ D.``
+- **3.** ``τῷ] τό C.``
+- **5.** ``μεταξύ] -ξ- postea ins. C.``
+- **13.** ``πόλοι] πολλοί C.``
+- **14.** ``ιγ΄] C, γι B, om. AD.``
+- **15.** ``ὄντος] -ν- ins. D³.``
+- **17.** ``μέσου D.``
+- **21.** ``σφαιρικῶν θεωρημάτων D, supra scr. σφερικῶς [αι supra ε] θεωρουμένων D³.``
+- **23.** ``εἰς δύο δή] postea ins. D.`` | ``α΄ λῆμμα εὐθύγραμμον κατὰ σύνθεσιν mg. BC.``

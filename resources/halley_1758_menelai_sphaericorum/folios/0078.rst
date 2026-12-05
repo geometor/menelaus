@@ -1,0 +1,17 @@
+:folio: 0078
+:page: 62
+:book: II
+:section: Prop. VII
+:title: Sphaericorum Lib. II, Prop. VII (p. 62)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*latus una cum tertio & minimo arcu ducto aequalis duobus arcubus intermediis: abscindent hi arcus segmenta inaequalia tam è basi quam è latere illo; quorum quae propius adjacent lateri reliquo & indiviso majora erunt remotioribus ab eodem.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sit angulus ``Β`` non major recto, & latus ``ΓΒ`` majus quam ``ΒΑ``; nec sit ``ΒΓ`` major quadrante circuli; ducantur autem arcus ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` continentes cum ``ΑΓ`` angulos aequales angulo ``Α``; ac sint ``ΑΒ``, ``ΖΚ`` simul aequales arcubus ``ΔΙ``, ``ΕΘ`` simul: dico quod ``ΑΙ`` major est quam ``ΘΚ``; & ``ΒΔ`` quam ``ΕΖ``.
+
+Capiatur ``ΙΛ`` ipsi ``ΚΓ`` aequalis, & ad ``Λ`` super arcum ``ΑΛ`` constituatur angulus ``ΑΛΝ`` aequalis angulo ``Γ``. Quoniam vero duo anguli trianguli ``ΖΓΚ`` sunt respective aequales duobus angulis trianguli ``ΛΜΙ``, & arcus ``ΓΚ`` aequalis est arcui ``ΙΛ``; erit (*per 14*\ :sup:`m` I. *hujus*) arcus ``ΚΖ`` aequalis arcui ``ΙΜ``. Sed ``ΑΒ``, ``ΚΖ`` simul sunt aequales ipsis ``ΙΔ``, ``ΘΕ`` simul; quare, sublatis aequalibus, ``ΑΒ`` aequalis erit ipsis ``ΘΕ``, ``ΔΜ`` simul. Verum (*per 3*\ :sup:`m` II. *hujus*) ``ΔΜ`` major est arcu ``ΒΝ``: fiat igitur ``ΒΧ`` ipsi ``ΔΜ`` aequalis, & restabit ``ΧΑ`` aequalis ipsi ``ΘΕ``. Ducatur arcus ``ΧΠ`` faciens cum ``ΑΓ`` angulum aequalem angulo ``Γ``; aequalis igitur erit (*per 16*\ :sup:`m` I. *hujus*) arcus ``ΑΠ`` ipsi ``ΓΘ``: totus itaque ``ΑΛ`` major est quam ``ΓΘ``. Atqui ``ΙΛ`` aequalis est ipsi ``ΚΓ``: quapropter, sublatis aequalibus, reliquus ``ΑΙ`` major erit reliquo ``ΘΚ``. Q. E. D.
+
+Existente autem arcu ``ΓΒ`` majore quam ``ΑΒ``: dico quod ``ΒΔ`` major est quam ``ΕΖ``. Quoniam enim ``ΑΙ`` demonstratus est major quam ``ΘΚ``, ponatur ``ΑΛ`` ipsi ``ΘΚ`` aequalis; & producatur ``ΒΑ`` ad ``Μ``, ita ut ``ΑΜ`` sit aequalis ipsi ``ΖΚ``; & ducantur ``ΒΛ``, ``ΒΙ`` arcus circulorum magnorum: jungatur etiam ``ΖΘ`` arcus circuli magni; & (*per 4*\ :sup:`m` I. *hujus*) arcus ``ΛΜ`` aequalis erit ipsi ``ΘΖ``. Producto autem ``ΘΕ``, usque dum ``ΕΝ`` sit aequalis ipsi ``ΔΙ``, ducatur arcus ``ΝΖ``: est igitur arcus ``ΒΜ`` aequalis ipsi ``ΘΝ``. Angulus autem ``ΑΜΛ`` (*per ostensa in praeced. 6*\ :sup:`ta`) major est angulo ``ΖΘΕ``; qua-

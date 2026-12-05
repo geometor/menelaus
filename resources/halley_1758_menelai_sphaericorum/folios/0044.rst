@@ -1,0 +1,23 @@
+:folio: 0044
+:page: 28
+:book: I
+:section: Prop. XXII–XXIV
+:title: Prop. XXII (end), Prop. XXIII. Theor., and Prop. XXIV. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+gulum ``Β``, ``Γ`` minorem esse recto. Arcus autem ``ΑΙ`` est circuli quadrans; arcus igitur ``ΑΓ`` minor erit quadrante. Q. E. D.
+
+PROP. XXIII. THEOR.
+
+*Si trianguli Sphaerici duo quaelibet latera dividantur bifariam; erit arcus circuli magni connectens puncta bisectionum major dimidio reliqui lateris.*
+
+Trianguli Sphaerici ``ΑΒΓ`` dividantur latera ``ΑΒ``, ``ΒΓ`` bifariam in punctis ``Δ``, ``Ε``; & per ``Δ``, ``Ε`` transeat arcus circuli magni: dico arcum ``ΔΕ`` majorem esse dimidio lateris ``ΑΓ``.
+
+Producatur arcus ``ΔΕ`` ad ``Ζ``, usque dum ``ΔΖ`` fuerit aequalis ipsi ``ΔΕ``; & ducatur ``ΑΖ`` arcus circuli magni, qui producatur ad occursum ipsius ``ΒΓ`` etiam producti in puncto ``Ι``. Itaque quoniam arcus ``ΕΔ``, ``ΔΒ`` sunt aequales ipsis ``ΔΖ``, ``ΛΔ``, & anguli ad verticem sunt aequales, erit arcus ``ΕΒ``, hoc est ``ΕΓ``, arcui ``ΑΖ`` aequalis; & angulus ``ΑΒΓ``, exterior trianguli ``ΒΑΙ``, aequalis erit angulo interiori ``ΙΑΒ`` eidem opposito: quare (*per 10*\ :sup:`m` *hujus*) arcus ``ΑΙ``, ``ΙΒ`` simul sumpti aequales sunt semicirculo. Adjiciatur arcus ``ΒΕ``, & erunt arcus ``ΑΙ``, ``ΙΕ`` majores semicirculo. Ducatur ``ΑΕ`` arcus circuli magni, & erit angulus ``ΓΕΑ`` (*per eandem 10*\ :sup:`m`) minor angulo ``ΕΑΖ``. Sunt autem arcus ``ΓΕ``, ``ΕΑ`` aequales arcubus ``ΕΑ``, ``ΑΖ``, singuli singulis; quare (*per 8*\ :sup:`m` *hujus*) arcus ``ΖΕ`` major erit arcu ``ΓΑ``. Sed ``ΔΕ`` semissis est arcus ``ΖΕ``; quare arcus ``ΔΕ`` major est semisse ipsius ``ΑΓ``. Q. E. D
+
+PROP. XXIV. THEOR.
+
+*Si trianguli Sphaerici aliquis angulus non minor fuerit recto, ac dividantur latera eundem continentia bifariam; ducatur autem per puncta bisectionum arcus circuli magni: erunt anguli, sub ducto arcu & bisectis lateribus contenti, & respectu anguli non recto minoris interiores, minores*

@@ -3,6 +3,7 @@
 :canonical_id: III.Lemma.1
 :breadcrumb_title: Lemma I (Notes)
 :folio: halley_1758_menelai_sphaericorum:0099
+:folios: halley_1758_menelai_sphaericorum:0099
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-lemmata-notes:
@@ -13,9 +14,6 @@ Scholarly & GEOMETOR Notes: Planar Transversal & Rational Trigonometry
 ======================================================================
 
 .. rubric:: *Exact SymPy Verification & Wildberger Rational Trigonometry*
-
-.. folio:: halley_1758_menelai_sphaericorum:0099
-   :page: 83
 
 1. Exact Symbolic Verification of Planar Menelaus & Its Converse
 ----------------------------------------------------------------
@@ -52,3 +50,13 @@ In Norman J. Wildberger's Rational Trigonometry (:cite:`Divine Proportions, 2005
 
 * :math:`Q(A,F) = 5`, :math:`Q(F,B) = 20`, :math:`Q(B,D) = 144`, :math:`Q(D,C) = 9`, :math:`Q(C,E) = 8`, :math:`Q(E,A) = 32`.
 * :math:`5 \times 144 \times 8 = 5760 = 20 \times 9 \times 32`, and the Spread Law across the three sub-triangles :math:`\triangle AEF`, :math:`\triangle BDF`, :math:`\triangle CDE` telescopes identically to :math:`1`.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folio ``0099`` (p. 83) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/lemma_01>`_.
+
+.. END_FOLIO_PROVENANCE

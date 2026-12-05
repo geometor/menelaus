@@ -1,0 +1,15 @@
+Folio 0076 — Philological Notes
+===============================
+
+- **Printed page number:** ``60`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; catchword ``arcus`` at bottom right.
+- **Section / boundaries:** Continuation of Book II, Prop. VI (concluding the acute-angle case with ``Q. E. D.``, followed by the corollary/sub-case ``Sed in triangulo ΑΒΓ, si capiatur ΒΔ aequalis ipsi ΕΓ...`` proving ``ΑΙ > ΓΚ`` with ``Q. E. D.``, and beginning the proof that ``ΑΒ < ΔΙ + ΕΚ``).
+- **Diagrams / non-text elements:** Two uncropped woodcut/engraved geometric diagrams set in the right column:
+  1. Upper diagram (beside lines 2–10): spherical triangle ``ΑΒΓ`` with divisions ``Β, Δ, Ε, Ζ, Γ`` on side ``ΒΓ`` and ``Α, Ι, Χ, Θ, Λ, Κ, Μ, Ν, Γ`` along base ``ΑΓ``, showing pairs of equal arcs ``ΒΑ/ΒΧ``, ``ΔΙ/ΔΛ``, ``ΕΘ/ΕΜ``, ``ΖΚ/ΖΝ``.
+  2. Lower diagram (beside lines 21–30): spherical triangle ``ΑΒΓ`` with ``Β, Δ, Ε, Γ`` on ``ΒΓ``, ``Ζ, Χ`` on ``ΑΒ``, ``Α, Μ, Ι, Κ, Γ`` along base ``ΑΓ``, showing arcs ``ΔΙ``, ``ΕΚ``, ``ΙΖ``, ``ΧΜ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``eſt``, ``obtuſus``, ``ſimul``, ``oſtenſum``, ``ſit``, ``ipſi``, ``ſumpti``, ``ſumptis``, ``ſi``, ``ſuperius``, ``expoſito``, ``ſuper``, ``conſtituatur``, ``manifeſtum``, ``baſim``, ``ſunt``, ``reſpective``, ``ſemicirculo``, ``utriſque``, ``baſis``, ``baſi``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``præcedentibus``, ``æquales``, ``æqualem``.
+  - Preserved orthography: ``&``, ``Q. E. D.``; slight smudge on ``oſtenſum`` (line 10).
+- **Cross-folio continuity:** Opens mid-sentence (``ΧΒΓ non est major recto...``) continuing from folio ``0075`` (p. 59); ends mid-sentence (``& ob ΒΜ aequalem ipsi ΝΓ, erit``), continued by ``arcus`` on folio ``0077`` (p. 61).

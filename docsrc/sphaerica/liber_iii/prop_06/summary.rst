@@ -3,6 +3,7 @@
 :canonical_id: III.6
 :breadcrumb_title: Proposition III.6 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0107
+:folios: halley_1758_menelai_sphaericorum:0107
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-6-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Spherical Angle Bisectors & Harmonic Pairs
 ==============================================================
 
 .. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.6*
-
-.. folio:: halley_1758_menelai_sphaericorum:0107
-   :page: 91
 
 1. Synthetic Analysis of Proposition III.6
 ------------------------------------------

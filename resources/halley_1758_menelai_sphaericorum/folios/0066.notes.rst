@@ -1,0 +1,22 @@
+Folio 0066 Notes (p. 50)
+========================
+
+- **Running header**: ``50`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 50.
+- **Quire signature**: none.
+- **Catchword**: ``medio`` (bottom right), continuing onto p. 51 (folio 0067).
+- **Proposition / section boundaries**:
+  - Continues Book II, Prop. II (first part concludes ``Q. E. F.``, followed by the interior-point case and an additional lemma continuing onto folio 0067).
+- **Diagrams**: Two geometric diagrams set into the right margin:
+  1. Upper diagram (beside paragraph 1): pole ``Ζ`` with meridians ``ΖΓ``, ``ΖΔΙ``, ``ΖΘΚ``, ``ΖΑ``, triangle ``ΑΒΓ``, parallel arc ``ΔΘ``, and arc ``ΔΕ``. Points labeled ``Ζ``, ``Β``, ``Δ``, ``Θ``, ``Γ``, ``Ι``, ``Ε``, ``Κ``, ``Α``.
+  2. Lower diagram (beside paragraph 3): spherical triangle ``ΑΒΓ`` with interior point ``Δ`` and intersecting arcs ``ΒΔΖ``, ``ΓΔΕ``, ``ΑΔΠ``, ``ΔΛ``, ``ΔΚ``. Points labeled ``Β``, ``Π``, ``Ε``, ``Δ``, ``Γ``, ``Λ``, ``Ζ``, ``Κ``, ``Α``.
+  No calibrated vector crops exist yet.
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſi*, *manifeſtum*, *eſſe*, *ipſi*, *propoſitum*, *ſed*, *poſſibile*, *oſtenſum*, *praemiſſis*, *poſſumus*, *ſimul*, *ſint*, *ſemicirculo*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *caeteris*, *aequalem*, *praemissis*, *Sphaerici*).
+  - Circumflex preserved in *primâ*.
+  - Citation normalized as ``(*per* 10\ :sup:`m` I. *huj.*)`` (reflecting upright roman ``10m I.``).
+  - Uppercase Greek point letters wrapped in double backticks (including ``Π``, ``Λ``).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0065 (p. 49): ``... si fuerit ΒΓ major ...``.
+  - Ends mid-sentence (``Quoniam vero arcus ΒΖ cadit``) with catchword ``medio`` continuing onto folio 0067 (p. 51).

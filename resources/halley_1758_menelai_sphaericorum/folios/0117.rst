@@ -1,0 +1,19 @@
+:folio: 0117
+:page: 101
+:book: III
+:section: Prop. XII / Prop. XIII
+:title: Halley 1758 p. 101 — Liber III Prop. XII / Prop. XIII
+:language: la
+:unit: sphaerica/liber_iii/prop_12
+:kind: body
+:status: verified
+
+ratione sinus arcus ``ΒΓ`` ad sinum arcus ``ΒΔ``. Pari modo patebit rationem sinus arcus ``ΕΒ`` ad sinum ``ΒΚ`` majorem esse ratione sinus arcus ``ΔΒ`` ad sinum arcus ``ΒΘ``. Hinc constare potest rationem sinus arcus ``ΕΚ`` ad sinum arcus ``ΚΑ`` minorem esse ratione sinus arcus ``ΔΘ`` ad sinum arcus ``ΘΓ``: Invertendo igitur ratio sinus arcus ``ΚΑ`` ad sinum arcus ``ΚΕ`` major est ratione sinus arcus ``ΘΓ`` ad sinum arcus ``ΘΔ``. Et eodem modo probabitur sinum arcus ``ΕΚ`` majorem habere rationem ad sinum arcus ``ΚΗ`` quam habet sinus arcus ``ΔΘ`` ad sinum arcus ``ΘΖ``. Pariter cum ratio sinus ``ΗΒ`` ad sinum arcus ``ΒΚ`` major sit ratione sinus arcus ``ΖΒ`` ad sinum ipsius ``ΒΘ``, erit ratio sinus arcus ``ΚΑ`` ad sinum arcus ``ΑΗ`` minor ratione sinus arcus ``ΘΓ`` ad sinum arcus ``ΓΖ``; ac propterea sinus arcus ``ΑΗ`` ad sinum arcus ``ΑΕ`` erit in minore ratione quam sinus arcus ``ΓΖ`` ad sinum arcus ``ΓΔ``. Haec autem cum ita se habeant, evenient ea omnia quae in hac propositione dicta sunt, & arcus ``ΑΕ`` erit ad arcum ``ΗΚ`` in majori ratione quam arcus ``ΓΔ`` ad arcum ``ΖΘ``. **Q. E. D.**
+
+**SCHOLION.** *In hac, uti & in praecedente propositione, citatur Liber cui titulus* ``ספר התמונות ההקשיות`` *hoc est, Liber Propositionum seu potius Lemmatum Cyclicorum, uti verba videntur reddenda. Curta sane sunt & imperfecta quae his demonstrandis afferuntur argumenta, & ex dicto libro petita, qui qualis fuerit ne conjectura quidem assequi licebit. Ex consensu autem utriusque Codicis MS. in ipsius Auctoris Graeco textu deperdito eadem olim reperta fuisse crediderim: qui textus an integer ad Traductores pervenerit, an potius hac in parte mancus, definire vix ausim. Sed nec te moveat si nonnulla hic desiderentur; quoniam in Corollariis ad XVam hujus libri tertii, eadem ipsa paulo evidentius demonstrata reperies.*
+
+.. unit-break:: sphaerica/liber_iii/prop_13
+
+.. admonition:: Enuntiatio (*Halley 1758, pp. 101–102*)
+
+   *Si trianguli non aequilateri majus latus non excedat quadrantem circuli, & capiantur in latere minore duo arcus, à quorum extremitatibus ducantur arcus ad basim, continentes cum ea angulos aequales angulo quem latus reliquum cum eadem continet; ducantur etiam ab iisdem punctis alii arcus ad basim normales; tum si duo*

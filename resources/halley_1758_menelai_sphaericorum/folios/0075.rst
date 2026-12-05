@@ -1,0 +1,15 @@
+:folio: 0075
+:page: 59
+:book: II
+:section: Prop. VI
+:title: Sphaericorum Lib. II, Prop. VI (p. 59)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΖΘΕ`` & ``ΕΘΙ``. Auferantur communes ``ΖΘΚ``, ``ΕΘΙ``, & reliquus angulus ``ΘΖΚ`` major erit angulo ``ΖΘΕ``; adeoque angulus ``ΑΜΛ`` major erit angulo ``ΖΘΕ``. Fiat arcus ``ΘΕΝ`` aequalis arcui ``ΜΑΒ``, & ducatur arcus circuli magni ``ΖΝ``. Quoniam igitur arcus ``ΝΘ`` aequalis est arcui ``ΒΑΜ``, uti arcus ``ΛΜ`` arcui ``ΖΘ``, & angulus ``ΑΜΛ`` major est angulo ``ΕΘΖ``; erit (*per 8*\ :sup:`m` I. *hujus*) arcus ``ΒΛ`` major arcu ``ΖΝ``. Cum autem ``ΑΒ`` constituit cum ``ΑΓ`` angulum recto non minorem, erit arcus ``ΒΙ`` major arcu ``ΒΛ``; Et ``ΒΛ`` major est quam ``ΖΝ``; quare ``ΒΙ`` major est quam ``ΖΝ``. Cum vero arcus ``ΔΙ``, ``ΕΘ`` constituunt cum ``ΑΓ`` angulos aequales angulo ``Α``; erit angulus ``ΘΕΒ`` (*per 10*\ :sup:`m` I. *hujus*) major angulo ``ΙΔΒ``. Et angulus ``ΘΕΒ`` aequalis est angulo ``ΝΕΖ``: quare angulus ``ΝΕΖ`` major est angulo ``ΒΔΙ``. Fiat angulus ``ΖΕΧ`` aequalis angulo ``ΒΔΙ``; & erit arcus ``ΒΙ`` major quam ``ΧΖ``, utpote qui major est quam ``ΖΝ``. Sed ``ΒΙ`` major est quam ``ΖΕ``, quia ``ΒΔ`` aequalis est ipsi ``ΖΕ``, & ``ΒΙ`` major est quam ``ΒΔ``: quapropter duci non potest, de puncto ``Ζ`` ad arcum ``ΕΧ``, arcus circuli magni aequalis arcui ``ΙΒ``, qui cadat inter puncta ``Ε``, ``Χ``. Cadat igitur extra arcum illum, sitque arcus ``ΖΠ`` arcui ``ΙΒ`` aequalis. Jam quoniam in duobus triangulis ``ΒΔΙ``, ``ΕΠΖ``, duo anguli ``ΠΕΖ``, ``ΒΔΙ`` sunt aequales, & aequales sunt arcus continentes duos alios angulos ``ΠΖΕ``, ``ΔΒΙ``, hoc est arcus ``ΔΒ`` ipsi ``ΖΕ``, & ``ΒΙ`` arcui ``ΖΠ`` aequalis; reliqui vero duo anguli, nempe ``ΕΠΖ``, ``ΔΙΒ``, sunt minores rectis: erit (*per 13*\ :sup:`m` I. *hujus*) reliquus arcus ``ΕΠ`` aequalis reliquo ``ΔΙ``. Ducatur arcus circuli magni ``ΝΠ``. Cumque arcus ``ΠΖ``, ipsi ``ΒΙ`` aequalis, major sit quam ``ΖΝ``; erit angulus ``ΠΝΖ`` major angulo ``ΝΠΖ``: quare angulus ``ΠΝΕ`` multo major erit angulo ``ΝΠΕ``, atque adeo arcus ``ΠΕ`` major erit arcu ``ΕΝ``. Adjiciatur arcus ``ΕΘ`` communis, & duo arcus ``ΠΕ``, ``ΕΘ`` majores erunt duobus ``ΝΕ``, ``ΕΘ``. Sed ``ΝΕΘ`` aequalis est utrisque ``ΒΑ``, ``ΖΚ``; & ``ΠΕ``, ``ΕΘ`` sunt aequales ipsis ``ΔΙ``, ``ΕΘ``: quapropter ``ΑΒ``, ``ΖΚ`` simul sumpti minores sunt ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis. Q. E. D.
+
+Si vero fuerit angulus ``ΒΑΓ`` minor recto: dico quoque quod arcus ``ΑΒ``, ``ΖΚ`` simul minores erunt quam ``ΕΘ``, ``ΔΙ``.
+
+Angulo enim ``Α`` existente acuto, tres anguli ``ΔΙΓ``, ``ΕΘΓ``, ``ΖΚΓ`` fiunt acuti: adeoque fieri potest ut ducantur è punctis ``Β``, ``Δ``, ``Ε``, ``Ζ`` arcus aequales arcubus ``ΒΑ``, ``ΔΙ``, ``ΕΘ``, ``ΖΚ``, qui pariter cadant inter puncta ``Α``, ``Γ``. Sint isti arcus ``ΒΧ``, ``ΔΛ``, ``ΕΜ``, ``ΖΝ``: & erunt omnes anguli ``ΒΧΓ``, ``ΔΛΓ``, ``ΕΜΓ`` ``ΖΝΓ`` obtusi, aequales vero inter se. Quoniam vero in triangulo ``ΒΧΓ`` angulus

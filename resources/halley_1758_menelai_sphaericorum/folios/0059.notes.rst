@@ -1,0 +1,21 @@
+Folio 0059 Notes (p. 43)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``43`` (top right).
+- **Printed page number**: 43.
+- **Quire signature**: ``F 2`` (centered at bottom).
+- **Catchword**: *simul* (italic, bottom right), continuing onto p. 44 (folio 0060).
+- **Proposition / section boundaries**:
+  - Completes the italicized *Coroll.* to Book I, Prop. XXXII (two paragraphs, with centered diagram).
+  - Begins Book I, ``PROP. XXXIII. THEOR:`` (heading and first line of enunciation; continues onto folio 0060).
+- **Diagrams**: One centered geometric diagram inserted mid-word inside the first paragraph (between ``ac ba-`` and ``sis ejus``), depicting the extended lune ``ΒΑΗΓ`` and the antipodal triangle ``ΙΒΚ`` across vertex ``Β``, with median axis ``ΛΒΘΖΕΔΗ`` and vertices ``Α``, ``Γ``. Points labeled ``Ι``, ``Λ``, ``Β``, ``Θ``, ``Ζ``, ``Ε``, ``Δ``, ``Α``, ``Η``, ``Γ``, ``Κ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *eſſe*, *ſimul*, *ſint*, *ſemicirculo*, *praemiſſis*, *ſublatis*, *reſiduus*, *exceſſerint*, *biſecabitur*, *demiſſus*, *ſubtenduntur*, *ſumatur*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *praemissis*, *aequalibus*, *aequalis*, *aequale*, *aequales*, *Sphaericum*, *inaequalia*).
+  - Printed ``aequale`` (line 16: ``ipsi ΘΙΒ aequale & minori lateri ΒΓ adjacente``) preserved verbatim.
+  - Printed colon in heading ``PROP. XXXIII. THEOR:`` preserved verbatim.
+  - Citation ``(per 30\ :sup:`m` hujus)`` preserved in roman inside the italicized *Coroll.* to match Halley's typography.
+  - Uppercase Greek point letters wrapped in double backticks (including ``Θ``, ``Λ``).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0058 (p. 42): ``... *angulum* ``ΘΑΒ`` ...``.
+  - Ends mid-sentence (``*duo habeat latera inaequalia &*``) with catchword *simul* continuing onto folio 0060 (p. 44).

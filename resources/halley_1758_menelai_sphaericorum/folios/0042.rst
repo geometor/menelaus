@@ -1,0 +1,19 @@
+:folio: 0042
+:page: 26
+:book: I
+:section: Prop. XXI–XXII
+:title: Prop. XXI (proof) and Prop. XXII. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+Sit ``ΑΒΓ`` triangulum Sphaericum, sitque angulus ejus ``Β`` non minor recto, arcus vero ``ΑΒ``, ``ΒΓ`` sint minores quartâ circuli: dico utrumque angulum ``Α``, ``Γ`` minorem esse angulo recto
+
+Quoniam enim uterque arcus ``ΒΑ``, ``ΒΓ`` minor est quadrante; fiant arcus ``ΒΑΔ``, ``ΒΓΕ`` circuli quadrantes; & ducatur ``ΔΕ`` arcus circuli magni. Jam quoniam angulus ``Β`` non est minor recto, vel erit rectus, vel recto major. Si vero fuerit rectus, ac ducantur arcus circulorum magnorum ``ΔΓ``, ``ΑΕ``; manifestum est utrumque arcum circuli quadrantem esse; adeoque angulus exterior ``ΔΓΒ`` trianguli ``ΔΓΕ`` aequalis est angulo eidem opposito, nempe angulo ``Ε``. Angulus autem ``Ε`` rectus est; quare angulus ``ΔΓΒ`` est etiam rectus: atque adeo angulus ``ΑΓΒ`` est minor recto. Pari modo constabit angulum ``ΓΑΒ`` esse minorem recto.
+
+Quod si angulus ``Β`` major fuerit recto, erit arcus ``ΔΕ`` major quadrante; arcus vero ``ΒΓΕ``, ``ΒΑΔ`` sunt quadrantes: quare punctum ``Β`` polus est arcus ``ΔΕ``, atque angulus ``Δ`` est rectus (secat enim arcus ``ΒΔ`` arcum ``ΔΕ`` ad angulos rectos, quia transit per polos ejus.) Fiat igitur arcus ``ΔΖ`` quadrans circuli, & erit punctum ``Ζ`` polus arcus ``ΔΑΒ``. Pariterque si fiat ``ΕΙ`` quadrans, erit punctum ``Ι`` polus arcus ``ΒΓΕ``. Ducantur de punctis ``Ζ``, ``Ι`` arcus circulorum magnorum ``ΑΖ``, ``ΓΙ``; ac manifestum est eos esse circuli quadrantes: quapropter duo arcus ``ΔΖ``, ``ΖΑ`` simul sunt aequales semicirculo; ac proinde angulus exterior ``ΖΑΒ`` aequalis erit angulo ``Δ`` eidem opposito, atque ideo rectus. Angulus igitur ``ΓΑΒ`` minor est recto. Nec absimili modo constabit angulum ``ΑΓΒ`` minorem esse recto. Q. E. D.
+
+PROP. XXII. THEOR.
+
+*In omni triangulo Sphaerico, si aliquis ex angulis non fue-*

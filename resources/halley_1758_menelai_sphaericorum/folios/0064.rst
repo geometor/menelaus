@@ -1,0 +1,24 @@
+:folio: 0064
+:page: 48
+:book: II
+:section: Prop. I
+:title: Sphaericorum Lib. II Title and Prop. II.1
+:language: la
+:unit: sphaerica/liber_ii/prop_01
+:kind: body
+:status: transcribed
+
+MENELAI ALEXANDRINI SPHAERICORUM Lib. II.
+=========================================
+
+PROP. I. PROBL.
+---------------
+
+*A sumpto puncto in latere trianguli Sphaerici obtusanguli, angulo obtuso opposito; ducere arcum circuli magni, qui cum altero ex arcubus, obtusum angulum continentibus, comprehendat angulum eidem obtuso angulo aequalem.*
+
+.. picture:: 0064.g1.svg
+   :alt: Calibrated vector diagram for folio 0064.g1
+
+Sit triangulum ``ΑΒΓ`` quale descripsimus; ita ut ``ΑΒ``, ``ΒΓ`` sint minores semicirculo; & capiatur in arcu ``ΒΓ`` punctum ``Δ``: oporteat ducere ad arcum ``ΑΓ`` à puncto ``Δ`` arcum circuli magni, continentem cum ipso ``ΑΓ`` angulum aequalem obtuso ``ΒΑΓ``.
+
+Sit ``Μ`` polus arcus ``ΑΓ``, & per puncta ``Μ``, ``Δ`` ducatur arcus circuli magni ``ΜΔΙ``; & producatur arcus ``ΑΓ`` ad ``Ε``, ita ut ``ΑΕ``, ``ΓΙ`` sint aequales; & ducatur ``ΜΕ`` arcus circuli magni. Quoniam autem ``ΓΒ``, ``ΒΑ`` simul minores sunt semicirculo, erit (*per* 13\ :sup:`mam` *hujus*)

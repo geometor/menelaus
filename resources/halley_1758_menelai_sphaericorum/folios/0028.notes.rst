@@ -1,0 +1,18 @@
+Folio 0028 — Philological Notes
+===============================
+
+- **Printed page number:** ``12`` (top left).
+- **Running header:** ``Menelai Alexandrini`` (italic, centered at head).
+- **Quire signature / catchword:** No signature; catchword ``PROP.`` at bottom right.
+- **Section / boundaries:** Concludes **Prop. XII** (begun on folio ``0027``, p. 11), ending with ``Q. E. D.``; **PROP. XIII. THEOR.** opens at the head of folio ``0029`` (p. 13).
+- **Diagrams / non-text elements:** One woodcut geometric diagram inset at right center (not yet calibrated as ``.g*.svg``): lunar/antipodal spherical configuration with poles ``Κ`` and ``Λ``, great-circle arcs ``ΚΘΗΛ``, ``ΚΓΛ``, ``ΚΒΑ``, and perpendicular ``ΑΓΘ``, accompanied at lower right by a second small right spherical triangle ``ΔΕΖ``; labels ``Κ``, ``Θ``, ``Η``, ``Λ``, ``Β``, ``Γ``, ``Α`` and ``Ε``, ``Δ``, ``Ζ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ipſi``, ``deſcripto``, ``uſque``, ``hypotheſi``, ``ſito``, ``interſecat``, ``tranſibit``, ``ſicut``, ``Tranſeat``, ``occurſum``, ``ſemicirculi``, ``ſunt``, ``eſſe``, ``Demonſtravimus``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualem``, ``æqualis``, ``æquales``.
+  - Typography & printer peculiarities:
+
+    - Line 10: ``(*per* 4\ :sup:`tam` *hujus*)`` and ``ad verticem sito)`` preserved verbatim.
+    - Line 17: ``(*per* 13\ :sup:`m` I. *Theod.*)`` (Theodosius *Sphaerica* I.13).
+    - Line 26: printed ``ΛΓΗΓ`` without intervening comma or space for the two arcs ``ΛΓ``, ``ΗΓ`` (preserved verbatim as ``ΛΓΗΓ``).
+    - Line 33: printed ``Γβ`` with a stray lowercase Greek ``β`` in place of uppercase ``Β``; normalized to uppercase ``ΓΒ`` in transcription.
+- **Cross-folio continuity:** Opens mid-sentence with ``arcui ΔΖ, ...`` continuing from folio ``0027`` (p. 11). Ends with ``Q. E. D.``; catchword ``PROP.`` leads into ``PROP. XIII. THEOR.`` on folio ``0029`` (p. 13).

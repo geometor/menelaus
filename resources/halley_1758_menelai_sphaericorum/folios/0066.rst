@@ -1,0 +1,15 @@
+:folio: 0066
+:page: 50
+:book: II
+:section: Prop. II
+:title: Prop. II (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+si fuerit ``ΒΓ`` major quam ``ΑΒ``, manifestum est angulum ``ΒΑΓ`` majorem esse angulo ``ΔΓΙ``. Est autem angulus ``ΘΚΑ`` rectus & aequalis recto ``ΔΙΓ``, uti arcus ``ΔΙ`` arcui ``ΘΚ``; unde manifestum est majorem esse arcum ``ΙΓ`` quam ``ΚΑ``. Et si adjiciatur arcui ``ΙΓ`` arcus ``ΕΙ`` ipsi ``ΚΑ`` aequalis, & fiat, ut factum est in figura primâ, habebimus propositum. Quod si fuerit ``ΒΓ`` minor arcuum, erit ``ΓΙ`` minor quam ``ΑΚ``; &, caeteris pari modo peractis, si fiat ``ΕΙ`` ipsi ``ΑΚ`` aequalis, & ducatur arcus ``ΔΕ``; erit angulus ``ΔΕΙ`` aequalis angulo ``ΒΑΚ``. Q. E. F.
+
+Si vero punctum non fuerit in latere trianguli ``ΑΒΓ``, sed intra illud, puta ad ``Δ``: ducatur per ``Γ``, ``Δ`` arcus circuli magni ``ΓΔΕ``; cumque uterque angulus ``ΕΑΓ``, ``ΕΓΑ`` est recto minor, possibile erit ducere ad arcum ``ΑΓ``, de puncto ``Δ`` in arcu ``ΕΓ``, arcum circuli magni, qui contineat cum eo angulum aequalem angulo ``ΒΑΓ``, quemadmodum ostensum est in hujus propositionis praemissis. Sit autem ille arcus ``ΔΚ``: quare angulus ``ΔΚΓ`` aequalis erit angulo ``ΒΑΓ``. Ac si velimus ducere, de puncto ``Δ`` ad arcum ``ΑΓ``, arcum qui contineat cum eo angulum aequalem angulo ``ΒΓΑ``, ducatur arcus ``ΑΔΠ``; &, per jam dicta, possumus ducere per ``Δ``, ad ``ΑΓ`` in triangulo ``ΑΠΓ``, arcum facientem cum ``ΑΓ`` angulum aequalem angulo ``Γ``. Sit ille arcus ``ΔΛ``; quare angulus ``ΔΛΑ`` aequalis erit angulo ``ΒΓΑ``.
+
+Dico quoque, quod, si arcus ``ΑΒ`` trianguli Sphaerici ``ΑΒΓ`` minor fuerit quadrante circuli, arcus per punctum ``Δ`` ductus ad arcum ``ΑΓ``, & cum eo continens angulum aequalem angulo ``ΒΑΓ``, si producatur, occurret arcui ``ΒΓ`` inter ``Β`` & ``Γ``. Ducatur enim per ``Δ`` arcus circuli magni ``ΒΔΖ``; cumque anguli ``Α``, ``Γ`` simul minores sint duobus rectis; erunt arcus ``ΑΒ``, ``ΒΓ`` simul (*per* 10\ :sup:`m` I. *huj.*) minores semicirculo. Quoniam vero arcus ``ΒΖ`` cadit

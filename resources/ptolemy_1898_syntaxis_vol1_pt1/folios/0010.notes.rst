@@ -1,0 +1,6 @@
+Folio 0010 Notes
+================
+
+- **Classification**: bound_with (frontmatter_outer)
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica*, Vol. I, Pars I (ed. J. L. Heiberg, Leipzig: Teubner, 1898).
+- **Editorial Note**: Preliminary title/preface pages of Heiberg (1898) Syntaxis Mathematica Vol. I.1 outside Almagest I.13.

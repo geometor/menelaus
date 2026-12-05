@@ -1,0 +1,13 @@
+Folio 0101 — Philological Notes
+===============================
+
+- **Printed page number:** ``85`` (upper right).
+- **Running header:** ``Sphæricorum Lib. III.`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``monstrato,`` at bottom right (completing ``de-monstrato,``).
+- **Section / boundaries:** Continuation of Halley's italicized addendum to Book III, Prop. I (Menelaus's spherical theorem): concludes the separated-mode proof (ending ``Q. E. D.``), gives Ptolemy's alternative derivation by completing the lune to ``Η`` (``Hoc autem Theorema omisit Menelaus, idemque sine demonstratione proposuit Ptolemaeus...``, ending ``Q. E. D.``), and presents ``Coroll. 1.`` formulating the six-sine product identity ``sin(ΑΔ) × sin(ΓΕ) × sin(ΖΒ) = sin(ΔΒ) × sin(ΑΓ) × sin(ΕΖ)``.
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 13–19), depicting spherical lune ``ΓΕΑΗ`` / ``ΓΖΔΗ`` with intersecting arcs ``ΕΖΒ`` and ``ΑΔΒ`` (note the bottom bar of ``Ε`` in the diagram is lightly inked, resembling ``F``).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``poſter.``, ``eſt``, ``ſinum``, ``Compoſita``, ``ſinus``, ``omiſit``, ``ſine``, ``demonſtratione``, ``propoſuit``, ``quaſi``, ``Propoſitionis``, ``demonſtrabile``, ``occurſum``, ``ſemicirculi``, ``Propoſitionem``, ``compoſita``, ``ſub``, ``ſinubus``, ``ſolidum``, ``ſolido``, ``diverſimodas``, ``poſſe``, ``ſi``, ``mavis``, ``ſic``.
+  - Ligatures (``æ`` -> ``ae``): ``aliæ``, ``duæ``, ``Ptolemæus``, ``primariæ``, ``eædem``, ``rectæ``, ``æquale``, ``cæteris``.
+  - Preserved orthography: ``&``, ablative circumflexes ``Ductâ``, ``rectâ`` (line 1), upright Roman ``Menelaus``, ``Ptolemaeus``, ``Coroll. 1.``, ``Ex. gr.``, ``Q. E. D.``, and multiplication sign ``×``. At lines 32–33, the compositor repeats ``×`` across the line break (``ΑΔ × ΓΕ ×`` / ``× ΖΒ``); rendered once as ``ΑΔ × ΓΕ × ΖΒ``. Note lowercase ``&`` after period in ``ad ΑΔ. & sic de caeteris.`` (lines 40–41).
+- **Cross-folio continuity:** Opens mid-sentence (``ΚΛΜ erit linea recta.``) continuing from folio ``0100`` (p. 84); ends mid-word (``nuper de-``), completed by ``monstrato,`` on folio ``0102`` (p. 86).

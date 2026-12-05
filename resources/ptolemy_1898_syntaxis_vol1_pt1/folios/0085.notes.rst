@@ -1,0 +1,35 @@
+Folio 0085 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 75.
+- **Running header**: ``ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ Α΄.`` (centered) | ``75`` (top right); omitted from ``0085.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20`` printed in the right margin (23 lines total).
+- **Section boundaries**:
+  - Entire page continues the proof of the Spherical Menelaus Theorem (division form, *θεώρημα κατὰ διαίρεσιν*): planar collinearity of ``Θ, Κ, Λ`` via intersection of planes ``ΑΓΔ`` and ``ΒΖΕ`` (lines 1–15), followed by substitution of the three circular chord-ratio lemmas (lines 15–23).
+- **Diagrams**:
+  - ``0085.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0085.g1.svg``): the classical spherical sector figure (*figura secans*) on the left beside lines 4–12 showing great-circle arcs ``ΑΔΒ``, ``ΑΕΓ``, ``ΒΖΕ``, ``ΔΖΓ``, sphere center ``Η``, radii ``ΗΒ``, ``ΗΖ``, ``ΗΕ``, chords ``ΑΔ`` extended to ``Θ`` on ``ΗΒ``, ``ΔΓ`` cut by ``ΗΖ`` at ``Κ``, ``ΑΓ`` cut by ``ΗΕ`` at ``Λ``, and collinear intersection line ``ΘΚΛ``. Placed in ``0085.rst`` at the natural sentence break after ``[p. 69, 21].`` so cross-folio sentence boundaries at both top and bottom remain unbroken for de-pagination. Pre-existing ``0085.json`` graphics array preserved verbatim.
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's internal page-line cross-references ``[p. 69, 21]`` (line 15), ``[p. 70, 17]`` (line 19), and ``[p. 72, 11]`` (line 21), as well as ``ΔΘ`` (line 15) vs. ``ΘΔ`` (line 19).
+  - Rejoined line-end hyphenated word: ``ἐπι-ζευχθεῖσα`` (lines 7–8).
+  - Note on Heiberg's apparatus line reference ``24.``: the printed page has 23 lines of text, so ``24. Ante ΕΑ ras. 1 litt. A.`` refers to ``ΕΑ`` in line 23.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 74 (``0084``): ``... ὁμοίως δὲ`` | ``ἐπιζευχθεῖσαι αἱ ΔΓ καὶ ΑΓ...``
+  - Ends mid-sentence at line 23 (``... τῆς ὑπὸ τὴν διπλῆν τῆς ΓΖ``), continuing directly on p. 76 (``0086``) line 1 (``πρὸς τὴν ὑπὸ τὴν διπλῆν τῆς ΖΔ...``).
+
+Heiberg Critical Apparatus (p. 75)
+----------------------------------
+
+- **1.** ``αἱ] supra scr. C³.`` | ``ΑΓ] corr. ex ΔΓ C³.``
+- **2.** ``τό] τά D.`` | ``σημεῖα D.`` | ``εὐθείας γίνεται D.``
+- **3.** ``διά] comp. B, δι B³.``
+- **7.** ``ἐπιζευχθεῖσα] ante σ ras. 2 litt. A.``
+- **11.** ``ΘΛ] corr. ex ΟΛ D³.``
+- **15.** ``ΓΛ] corr. ex ΓΔ D.``
+- **17.** ``ὑπό] supra scr. D.`` | ``τήν] supra scr. D³.`` | ``ΕΑ] ΕΛ corr. ex ΕΔ B, ΕΑ mg. B³.``
+- **18.** ``ΚΔ] corr. ex ΚΛ B³C³.``
+- **19.** ``ΖΔ] ΔΖ D.`` | ``ΘΔ] AC, corr. ex ΔΘ B², ΔΘ C³D.``
+- **20.** ``ΔΒ — 21. τῆς] om. B, mg. C³, δβ [comp.] mg. B³.`` | ``περιφερείας] om. C³.``
+- **21.** ``τῆς] corr. ex τῇ D³.`` | ``τῆς ΒΑ] mg. C³ alio atramento.``
+- **22.** ``τῆς (pr.)] om. D.`` | ``ὑπό (alt.)] e corr. D³.``
+- **24 [recte 23].** ``Ante ΕΑ ras. 1 litt. A.``

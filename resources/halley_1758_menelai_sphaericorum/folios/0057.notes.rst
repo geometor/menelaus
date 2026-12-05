@@ -1,0 +1,21 @@
+Folio 0057 Notes (p. 41)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``41`` (top right).
+- **Printed page number**: 41.
+- **Quire signature**: ``F`` (centered at bottom).
+- **Catchword**: ``10m hujus)`` (italic, with superscript ``m``, bottom right), completing the split parenthetical ``(*per`` at the end of the last line onto p. 42 (folio 0058).
+- **Proposition / section boundaries**:
+  - Continues Book I, Prop. XXXII (completes the setting-out and gives the first case of the proof, where the perpendicular ``ΕΙ`` meets ``ΑΒ`` between ``Α`` and ``Β``; continues onto folio 0058).
+- **Diagrams**: One geometric diagram set into the right margin beside the upper half of the second paragraph, depicting spherical triangle ``ΑΒΓ``, median ``ΒΔ``, interior point ``Ε``, arcs ``ΑΕ``, ``ΕΓ``, perpendiculars ``ΕΙ`` (onto ``ΑΒ``) and ``ΕΖ`` (onto ``ΒΓ``), point ``Κ`` on ``ΕΙ`` with arc ``ΑΚ``, and arc ``ΕΧ`` (onto ``ΖΓ``). Points labeled ``Β``, ``Ι``, ``Ζ``, ``Κ``, ``Ε``, ``Α``, ``Δ``, ``Χ``, ``Γ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *eſſe*, *exiſtente*, *ſemper*, *demiſſus*, *ſunt*, *ipſi*, *ſimul*, *ſemicirculo*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*).
+  - Grave accent preserved in *à puncto* and circumflex in *rectâ*.
+  - Punctuation preserved verbatim: no comma between ``ΒΙΕ`` and ``ΒΖΕ`` (line 15 of proof); comma after *puncta* in ``inter puncta, Ζ, Γ.``
+  - Heavy ink on uppercase Greek ``Ε`` throughout this page carefully distinguished from ``Β`` (e.g., ``ΒΙΕ ΒΖΕ``, ``ΙΒΕ``, ``ΕΒΖ``, ``ΒΕ``, ``ΕΙ``, ``ΕΖ``, ``ΑΕ``, ``ΓΕ``, ``ΕΧ``).
+  - Superscript ordinals normalized as ``(*per 30*\ :sup:`m` *hujus*)``, ``(*per 19*\ :sup:`m` *hujus*)``, ``(*per 1*\ :sup:`mam` *III. Theod.*)``, ``(*per 13*\ :sup:`m` *hujus*)``, ``(*per 6*\ :sup:`m` *hujus*)``.
+  - The closing italic emphasis on the final token ``(*per*`` is closed for valid RST syntax; the citation continues immediately onto folio 0058 (``10m hujus)``).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0056 (p. 40): ``... extremitates arcus ΑΓ ...``.
+  - Ends mid-parenthetical (``Angulus igitur ΖΧΕ (*per``) with catchword ``10m hujus)`` continuing onto folio 0058 (p. 42).

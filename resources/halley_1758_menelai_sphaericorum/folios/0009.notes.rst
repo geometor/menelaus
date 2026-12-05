@@ -1,0 +1,14 @@
+Folio 0009 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ I ]`` (centered at head above a double horizontal rule; normalized in metadata as ``[i]``).
+- **Running header:** None (opening page of George Costard's *Praefatio*, headed ``BENEVOLO LECTORI.``).
+- **Quire signature / catchword:** Signature ``*`` centered at foot below the footnote; catchword ``ſe`` (``se``) at bottom right.
+- **Section / boundaries:** Opening page of George Costard's *Praefatio* (*Benevolo Lectori*), surveying the early 18th-century Oxford editions of Greek mathematicians (Gregory's Euclid 1703, Halley's Apollonius *De Sectione Rationis & Spatii* 1706, Hunt's Theodosius 1707, Halley's Apollonius *Conica* with Pappus, Eutocius, and Serenus 1710) and introducing Halley's long-delayed printing of Menelaus.
+- **Footnotes / citations:** One footnote keyed by ``*`` before ``Anno proxime sequenti``: ``* A. D. 1707.``
+- **Diagrams / non-text elements:** Double horizontal rule below page number ``[ I ]``; large two-line drop cap ``E`` opening ``EUCLIDEM``. Handwritten library accession annotations in the upper-left and left margins (``Hist. of Sci. / Stechert / 6-21-38 / 36671`` and vertical ``10-31-39 H.C.M.``), omitted from transcription.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``Doctiſſimo``, ``Aſtronomiæ``, ``Profeſſore``, ``ſequebantur``, ``conjunctiſſimus``, ``Theodoſii``, ``Joſ.``, ``Balliolenſis``, ``Magiſter``, ``Digniſſimus``, ``Oxonienſis``, ``Aſcalonitæ``, ``Serenus``, ``Antiſſenſis``, ``ſummus``, ``ſupra``, ``Conſilio``, ``ſuſcepit``, ``ipſe``, ``ſatis``, ``Ejuſdem``, ``noſtrum``, ``Reſpublica``, ``ipſo``, ``expreſſum``, ``prodiif-``.
+  - Ligatures (``æ`` -> ``ae``): ``Aſtronomiæ``, ``Pergæi``, ``Sphærica``, ``Pergæus``, ``Aſcalonitæ``, ``præfandum``.
+  - Preserved orthography: ``à``, ``&``, ``Commentarijs`` (distinct ``ij`` with descending ``j``, contrasted with ``Studiis``), ``A.D. 1703.``, ``A.D. 1706,``, ``A.D. 1710``.
+- **Cross-folio continuity:** Final word ``prodiis-`` breaks across the page boundary; completed by ``se`` on folio ``0010`` (``prodiisse``).

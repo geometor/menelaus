@@ -1,0 +1,17 @@
+Folio 0019 — Philological Notes
+===============================
+
+- **Printed page number:** ``3`` (top right).
+- **Running header:** ``Sphæricorum Lib. I.`` (``Sphæricorum`` in italics, ``Lib. I.`` in roman).
+- **Quire signature / catchword:** Signature ``A 2`` at bottom center; catchword ``ſuper`` (``super``) at bottom right.
+- **Section / boundaries:**
+  - Concludes **Prop. I** (pp. 2–3), ending with ``Quod erat probandum.``
+  - Full text of **Coroll.** to Prop. I.
+  - Opens **PROP. II. THEOR.** (enunciation, ekthesis, and beginning of proof; concludes on folio ``0020``, p. 4).
+- **Diagrams / non-text elements:** None on this page (the diagram for Prop. I appears on folio ``0018``, and the diagram for Prop. II appears on folio ``0020``).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſectione``, ``ſubtendit``, ``ſub``, ``ipſis``, ``ſuperficie``, ``ſphæræ``, ``ſunt``, ``manifeſtum``, ``ſi``, ``conſtituantur``, ``ſphæra``, ``deſcripti``, ``iiſdem``, ``ſubtendantur``, ``ſphæricum``, ``eſſe``, ``deſcribatur``, ``Deſcriptus``, ``tranſit``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualem``, ``duæ``, ``æqualis``, ``ſphæræ``, ``æquales``, ``Sphærica``, ``æqualia``, ``ſphæricum``, ``æquicrure``, ``æquale``.
+  - Printer's typo preserved verbatim: ``Sphaerica`` (printed ``Sphærica`` for *Sphaerico*) in the enunciation of Prop. II.
+  - Preserved orthography: ``è contra`` (with grave accent), uppercase Greek point letters wrapped in double backticks (``ΓΔ``, ``ΔΕ``, ``ΓΕ``, ``ΑΒ``, ``ΒΖ``, ``ΑΖ``, ``ΑΒΖ``, ``ΓΔΕ``, ``ΑΒΓ``, ``ΒΓ``, ``ΑΓ``, ``ΒΑΓ``, ``ΑΓΒ``, ``Α``, ``Γ``, ``ΓΑ``, ``ΑΕ``, ``ΑΒΔ``, ``ΓΒΕ``, ``ΓΒ``, ``ΒΔ``, ``ΒΕ``). Note that Halley's Greek ``Ε`` fount has heavy right-hand serifs that slightly resemble ``Β`` at small scale; verified against geometric context throughout.
+- **Cross-folio continuity:** Opens mid-word with ``muni`` completing ``com-`` (``communi``) from folio ``0018`` (p. 2). Ends mid-sentence with ``erit rectus``, continued by ``super`` on folio ``0020`` (p. 4).

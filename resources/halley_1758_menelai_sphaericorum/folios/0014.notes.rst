@@ -1,0 +1,18 @@
+Folio 0014 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ VI ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[vi]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``exem-`` at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: Maimonides quotation on Jābir ibn Aflaḥ, survey of Latin and Arabic MSS of Menelaus (including Thābit ibn Qurra's Arabic version, Edward Bernard's edition project, and Bodleian MSS *Archiv. Seld. A. N° 5 & 6* containing Menelaus and the Arabic *Medii* / *Mutawassiṭāt*), and transition to Francesco Maurolico's Renaissance Latin edition.
+- **Footnotes / citations:** Four numbered footnotes (20–23):
+  20. ``Weidler, ut sup. p. 186.``
+  21. ``Vid. pag. 15. 23. 38 &c. huj.`` (cross-references to Halley's notes in this edition).
+  22. ``Fabrit. Bib. Graec. Vol. 2. pag. 574.`` (Johann Albert Fabricius, *Bibliotheca Graeca*; printed ``Fabrit.`` verbatim).
+  23. ``Almagest. Nov. Praef. p. 34.`` (Riccioli).
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``Andeloſenos``, ``præſtantiſſimos``, ``eſſe``, ``ſupra``, ``ſecundum``, ``demonſtraſſe``, ``conſcripſit``, ``Hiſpalenſis``, ``interceſſit``, ``Iſhmaelita``, ``ſtatuamus``, ``Verſiones``, ``conſervatam``, ``inſuper``, ``vidiſſe``, ``uſurpaſſe``, ``ſuſcipiendam``, ``noſter``, ``propoſuit``, ``ſunt``, ``concluſum``, ``noſtrum``, ``Diſcipulis``, ``fuiſſe``, ``renaſcentes``, ``Meſſanenſis``, ``clariſſimum``, ``ſup.``, ``Almageſt.``).
+  - Ligatures (``æ`` -> ``ae``): ``præſtantiſſimos``, ``Ptolemæi``, ``Judæum``, ``Præter``, ``prædictam``, ``Siciliæ``, ``Græc.``, ``Præf.``.
+  - Typography: Hanging line-initial ``“`` marks on lines 1–7 collapsed to standard opening and closing quotes; ``N°`` transcribed as ``N\ :sup:`o```. Preserved ``Ebn Aphlah`` (with final ``h``, vs. ``Ebn Aphla`` on folio ``0013``).
+- **Cross-folio continuity:** Opens with the Maimonides quotation matching catchword ``“ Andelo-`` from folio ``0013``. Ends mid-sentence with ``Sed``, completed by ``exemplari...`` on folio ``0015`` (matching catchword ``exem-``).

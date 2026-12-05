@@ -1,0 +1,2485 @@
+{
+  "edition": "bjornbo_1902_studien_menelaos",
+  "title": "Studien über Menelaos' Sphärik (Abhandlungen XIV. Heft, 1902)",
+  "author": "Axel Anthon Björnbo",
+  "publisher": "B. G. Teubner, Leipzig",
+  "year": 1902,
+  "language": "de",
+  "role": "secondary_reference_apparatus",
+  "total_scans": 353,
+  "folios": {
+    "0001": {
+      "page": "",
+      "kind": "archive_boilerplate",
+      "section": "archive",
+      "language": "de",
+      "unit": ""
+    },
+    "0002": {
+      "page": "",
+      "kind": "archive_boilerplate",
+      "section": "archive",
+      "language": "de",
+      "unit": ""
+    },
+    "0003": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0004": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0005": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0006": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0007": {
+      "page": "",
+      "kind": "bound_with",
+      "section": "title_frontmatter",
+      "language": "de",
+      "unit": ""
+    },
+    "0008": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0009": {
+      "page": "",
+      "kind": "bound_with",
+      "section": "title_frontmatter",
+      "language": "de",
+      "unit": ""
+    },
+    "0010": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0011": {
+      "page": "[1]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0012": {
+      "page": "[2]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0013": {
+      "page": "[3]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0014": {
+      "page": "[4]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0015": {
+      "page": "[5]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0016": {
+      "page": "[6]",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0017": {
+      "page": "1",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0018": {
+      "page": "2",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0019": {
+      "page": "3",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0020": {
+      "page": "4",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0021": {
+      "page": "5",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0022": {
+      "page": "6",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0023": {
+      "page": "7",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0024": {
+      "page": "8",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0025": {
+      "page": "9",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0026": {
+      "page": "10",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0027": {
+      "page": "11",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0028": {
+      "page": "12",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0029": {
+      "page": "13",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0030": {
+      "page": "14",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0031": {
+      "page": "15",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0032": {
+      "page": "16",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0033": {
+      "page": "17",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0034": {
+      "page": "18",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0035": {
+      "page": "19",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0036": {
+      "page": "20",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0037": {
+      "page": "21",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0038": {
+      "page": "22",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0039": {
+      "page": "23",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0040": {
+      "page": "24",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0041": {
+      "page": "25",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0042": {
+      "page": "26",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0043": {
+      "page": "27",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0044": {
+      "page": "28",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0045": {
+      "page": "29",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0046": {
+      "page": "30",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0047": {
+      "page": "31",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0048": {
+      "page": "32",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0049": {
+      "page": "33",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0050": {
+      "page": "34",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0051": {
+      "page": "35",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0052": {
+      "page": "36",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0053": {
+      "page": "37",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0054": {
+      "page": "38",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0055": {
+      "page": "39",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0056": {
+      "page": "40",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0057": {
+      "page": "41",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0058": {
+      "page": "42",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0059": {
+      "page": "43",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0060": {
+      "page": "44",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0061": {
+      "page": "45",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0062": {
+      "page": "46",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0063": {
+      "page": "47",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0064": {
+      "page": "48",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0065": {
+      "page": "49",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0066": {
+      "page": "50",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0067": {
+      "page": "51",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0068": {
+      "page": "52",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0069": {
+      "page": "53",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0070": {
+      "page": "54",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0071": {
+      "page": "55",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0072": {
+      "page": "56",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0073": {
+      "page": "57",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0074": {
+      "page": "58",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0075": {
+      "page": "59",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0076": {
+      "page": "60",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0077": {
+      "page": "61",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0078": {
+      "page": "62",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0079": {
+      "page": "63",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0080": {
+      "page": "64",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0081": {
+      "page": "65",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0082": {
+      "page": "66",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0083": {
+      "page": "67",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0084": {
+      "page": "68",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0085": {
+      "page": "69",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0086": {
+      "page": "70",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0087": {
+      "page": "71",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0088": {
+      "page": "72",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0089": {
+      "page": "73",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0090": {
+      "page": "74",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0091": {
+      "page": "75",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0092": {
+      "page": "76",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0093": {
+      "page": "77",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0094": {
+      "page": "78",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0095": {
+      "page": "79",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0096": {
+      "page": "80",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0097": {
+      "page": "81",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0098": {
+      "page": "82",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0099": {
+      "page": "83",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0100": {
+      "page": "84",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0101": {
+      "page": "85",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0102": {
+      "page": "86",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0103": {
+      "page": "87",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0104": {
+      "page": "88",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0105": {
+      "page": "89",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0106": {
+      "page": "90",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0107": {
+      "page": "91",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0108": {
+      "page": "92",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0109": {
+      "page": "93",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0110": {
+      "page": "94",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0111": {
+      "page": "95",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0112": {
+      "page": "96",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0113": {
+      "page": "97",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0114": {
+      "page": "98",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0115": {
+      "page": "99",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0116": {
+      "page": "100",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0117": {
+      "page": "101",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0118": {
+      "page": "102",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0119": {
+      "page": "103",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0120": {
+      "page": "104",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0121": {
+      "page": "105",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0122": {
+      "page": "106",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0123": {
+      "page": "107",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0124": {
+      "page": "108",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0125": {
+      "page": "109",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0126": {
+      "page": "110",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0127": {
+      "page": "111",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0128": {
+      "page": "112",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0129": {
+      "page": "113",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0130": {
+      "page": "114",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0131": {
+      "page": "115",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0132": {
+      "page": "116",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0133": {
+      "page": "117",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0134": {
+      "page": "118",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0135": {
+      "page": "119",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0136": {
+      "page": "120",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0137": {
+      "page": "121",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0138": {
+      "page": "122",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0139": {
+      "page": "123",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0140": {
+      "page": "124",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0141": {
+      "page": "125",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0142": {
+      "page": "126",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0143": {
+      "page": "127",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0144": {
+      "page": "128",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0145": {
+      "page": "129",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0146": {
+      "page": "130",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0147": {
+      "page": "131",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0148": {
+      "page": "132",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0149": {
+      "page": "133",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0150": {
+      "page": "134",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0151": {
+      "page": "135",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0152": {
+      "page": "136",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0153": {
+      "page": "137",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0154": {
+      "page": "138",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0155": {
+      "page": "139",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0156": {
+      "page": "140",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0157": {
+      "page": "141",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0158": {
+      "page": "142",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0159": {
+      "page": "143",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0160": {
+      "page": "144",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0161": {
+      "page": "145",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0162": {
+      "page": "146",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0163": {
+      "page": "147",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0164": {
+      "page": "148",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0165": {
+      "page": "149",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0166": {
+      "page": "150",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0167": {
+      "page": "151",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0168": {
+      "page": "152",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0169": {
+      "page": "153",
+      "kind": "bound_with",
+      "section": "bjornbo_studien",
+      "language": "de",
+      "unit": ""
+    },
+    "0170": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0171": {
+      "page": "155",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0172": {
+      "page": "156",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0173": {
+      "page": "157",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0174": {
+      "page": "158",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0175": {
+      "page": "159",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0176": {
+      "page": "160",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0177": {
+      "page": "161",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0178": {
+      "page": "162",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0179": {
+      "page": "163",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0180": {
+      "page": "164",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0181": {
+      "page": "165",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0182": {
+      "page": "166",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0183": {
+      "page": "167",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0184": {
+      "page": "168",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0185": {
+      "page": "169",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0186": {
+      "page": "170",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0187": {
+      "page": "171",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0188": {
+      "page": "172",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0189": {
+      "page": "173",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0190": {
+      "page": "174",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0191": {
+      "page": "175",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0192": {
+      "page": "176",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0193": {
+      "page": "177",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0194": {
+      "page": "178",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0195": {
+      "page": "179",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0196": {
+      "page": "180",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0197": {
+      "page": "181",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0198": {
+      "page": "182",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0199": {
+      "page": "183",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0200": {
+      "page": "184",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0201": {
+      "page": "185",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0202": {
+      "page": "186",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0203": {
+      "page": "187",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0204": {
+      "page": "188",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0205": {
+      "page": "189",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0206": {
+      "page": "190",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0207": {
+      "page": "191",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0208": {
+      "page": "192",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0209": {
+      "page": "193",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0210": {
+      "page": "194",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0211": {
+      "page": "195",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0212": {
+      "page": "196",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0213": {
+      "page": "197",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0214": {
+      "page": "198",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0215": {
+      "page": "199",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0216": {
+      "page": "200",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0217": {
+      "page": "201",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0218": {
+      "page": "202",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0219": {
+      "page": "203",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0220": {
+      "page": "204",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0221": {
+      "page": "205",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0222": {
+      "page": "206",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0223": {
+      "page": "207",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0224": {
+      "page": "208",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0225": {
+      "page": "209",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0226": {
+      "page": "210",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0227": {
+      "page": "211",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0228": {
+      "page": "212",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0229": {
+      "page": "213",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0230": {
+      "page": "214",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0231": {
+      "page": "215",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0232": {
+      "page": "216",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0233": {
+      "page": "217",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0234": {
+      "page": "218",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0235": {
+      "page": "219",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0236": {
+      "page": "220",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0237": {
+      "page": "221",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0238": {
+      "page": "222",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0239": {
+      "page": "223",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0240": {
+      "page": "224",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0241": {
+      "page": "225",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0242": {
+      "page": "226",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0243": {
+      "page": "227",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0244": {
+      "page": "228",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0245": {
+      "page": "229",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0246": {
+      "page": "230",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0247": {
+      "page": "231",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0248": {
+      "page": "232",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0249": {
+      "page": "233",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0250": {
+      "page": "234",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0251": {
+      "page": "235",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0252": {
+      "page": "236",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0253": {
+      "page": "237",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0254": {
+      "page": "238",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0255": {
+      "page": "239",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0256": {
+      "page": "240",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0257": {
+      "page": "241",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0258": {
+      "page": "242",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0259": {
+      "page": "243",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0260": {
+      "page": "244",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0261": {
+      "page": "245",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0262": {
+      "page": "246",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0263": {
+      "page": "247",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0264": {
+      "page": "248",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0265": {
+      "page": "249",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0266": {
+      "page": "250",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0267": {
+      "page": "251",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0268": {
+      "page": "252",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0269": {
+      "page": "253",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0270": {
+      "page": "254",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0271": {
+      "page": "255",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0272": {
+      "page": "256",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0273": {
+      "page": "257",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0274": {
+      "page": "258",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0275": {
+      "page": "259",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0276": {
+      "page": "260",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0277": {
+      "page": "261",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0278": {
+      "page": "262",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0279": {
+      "page": "263",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0280": {
+      "page": "264",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0281": {
+      "page": "265",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0282": {
+      "page": "266",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0283": {
+      "page": "267",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0284": {
+      "page": "268",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0285": {
+      "page": "269",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0286": {
+      "page": "270",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0287": {
+      "page": "271",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0288": {
+      "page": "272",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0289": {
+      "page": "273",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0290": {
+      "page": "274",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0291": {
+      "page": "275",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0292": {
+      "page": "276",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0293": {
+      "page": "277",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0294": {
+      "page": "278",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0295": {
+      "page": "279",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0296": {
+      "page": "280",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0297": {
+      "page": "281",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0298": {
+      "page": "282",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0299": {
+      "page": "283",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0300": {
+      "page": "284",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0301": {
+      "page": "285",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0302": {
+      "page": "286",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0303": {
+      "page": "287",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0304": {
+      "page": "288",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0305": {
+      "page": "289",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0306": {
+      "page": "290",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0307": {
+      "page": "291",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0308": {
+      "page": "292",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0309": {
+      "page": "293",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0310": {
+      "page": "294",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0311": {
+      "page": "295",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0312": {
+      "page": "296",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0313": {
+      "page": "297",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0314": {
+      "page": "298",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0315": {
+      "page": "299",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0316": {
+      "page": "300",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0317": {
+      "page": "301",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0318": {
+      "page": "302",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0319": {
+      "page": "303",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0320": {
+      "page": "304",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0321": {
+      "page": "305",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0322": {
+      "page": "306",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0323": {
+      "page": "307",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0324": {
+      "page": "308",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0325": {
+      "page": "309",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0326": {
+      "page": "310",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0327": {
+      "page": "311",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0328": {
+      "page": "312",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0329": {
+      "page": "313",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0330": {
+      "page": "314",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0331": {
+      "page": "315",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0332": {
+      "page": "316",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0333": {
+      "page": "317",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0334": {
+      "page": "318",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0335": {
+      "page": "319",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0336": {
+      "page": "320",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0337": {
+      "page": "321",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0338": {
+      "page": "322",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0339": {
+      "page": "323",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0340": {
+      "page": "324",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0341": {
+      "page": "325",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0342": {
+      "page": "326",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0343": {
+      "page": "327",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0344": {
+      "page": "328",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0345": {
+      "page": "329",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0346": {
+      "page": "330",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0347": {
+      "page": "331",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0348": {
+      "page": "332",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0349": {
+      "page": "333",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0350": {
+      "page": "334",
+      "kind": "bound_with",
+      "section": "heft_xiv_companions",
+      "language": "de",
+      "unit": ""
+    },
+    "0351": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0352": {
+      "page": "",
+      "kind": "blank",
+      "section": "blank",
+      "language": "de",
+      "unit": ""
+    },
+    "0353": {
+      "page": "",
+      "kind": "archive_boilerplate",
+      "section": "archive",
+      "language": "de",
+      "unit": ""
+    }
+  },
+  "units": [],
+  "collections": []
+}

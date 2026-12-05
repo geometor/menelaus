@@ -1,0 +1,13 @@
+Folio 0088 — Philological Notes
+===============================
+
+- **Printed page number:** ``72`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``juxta`` at bottom right.
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.``, concluding the construction of the critical point ``Β`` and extending Menelaus Book II, Props. V–VI across the full semicircle ``ΓΒΛ`` using kinematic reasoning (*velocitas puncti Β*).
+- **Diagrams / non-text elements:** One full-width centered geometric diagram placed between lines 16 and 17 (between ``major`` and ``recto``), depicting the spherical lune ``ΛΚΘΙΒΙΘΚΓ`` / ``ΛΖΕΔΑΔΕΖΓ`` with arc ``ΑΒ`` at the critical limit and three symmetrical pairs of arcs ``ΔΙ, ΕΘ, ΖΚ`` on both sides of ``ΑΒ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſimilem``, ``eſſe``, ``eſt``, ``ſubtendit``, ``diviſus``, ``ſit``, ``Dioriſmo``, ``pleniuſque``, ``exſequi``, ``productiſque``, ``occurſum``, ``ſemicirculo``, ``præſcriptum``, ``ſitus``, ``ſi``, ``ipſius``, ``baſi``, ``manifeſtum``, ``caſu``, ``tametſi``, ``uſque``, ``deſcripti``, ``decreſcunt``, ``verſus``, ``creſcunt``, ``transfertur``, ``reſpectu``, ``baſim``, ``ipſo``, ``ſumptorum``, ``interſectionibus``, ``præmiſſis``, ``ſpatia``, ``deſcripta``.
+  - Ligatures (``æ`` -> ``ae``): ``præcedente``, ``æqualem``, ``Sphæræ``, ``præſcriptum``, ``præcedentis``, ``æquales``, ``æquabili``, ``præmiſſis``, ``inæqualia``.
+  - Preserved orthography: ``à``, upright Roman ``Prop. Vta`` inside italic Scholion prose; compositor's slip ``ΓΒΔ`` printed at line 31 (echoing the lune lettering of pp. 69–71 rather than ``ΓΒΛ`` used elsewhere on p. 72).
+- **Cross-folio continuity:** Opens mid-sentence (``arcum ΜΛ similem esse...``) continuing ``dico`` from folio ``0087`` (p. 71); ends mid-sentence (``eoque motu gradatim aucto,``), continued by ``juxta`` on folio ``0089`` (p. 73).

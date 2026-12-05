@@ -3,6 +3,7 @@
 :canonical_id: I.11
 :breadcrumb_title: Proposition I.11 (Latin)
 :folio: halley_1758_menelai_sphaericorum:0027
+:folios: halley_1758_menelai_sphaericorum:0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-11-la:
@@ -12,14 +13,8 @@ Prop. XI. Theor. — De Excessu Trium Angulorum (*Halley 1758, p. 11*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. XI (Halley 1758, p. 11)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0027
-   :page: 11
-
 .. picture:: 0027.g1.svg
    :alt: Calibrated vector diagram for folio 0027.g1
-
-.. picture:: 0027.g1.png
-   :alt: Archival scan of folio 0027.g1
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 11*)
 

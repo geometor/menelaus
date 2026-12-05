@@ -3,7 +3,9 @@
 :canonical_id: III.9
 :breadcrumb_title: Proposition III.9
 :folio: halley_1758_menelai_sphaericorum:0111
+:folios: halley_1758_menelai_sphaericorum:0111
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Concurrency of the three interior angle bisectors of a spherical triangle at the spherical incenter, proved via the Menelaus transversal theorem.
 
 .. _liber-iii-prop-09:
 .. _sphaerica-iii-9:
@@ -13,14 +15,8 @@ Proposition III.9 — Concurrency of Spherical Angle Bisectors
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. IX. Theor. (Halley 1758, p. 95)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0111
-   :page: 95
-
 .. picture:: 0111.g1.svg
    :alt: Calibrated vector diagram for folio 0111.g1
-
-.. picture:: 0111.g1.png
-   :alt: Archival scan of folio 0111.g1
 
 Proposition III.9 — Theorem & Corollary: Spherical Incenter (p. 95)
 -------------------------------------------------------------------
@@ -53,10 +49,3 @@ Permuting (*permutando*):
 By the **converse of Proposition III.6**, arc :math:`\mathrm{B\Delta E}` bisects angle :math:`\angle \mathrm{AB\Gamma}`!
 
 *Therefore all three spherical angle bisectors concur at the incenter* :math:`\mathrm{\Delta}`, *and a small circle can be inscribed tangent to all three sides of every spherical triangle.* *Q.E.D.*
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

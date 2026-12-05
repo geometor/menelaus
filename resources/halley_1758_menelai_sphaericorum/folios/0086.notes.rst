@@ -1,0 +1,13 @@
+Folio 0086 — Philological Notes
+===============================
+
+- **Printed page number:** ``70`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``erit`` at bottom right.
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.`` analyzing the instantaneous ratio ``ΑΗ : ΘΒ`` of corresponding infinitesimal arcs as ``ΑΒ`` moves continuously from ``Γ`` to ``Δ``, showing where the maximum ratio occurs.
+- **Diagrams / non-text elements:** One full-width centered geometric diagram placed between lines 15 and 16 (repeating the exact diagram from folio ``0085``, p. 69, with lune ``ΔΕΒΘΓ`` / ``ΔΖΑΗΓ``, ``ΕΖ``, ``ΑΒ``, ``ΘΗ``, ``Μ``, ``ΒΛ``, ``ΑΚ``).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſicut``, ``ſinus``, ``ſinum``, ``eſt``, ``ſemicirculos``, ``ſi``, ``ſemper``, ``ipſius``, ``manifeſtum``, ``uſque``, ``eouſque``, ``caſu``, ``ſimul``, ``obtuſus``, ``priuſquam``, ``obtuſi``, ``iſti``, ``ſe``.
+  - Ligatures (``æ`` -> ``ae``): ``æquabili``.
+  - Preserved orthography: ``&``, ablative circumflex ``eâ`` (line 4), diaeresis ``coëuntibus`` (line 17).
+- **Cross-folio continuity:** Opens mid-sentence (``ad ΘΒ erit sicut...``) continuing from folio ``0085`` (p. 69); ends mid-sentence (``si anguli Α, Γ simul minores fuerint recto,``), continued by ``erit`` on folio ``0087`` (p. 71).

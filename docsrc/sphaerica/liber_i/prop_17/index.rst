@@ -3,7 +3,9 @@
 :canonical_id: I.17
 :breadcrumb_title: Proposition I.17
 :folio: halley_1758_menelai_sphaericorum:0034
+:folios: halley_1758_menelai_sphaericorum:0034, halley_1758_menelai_sphaericorum:0035
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Angle-Angle-Angle (AAA) spherical congruence: on a positively curved sphere, equiangular triangles are strictly congruent with no non-trivial scale similarity.
 
 .. _liber-i-prop-17:
 .. _sphaerica-i-17:
@@ -12,9 +14,6 @@ Proposition I.17 — Theorem: AAA Spherical Congruence
 ====================================================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. XVII (Halley 1758, pp. 18–19)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0034
-   :page: 18
 
 .. admonition:: Enunciation (*Halley 1758, p. 18*)
 
@@ -34,13 +33,3 @@ Produce arc :math:`\mathrm{AB}` past :math:`\mathrm{B}` to :math:`\mathrm{I}`, a
 
 .. picture:: 0035.g1.svg
    :alt: Calibrated vector diagram for folio 0035.g1
-
-.. picture:: 0035.g1.png
-   :alt: Archival scan of folio 0035.g1
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

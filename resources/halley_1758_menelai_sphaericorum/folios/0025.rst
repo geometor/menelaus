@@ -1,0 +1,32 @@
+:folio: 0025
+:page: 9
+:book: I
+:section: Prop. VIII / Prop. IX / Prop. X
+:title: Halley 1758 p. 9 — Liber I Prop. VIII / Prop. IX / Prop. X
+:language: la
+:unit: sphaerica/liber_i/prop_08
+:kind: body
+:status: verified
+
+utroque segmento arcus aequales minores eorundem dimidiis, nempe arcus ``ΓΗ``, ``ΖΘ``; ob angulum autem ``Β`` majorem angulo ``Ε``, arcus ``ΔΘ`` minor est arcu ``ΑΗ``: erit igitur (*per 1mam III. Theod.*) recta jungens puncta ``Ζ``, ``Δ`` minor junctâ ``ΑΓ``, adeoque arcus ``ΑΓ`` major arcu ``ΔΖ``.
+
+Quod si fuerit arcus ``ΑΓ`` major arcu ``ΔΖ``, pari argumento probabitur quod recta jungens ``Ζ``, ``Δ`` minor est jungente puncta ``Α``, ``Γ``; unde & arcus ``ΘΔ`` minor erit arcu ``ΑΗ``, ac proinde angulus ``Β`` major angulo ``Ε``. **Q. E. D.**
+
+.. unit-break:: sphaerica/liber_i/prop_09
+
+.. picture:: 0025.g1.svg
+   :alt: Calibrated vector diagram for folio 0025.g1
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 9*)
+
+   *In omni triangulo Sphaerico major arcus majorem angulum subtendit.*
+
+Sit ``ΑΒΓ`` triangulum Sphaericum, sitque arcus ``ΒΓ`` major arcu ``ΒΑ``: dico quod angulus ``Α`` major est angulo ``Γ``.
+
+In arcu ``ΒΓ`` fiat ``ΓΔ`` aequalis arcui ``ΑΒ``, & per puncta ``Α``, ``Δ`` ducatur arcus circuli magni ``ΑΔ``. Quoniam igitur duo arcus ``ΑΒ``, ``ΒΔ`` simul sumpti (*per 5tam huj.*) sunt majores arcu ``ΑΔ``, & arcus ``ΑΒ`` aequalis est arcui ``ΔΓ``; erit arcus ``ΒΔΓ`` major arcu ``ΑΔ``. Est autem arcus ``ΔΓ`` aequalis ipsi ``ΑΒ``, & ``ΑΓ`` communis; proinde duo arcus ``ΔΓ``, ``ΓΑ`` aequales sunt duobus ``ΒΑ``, ``ΑΓ``, unusquisque relativo suo. Basis autem ``ΒΔΓ`` major est basi ``ΑΔ``: quare (*per praeced.*) angulus ``ΒΑΓ`` major est angulo ``ΑΓΒ``. **Q. E. D.**
+
+.. unit-break:: sphaerica/liber_i/prop_10
+
+.. admonition:: Enuntiatio (*Halley 1758, pp. 9–10*)
+
+   *In omni triangulo Sphaerico, si duo latera simul sumpta aequalia fuerint semicirculo; producto reliquo latere, angulus exterior aequalis erit interiori & opposito super latus productum. Si vero duo latera simul minora sint semicirculo, tum angulus exterior major erit interiore & opposito super latus productum. Quod si*

@@ -1,0 +1,17 @@
+Folio 0007 — Philological Notes
+===============================
+
+- **Printed page number:** Unnumbered title page (designated ``[title]``).
+- **Running header:** None.
+- **Quire signature / catchword:** None.
+- **Section / boundaries:** Full title page of Edmund Halley's posthumous Oxford edition (*Oxonii, Sumptibus Academicis, M DCC LVIII*) with George Costard's preface. Verso (folio ``0008``) is blank.
+- **Diagrams / non-text elements:** No geometric diagrams or printer's vignette. Manuscript provenance inscription in cursive ink at upper right: *"Thomas Taylor"* with faint marginal annotation (*"Alexandrin..."* / illegible flourish) and a faint perforated library stamp (*"UM"*) above *OXONII*.
+- **Orthographic normalizations:**
+  - ``SPHÆRICORUM`` -> ``SPHAERICORUM``
+  - ``Hebræis`` -> ``Hebraeis``
+  - ``Geometriæ`` -> ``Geometriae``
+  - ``Profeſſor`` -> ``Professor``
+  - ``Oxonienſis`` -> ``Oxoniensis``
+  - ``Præfationem`` -> ``Praefationem``
+- **Typography:** ``MENELAI`` and ``OXONII,`` are set in spaced italic capitals; ``HALLEIUS`` in capital + small capitals; ``Hebraeis``, ``Arabicis``, and ``Oxoniensis`` in italics.
+- **Cross-folio continuity:** Standalone title leaf; Costard's *Praefatio* begins on folio ``0009`` (p. ``[i]``).

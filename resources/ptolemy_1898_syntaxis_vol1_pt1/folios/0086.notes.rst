@@ -1,0 +1,32 @@
+Folio 0086 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 76.
+- **Running header**: ``76`` (top left) | ``ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ`` (centered); omitted from ``0086.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20`` printed in the left margin (24 lines total).
+- **Section boundaries**:
+  - Lines 1–9 conclude Book I, Chapter 13 (completing the division form of the Spherical Menelaus Theorem in lines 1–2, then stating the composition form by analogy with the plane figure in lines 3–9, ending ``ἅπερ προέκειτο δεῖξαι.``).
+  - ``.. unit-break:: ptolemy_i_14`` inserted directly before line 10, where Chapter 14 begins: ``ιδ΄. Περὶ τῶν μεταξὺ τοῦ ἰσημερινοῦ καὶ τοῦ λοξοῦ κύκλου περιφερειῶν.``
+- **Diagrams**:
+  - One diagram appears on the right beside lines 15–22 belonging to Chapter 14: meridian circle ``ΑΒΓΔ`` through both poles of the equator and ecliptic, with equator semicircle ``ΑΕΓ``, ecliptic semicircle ``ΒΕΔ`` intersecting at vernal equinox ``Ε``, pole ``Ζ``, and meridian arc ``ΖΗΘ``. No calibrated SVG crop has been extracted for this Chapter 14 figure (``graphics: []`` in ``0086.json``).
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's internal cross-reference ``[p. 68, 23]`` (line 4) and iota subscript in ``ζῳδίων`` (lines 17, 21).
+  - Rejoined line-end hyphenated words: ``ποιησό-μεθα`` (lines 12–13), ``ἀπό-δειξιν`` (lines 13–14).
+- **Cross-folio continuity**:
+  - Opens mid-sentence from p. 75 (``0085``): ``... τῆς ὑπὸ τὴν διπλῆν τῆς ΓΖ`` | ``πρὸς τὴν ὑπὸ τὴν διπλῆν τῆς ΖΔ...``
+  - Ends mid-sentence at line 24 (``... εἰλήφθω δὲ ἐπὶ τῆς ΑΒΓ περιφερείας``), continuing onto p. 77 (``0087``).
+
+Heiberg Critical Apparatus (p. 76)
+----------------------------------
+
+- **2.** ``τῆς ΔΒ — διπλῆν] supra scr. D³.`` | ``τὴν ὑπό] postea ins. A¹.``
+- **3.** ``δή] δέ D.`` | ``καὶ ὥσ-] in ras. A.``
+- **4.** ``ὅτι] corr. ex διότι D³.``
+- **7.** ``διπλῆν (alt.)] -ι- corr. ex η A.``
+- **8.** ``ΔΖ] ΖΔ D.``
+- **9.** ``προέκειτο] corr. ex πρόκειται τό D³.``
+- **10.** ``ιδ΄] C, δῑ B, om. AD.`` | ``περί — 11. περιφερειῶν] mg. D³.`` | ``τοῦ (pr.)] τοῦ τε D³.``
+- **12.** ``δή] om. D.``
+- **13.** ``τήν] om. D.``
+- **23.** ``τό] καὶ τό D.`` | ``εἶναι τροπικόν D.``

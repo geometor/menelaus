@@ -1,0 +1,21 @@
+:folio: 0015
+:page: [vii]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [vii])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+exemplari Graeco, Latino, an Arabico usus sit, non constat. Posterius magis credo. Is enim Cosmographiam edidit A.D. 1543 in cujus Praefatione ad Petrum Bembum Cardinalem scripta, "inter Opera quorum Editionem [24]_ moliebatur, videre est *Menelai* Sphaerica cum *Tebitii* nostrisque (inquit) Additionibus, unde tota sphaeralium Triangulorum Scientia scaturit." Sed is *Tebitius* idem videtur cum Thabete Ebn Korra supra laudato, & in Sicilia olim viguisse Linguam Arabicam, notius est quam ut Testes advocemus.
+
+*Menelaum* postea, simul cum *Theodosii Sphaericis* conjunctum, A.D. 1558 *Messanae* Typis vulgavit Maurolycus. [25]_
+
+Quin *Menelaum*, quem & *Mileum* vocat, iterum A.D. 1644 edidit *Mersennus* in Synopsi sua Mathematica. Quid vero sibi velint quae Praefatione sequuntur, [26]_ non bene assequor. "Hos enim, inquit, *Menelai* Libellos, cum ego in antiquis ex Membrana Codicibus invenissem, conatus sum eos, quoniam corruptissimum erat Exemplar, emendare ac restituere; nec non quamplurimis, tum necessariis, tum argutis adaugere Propositionibus." Bene egisset cum Orbe Literato *Mersennus*, modo ubinam Exemplar suum invenisset, aut qua Lingua, *Latine*, vel *Graece*, *Hebraice*, an *Arabice* scriptum dixisset.
+
+In Synopsi sua, nudas tantum Propositiones exhibet *Menelai*, absque ullis omnino Demonstrationibus, nulloque Schemate adjecto. Unde
+
+.. [24] Gesner. Bib. pag. 252.
+.. [25] Vid. Weidler, Hist. Astron. pag. 363.
+.. [26] Pag. 204.

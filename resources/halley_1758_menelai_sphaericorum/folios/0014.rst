@@ -1,0 +1,20 @@
+:folio: 0014
+:page: [vi]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [vi])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+"Andelosenos enim, (quos praestantissimos vocat Mathematicos,) Venerem & Mercurium esse supra Solem, secundum Principia Ptolemaei, demonstrasse perhibet. De qua re, inquit, Librum celebrem conscripsit Ebn Aphlah Hispalensis, cum cujus Filio Familiaritas mihi intercessit." Nullam vero Gratiam, nedum Familiaritatem cum Ishmaelita Judaeum inire velle, fidenter statuamus.
+
+Praeter Versiones *Menelai*, *Latinam* in Bibliotheca Bod. & alibi conservatam, & *Hebraicam* praedictam, alia insuper *Arabice* extare dicitur, a Thabete Ebn Korra concinnata. [20]_ Versionem *Arabicam* & vidisse Editorem Cl. & usurpasse, [21]_ abunde liquet. Inter Mathematicos etiam antiquos, quorum Editionem suscipiendam voluit D. Bernardus, olim Prof. Savil. Oxon. noster fuit *Menelaus*. In quo edendo, MSS. Arab. Seld. & Lat. in Ambul. Bodl. conferenda proposuit. [22]_ Et duo quidem sunt Codices MSS. in Archiv. Seld. A. N\ :sup:`o` 5 & 6. Versiones Arabicas *Menelai* complexi, & eorum insuper Tractatuum, quos *Medios* appellarunt Arabes.
+
+Linguis *Hebraica & Arabica* minus notis fere conclusum hunc nostrum Auctorem, Mathematicorum Discipulis minus quoque fuisse notum, nemo mirabitur. Sub Literas renascentes, primus, ut videtur, Latine loquentem publice induxit *Maurolycus*, Abbas Messanensis, quem clarissimum Siciliae Lumen vocat *Ricciolus*. [23]_ Sed
+
+.. [20] Weidler, ut sup. p. 186.
+.. [21] Vid. pag. 15. 23. 38 &c. huj.
+.. [22] Fabrit. Bib. Graec. Vol. 2. pag. 574.
+.. [23] Almagest. Nov. Praef. p. 34.

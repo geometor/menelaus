@@ -1,0 +1,17 @@
+:folio: 0055
+:page: 39
+:book: I
+:section: Prop. XXXI
+:title: Prop. XXXI. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. XXXI. THEOR.
+
+*Si trianguli Sphaerici duo latera fuerint inaequalia, simulque sumpta minora semicirculo; & ab angulo sub iisdem contento educatur ad latus reliquum arcus circuli magni, qui aequalis sit semissi laterum continentium: dividet ille arcus tum angulum tum latus reliquum in segmenta inaequalia; & utriusque portio major adjacebit lateri trianguli minori, minor vero majori.*
+
+Trianguli Sphaerici ``ΑΒΓ`` sint latera ``ΑΒ``, ``ΒΓ`` minora semicirculo, sitque ``ΒΓ`` major quam ``ΒΑ``; arcus autem ``ΒΔ``, eductus de ``Β`` ad occursum arcus reliqui ``ΑΓ``, sit aequalis dimidio ipsorum ``ΑΒ``, ``ΒΓ`` simul sumptorum: dico quod arcus ``ΑΔ`` major est ipso ``ΔΓ``, & angulus ``ΑΒΔ`` major angulo ``ΔΒΓ``.
+
+Producatur arcus ``ΒΔ`` ad ``Ε``, ita ut ``ΔΕ`` sit aequalis ipsi ``ΒΔ``, & ducatur ``ΑΕ`` arcus circuli magni. Jam arcus ``ΕΑ``, ``ΑΒ`` (*per 5*\ :sup:`m` *huj.*) majores sunt ipsis ``ΕΔ``, ``ΔΒ``; arcus autem ``ΕΔ``, ``ΔΒ`` sunt aequales lateribus ``ΑΒ``, ``ΒΓ``, quia ``ΒΔ`` est ipsorum dimidium: quare ``ΑΕ``, ``ΑΒ`` excedunt duos ``ΑΒ``, ``ΒΓ``; &, sublato utrinque ``ΑΒ``, remanebit ``ΑΕ`` major quam ``ΒΓ``. Sed ``ΒΓ`` major est quam ``ΒΑ``; quare ``ΑΒ`` major est dimidio ipsorum ``ΑΒ``, ``ΒΓ``, nempe ipso ``ΒΔ``; & arcus ``ΒΔ``, ``ΔΕ`` sunt aequales, quare ``ΒΓ`` major est quam ``ΔΕ``. Possibile igitur est ut ducatur ab ``Ε`` arcus circuli magni ipsi ``ΒΓ`` aequalis, qui cadat inter duo arcus ``ΑΕ``, ``ΒΔ``. Sit ille arcus ``ΕΖ``, qui producatur ad occursum arcus ``ΑΒ`` in puncto ``Ι``; & ducatur arcus ``ΒΖ``. Jam arcus ``ΒΖ``, ``ΖΕ`` simul majores sunt quam ``ΒΔΕ``, & ``ΒΔΕ`` aequalis est ipsis ``ΑΒ``, ``ΒΓ`` simul sumptis; quare ``ΒΖ``, ``ΖΕ`` excedunt arcus ``ΑΒ``, ``ΒΓ``. Sed ``ΖΕ`` aequalis est ipsi ``ΒΓ``; quare reliquus ``ΒΖ`` major est quam ``ΑΒ``, ac proinde angulus ``ΒΑΖ`` ma-

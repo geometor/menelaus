@@ -1,0 +1,19 @@
+:folio: 0049
+:page: 33
+:book: I
+:section: Prop. XXVII
+:title: Prop. XXVII. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. XXVII. THEOR.
+
+*Si trianguli Sphaerici duo latera simul sumpta aequalia fuerint semicirculo, & ab angulo sub iisdem contento cadant in latus reliquum duo alii arcus, cum prioribus lateribus aequales angulos continentes: abscindent hi arcus è reliquo latere portiones aequales. Et è contra, si arcus in latus reliquum cadentes absciderint ab eodem duos arcus aequales: continebunt cum lateribus semicirculo aequalibus angulos aequales, arcusque ipsi in utroque casu erunt semicirculo aequales.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sint arcus ``ΑΒ``, ``ΒΓ`` simul sumpti aequales semicirculo, & de puncto ``Β`` prodeant ad arcum ``ΑΓ`` duo arcus circulorum magnorum ``ΒΔ``, ``ΒΕ``, qui contineant cum ipsis ``ΑΒ``, ``ΒΓ`` angulos aequales ``ΑΒΔ``, ``ΕΒΓ``: dico quod ``ΑΔ`` aequalis est ipsi ``ΓΕ``; quodque arcus ``ΒΔ``, ``ΒΕ`` simul sumpti sunt aequales semicirculo.
+
+Producantur enim arcus ``ΑΒ``, ``ΔΒ``, ``ΕΒ``, ``ΓΒ`` ad occursum; ac manifestum est eos occursuros esse in eodem puncto. Occurrant ad ``Ι``. Cumque arcus ``ΑΒ``, ``ΒΓ`` sunt semicirculo aequales, erit angulus ``ΑΓΙ`` aequalis angulo ``ΓΑΒ``; & angulus ``ΑΒΔ`` aequalis est angulo ``ΕΒΓ``, hoc est angulo ``ΓΙΕ``; arcus autem ``ΙΓ`` aequalis est arcui ``ΑΒ``, apud quos sunt anguli illi aequales: quapropter (*per 14*\ :sup:`m` *hujus*) arcus ``ΓΕ`` aequalis est arcui ``ΑΔ``, & arcus ``ΕΙ`` arcui ``ΒΔ``. Pari modo constabit arcum ``ΙΔ`` arcui ``ΒΕ`` esse aequalem: quare arcus ``ΒΔ``, ``ΒΕ`` simul aequales erunt arcubus ``ΔΙ``, ``ΙΕ`` simul sumptis; ac propterea arcus ``ΒΔ``, ``ΒΕ`` simul aequales erunt semicirculo. Q. E. D.
+
+Et converso argumento demonstrabitur, quod, si fuerit arcus ``ΑΔ`` aequalis arcui ``ΕΓ``, angulus ``ΑΒΔ`` aequalis erit angulo ``ΕΒΓ``; quodque ``ΔΒ``, ``ΒΕ`` simul sumpti erunt semicirculo aequales.

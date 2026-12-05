@@ -1,0 +1,18 @@
+:folio: 0100
+:page: 84
+:book: III
+:section: Lemma II
+:title: Halley 1758 p. 84 — Liber III Lemma II
+:language: la
+:unit: sphaerica/liber_iii/lemma_02
+:kind: body
+:status: verified
+
+.. picture:: 0100.g1.svg
+   :alt: Calibrated vector diagram for folio 0100.g1
+
+ad ``ΔΒ`` rectae ``ΑΖ``, ``ΓΗ``: dico ``ΑΖ`` esse ad ``ΓΗ``, hoc est sinum arcus ``ΑΒ`` ad sinum arcus ``ΓΒ``, sicut ``ΑΕ`` ad ``ΕΓ``.
+
+Quoniam enim rectae ``ΑΖ``, ``ΓΗ`` normales sunt ad eandem ``ΔΒ``, similia erunt triangula ``ΑΕΖ``, ``ΓΕΗ``; atque adeo ut ``ΑΕ`` ad ``ΕΓ`` ita ``ΑΖ`` ad ``ΓΗ``; & ita sinus arcus ``ΑΒ`` ad Sinum arcus ``ΓΒ``. **Q. E. D.**
+
+Ac manifestum est eodem modo rem se habere, si recta è centro circuli occurrat subtensae extra circulum productae.

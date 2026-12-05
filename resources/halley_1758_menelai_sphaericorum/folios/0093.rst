@@ -1,0 +1,23 @@
+:folio: 0093
+:page: 77
+:book: II
+:section: Prop. XI / Prop. XII
+:title: Halley 1758 p. 77 — Liber II Prop. XI / Prop. XII
+:language: la
+:unit: sphaerica/liber_ii/prop_11
+:kind: body
+:status: verified
+
+stabit arcum ``ΘΓ`` aequalem esse arcui ``ΚΓ``; reliquus igitur arcus ``ΘΗ`` aequalis est arcui ``ΚΛ``.
+
+Ponamus autem punctum ``Ζ`` esse polum circuli ``ΛΓΗ``; & erunt duo anguli ``ΑΗΓ``, ``ΓΛΕ`` recti. Angulus autem ``ΑΓΗ`` aequalis est angulo ``ΛΓΕ``, uti arcus ``ΑΓ`` aequalis arcui ``ΓΕ``; & duo arcus ``ΑΗ``, ``ΛΕ`` simul sumpti non sunt aequales semicirculo, quia uterque est quadrante minor: arcus igitur ``ΗΓ`` (*per 16m I. huj.*) aequalis est arcui ``ΓΛ``. Ac simili modo demonstrabitur arcum ``ΘΓ`` aequalem esse arcui ``ΓΚ``: arcus igitur reliquus ``ΘΗ`` aequalis est ``ΚΛ``. **Q. E. D.**
+
+*Haec est 13a III. Sphaericorum Theodosii.*
+
+.. unit-break:: sphaerica/liber_ii/prop_12
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 77*)
+
+   *Si fuerit circulus Sphaerae maximus, quem contingat aliquis è circulis parallelis; & inter punctum contactûs & parallelorum maximum capiantur duo arcus aequales; & ducantur arcus circulorum per terminos sumptorum arcuum transeuntes, quorum aliqui sint arcus circulorum parallelorum, aliqui vero magnorum vel per parallelorum polos transeuntium, vel unum aliquem eundemque circulum parallelum, sed priori parallelo minorem, contingentium, & ad easdem partes super maximum parallelorum, ad quas inclinat circulus obliquus prius dictus, inclinantium: tum circuli paralleli sic ducti abscindent è maximis ductis arcus inaequales, quorum qui propior est circulo è parallelis maximo major erit remotiore. Quinetiam portiones in maximo parallelorum abscissae, quae propiores sunt communi circuli illius cum circulo obliquo primario intersectioni, minores fient iis quae ab eâdem longius distant.*
+
+Sit circulus Sphaerae magnus ``ΑΜΒ``, quem contingat aliquis è circulis parallelis ``ΑΔΕ``, & sit maximus parallelorum ``ΓΧΡΞΤΒ``; & in circulo ``ΑΜΒ`` capiantur duo arcus aequales ``ΘΚ``, ``ΛΜ``; & describantur circulorum arcus transeuntes per horum terminos, è parallelis quidem arcus ``ΚΣ``, ``ΛΟ``, ``ΜΠ``, è magnis vero, ``ΚΡ``, ``ΛΞ``, ``ΜΤ``, vel per polos eorum transeuntes, vel qui omnes con-

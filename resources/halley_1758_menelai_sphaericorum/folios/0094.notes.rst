@@ -1,0 +1,7 @@
+Folio 0094 Notes (Halley 1758, p. 78)
+=====================================
+
+- **Witness**: Edmond Halley & George Costard, *Menelai Sphaericorum Libri III* (Oxford, 1758), Book II, printed p. 78.
+- **Sections / Units**: Prop. XII / Prop. XIII (``sphaerica/liber_ii/prop_12``, ``sphaerica/liber_ii/prop_13``).
+- **Calibrated Diagrams**: ``0094.g1.svg`` (routine geometric diagrams calibrated as ``.euclid-graphic`` SVGs with archival PNG crops preserved in ``resources/`` for side-by-side ``publish folio`` verification).
+- **Orthographic Normalization**: Historical long-s (``ſ`` -> ``s``) and Latin diphthongs (``æ`` -> ``ae``, ``œ`` -> ``oe``) normalized; uppercase Greek geometric point letters preserved verbatim in monospace spans.

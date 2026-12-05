@@ -1,0 +1,20 @@
+:folio: 0031
+:page: 15
+:book: I
+:section: Prop. XIV (cont.), Prop. XV
+:title: Sphaericorum Lib. I, Prop. XIV (cont.) & Prop. XV (p. 15)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+erit arcui ``ΗΖ``, sicut ``ΘΒ`` quadrans quadranti ``ΕΗ``: angulus autem ``ΑΓΒ`` aequalis est angulo ``ΔΖΕ``: quapropter (*per praecedentem*) arcus ``ΒΓ`` aequalis erit arcui ``ΕΖ``, atque adeo (*per* 12\ :sup:`m` *hujus*) arcus ``ΑΒ`` aequalis est arcui ``ΔΕ``, angulusque ``Ε`` angulo ``Β`` aequalis. Q. E. D.
+
+[a]_ Quod si anguli ``Α``, ``Δ`` non fuerint recti, manifestum est arcus ``ΑΓ``, ``ΔΖ`` non transire per polos arcuum ``ΑΒ``, ``ΔΕ``. Ponamus igitur ``Ι`` polum esse circuli ``ΑΒ``, & ``Η`` polum circuli ``ΔΕ``, per quos polos transeant arcus circulorum magnorum quadrantes, ``ΑΙ``, ``ΒΙ``; ``ΗΔ``, ``ΗΕ``: anguli igitur ``ΙΑΒ``, ``ΙΒΑ``; ``ΗΔΕ``, ``ΗΕΔ`` sunt aequales, quippe (*per* 15\ :sup:`m` I. *Theod.*) recti. Ducantur etiam arcus ``ΙΓ``, ``ΗΖ``. Quoniam autem angulus ``ΒΑΓ`` aequalis est angulo ``ΕΔΖ``; aequalis erit angulus ``ΙΑΓ`` angulo ``ΗΔΖ``. Et arcus ``ΑΙ`` aequalis est arcui ``ΔΗ``, sicut ``ΑΓ`` arcui ``ΔΖ``; quare (*per* 4\ :sup:`m` *hujus*) basis ``ΙΓ`` aequalis est basi ``ΗΖ``, angulusque ``ΑΓΙ`` angulo ``ΔΖΗ``. Sed angulus ``ΑΓΒ`` aequalis est angulo ``ΔΖΕ``: quare & angulus ``ΙΓΒ`` aequalis est angulo ``ΗΖΕ``. Atqui arcus ``ΗΖ``, ``ΗΕ`` sunt aequales ipsis ``ΙΓ``, ``ΙΒ`` respective, & anguli ``ΙΒΓ``, ``ΗΕΖ`` sunt utrique vel obtusi vel acuti: arcus igitur reliquus ``ΕΖ`` (*per praecedentem*) reliquo ``ΒΓ`` aequalis est; proinde (*per* 4\ :sup:`m` *hujus*) arcus ``ΕΔ`` basis trianguli ``ΕΖΔ`` aequalis est arcui ``ΑΒ`` basi trianguli ``ΒΓΑ``, uti angulus ``ΔΕΖ`` angulo ``ΑΒΓ``. Q. E. D.
+
+.. [a] *N. B. Hanc Propositionem in Codicibus Arabicis in duas dividi, partemque hanc posteriorem esse XV*\ :sup:`tam`. *Nos vero hic & in sequentibus Hebraei Codicis numeros retinebimus.*
+
+PROP. XV. THEOR.
+================
+
+*Si duo triangula Sphaerica duos habeant angulos unius aequales duobus angulis alterius, unumquemque relativo suo; latera vero reliquos angulos in utroque continentia aequalia, unumquodque suo relativo; ac non fuerint Poli re-*

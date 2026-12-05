@@ -1,0 +1,13 @@
+Folio 0089 — Philological Notes
+===============================
+
+- **Printed page number:** ``73`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** Signature ``K`` centered at foot; italic catchword ``gulus`` at bottom right (completing ``an-gulus``).
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.``, treating the no-diorism regime (``ΖΛ > ΖΚ``) and deriving the exact trigonometric threshold ``Γ ≤ arcsin(1/3) = 19° 28' 16"``, ``Α = arcsin(1/√3) = 35° 15' 52"``, the worked example ``Γ = 19°`` (``29° 18' 18" ≤ Α ≤ 41° 41' 42"``), and the quartic algebraic equation ``z^4 + tz^3 - rrtz + r^4 = 0``.
+- **Diagrams / non-text elements:** None on this page (cross-references ``Fig. pag. 71`` on folio ``0087``). Heavy verso ink bleed-through from folio ``0090`` (p. 74) across lines 30–39; quartic equation verified at high magnification and numerically.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſi``, ``ipſius``, ``baſim``, ``ſegmentum``, ``baſis``, ``iiſdem``, ``ſint``, ``interſectioni``, ``diviſi``, ``demonſtratum``, ``poteſt``, ``ſummam``, ``Sinuum``, ``utriuſque``, ``ſit``, ``ſumma``, ``ipſorum``, ``caſu``, ``deſcriptus``, ``ſemicirculo``, ``Dioriſmus``, ``ſumpſeris``, ``baſi``, ``prius``, ``abſciſſum``, ``eſt``, ``tardiſſimus``, ``ſemper``, ``velociſſimus``, ``exiſtentibus``, ``ſemicirculo``, ``conſtituentes``, ``manifeſtum``, ``eſſe``, ``ſegmento``, ``ſcilicet``, ``niſi``, ``ſinus``, ``cujus``, ``reſpectu``, ``Univerſim``, ``poſitâ``, ``ſive``, ``ſemiſummæ``.
+  - Ligatures (``æ`` -> ``ae``): ``æquales``, ``Hæc``, ``æquatur``, ``prædicto``, ``æquali``, ``duæ``, ``æquatione``, ``ſemiſummæ``.
+  - Preserved orthography: ``&``, ``medie`` (line 10, adverbial form printed as ``medie proportionalium``), ablative circumflex ``positâ`` (line 36), Greek word ``μοναχὸς`` (line 30), upright Roman ``Menelaus``, ``Fig. pag. 71``, numerals, degree notations ``19gr. 28'. 16"``, ``35gr. 15'. 52"``, ``41gr. 41'. 42"``, ``29°. 18'. 18"``, and algebraic variables ``t``, ``r``, ``z``.
+- **Cross-folio continuity:** Opens mid-sentence (``juxta Λ velocitatem...``) continuing from folio ``0088`` (p. 72); ends mid-word (``unde & uterque an-``), completed by ``gulus`` on folio ``0090`` (p. 74).

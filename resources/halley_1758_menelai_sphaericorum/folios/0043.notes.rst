@@ -1,0 +1,19 @@
+Folio 0043 Notes (p. 27)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``27`` (top right).
+- **Printed page number**: 27.
+- **Quire signature**: ``D 2`` (bottom center).
+- **Catchword**: ``angulum`` (bottom right), continuing ``adeoque (per praeced.) utrumque`` onto p. 28 (folio 0044).
+- **Proposition / section boundaries**:
+  - Continuation of Book I, Prop. XXII: finishes the italicized enunciation, presents the ecthesis/diorismos, construction, full proof of Case 1 (``∠Α >`` right angle, invoking Theodosius *Sphaerica* III.1), and opens Case 2 (``∠Α =`` right angle).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside paragraph 4, showing spherical triangle ``ΒΔΖ`` with interior points ``Α``, ``Γ``, median/base points ``Ε``, ``Ι`` along ``ΔΕΙΖ``, and arcs ``ΑΓΙ``, ``ΑΖ``, ``ΒΓΕ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſphærico*, *ſint*, *ſunt*, *deſcribatur*, *demonſtrata*, *uſque*, *tranſeat*, *inſiſtit*, *ſuper*, *ipſum*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *sphaerico*, *aequalis*, *praeced.*).
+  - Lowercase *sphaerico* on line 5 preserved verbatim; ampersands (`&`) preserved verbatim.
+  - Italic parenthetical citations normalized as ``(*per 1*\ :sup:`m` *III. Theod.*)`` and ``(*per praeced.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-word from folio 0042 (p. 26): ``*non fue-*`` / ``*rit minor recto ...*``.
+  - Ends mid-sentence at ``adeoque (*per praeced.*) utrumque``, continuing ``angulum ...`` on folio 0044 (p. 28).

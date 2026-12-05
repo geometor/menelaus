@@ -1,0 +1,24 @@
+:folio: 0011
+:page: [iii]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [iii])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+Scripsit quoque de Zodiaci Signis maximo Tempore orientibus, ut testatur *Pappus Alexandrinus*; [4]_ sed Liber periisse videtur.
+
+Librum insuper *Menelao* tribuit *Abulfaragius*, [5]_ تمييز الاجرام المختلطة *De Distinctione (Resolutione) Corporum mixtorum*, modo sana sit Lectio, vel non deceptus Auctor, pro Gentis & Saeculi Genio, satis diligens.
+
+An Noster is sit *Menelaus* cujus Mentionem fecit *Plutarchus* in Libello de *Facie in Orbe Lunae*, non liquet. Ratio sane Temporis & Argumenti minime adversatur.
+
+Textus *Graecus Menelai* intercidit, [6]_ vel saltem nondum Lucem vidit. Quibus itaque Subsidiis instructus ad Auctorem edendum Noster se accinxit, paucis restat dicendum.
+
+Traductio haec ex Codice *Hebraeo* facta dicitur. [7]_ Sciendum est itaque, in instructissima Bibliotheca *Bodleiana* servari duos Codices *Hebraice* Manuscriptos, quorum unus in Catalogo est *Hunting.* 6303. 557. Continet *Euclidem*, saltem Libros 6 priores cum 11\ :sup:`mo.` & 12\ :sup:`o.` tum Theodosium, Menelaique Sphaericorum Libri primi Partem. Desinit enim in Prop. 33. nec quidem eo tenus habet omnes Figuras descriptas, Spatiis nonnullis relictis, iisdem inserendis aptis. Titulum prae se fert ספר מילאוס בתמונות הכדוריות העתקת ר׳ אסחק בן חנין i. e. *Codex* Menelai *de Figuris Sphaericis ex Versione* R. Isaaci Filii Honaini.
+
+.. [4] Collect. Mathemat. Lib. 6. Prop. 56.
+.. [5] Hist. Dyn. p. 42.
+.. [6] Vid. Schol. Prop. 12. L. 3. hujus, & Gesner. Bibliothec. p. 510.
+.. [7] Vid. Pag. 68. hujus.

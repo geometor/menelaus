@@ -1,0 +1,17 @@
+:folio: 0061
+:page: 45
+:book: I
+:section: Prop. XXXIV
+:title: Prop. XXXIV. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. XXXIV. THEOR.
+
+*In omni triangulo Sphaerico latera habente inaequalia, simul vero minora semicirculo; si ab angulo lateribus illis contento ducantur ad latus reliquum duo arcus, qui contineant cum lateribus trianguli duos angulos aequales: abscindent hi arcus ab utrâque extremitate lateris reliqui portiones ejus inaequales, quarum minor adjacebit minori, major vero majori è lateribus. Et erunt arcus ducti simul sumpti minores lateribus trianguli simul sumptis.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sint latera ``ΑΒ``, ``ΒΓ`` minora semicirculo, & ``ΒΓ`` majus quam ``ΑΒ``; & ducantur arcus ``ΒΔ``, ``ΒΕ`` continentes cum ipsis ``ΑΒ``, ``ΒΓ`` angulos aequales: dico quod ``ΑΔ`` minor est quam ``ΕΓ``; quodque ``ΒΔ``, ``ΒΕ`` simul sunt minores ipsis ``ΑΒ``, ``ΒΓ`` simul sumptis.
+
+Dividatur ``ΑΓ`` bifariam in ``Ζ``, & producatur ``ΒΖ`` ad ``Ι``, ut sint ``ΒΖ``, ``ΖΙ`` aequales; & ducantur arcus ``ΑΙ``, ``ΙΔ``. Et, ut in praecedente ostendimus, erit primo ``ΒΓ`` ipsi ``ΑΙ`` aequalis, & angulus ``ΖΑΙ`` angulo ``ΖΓΒ``. Angulus autem ``ΑΒΔ`` major est angulo ``ΑΙΔ``; atque angulus ``ΑΒΔ`` aequalis est angulo ``ΕΒΓ``: quare angulus ``ΕΒΓ`` major est angulo ``ΑΙΔ``. Fiat igitur angulus ``ΑΙΘ`` aequalis angulo ``ΕΒΓ``. Demonstravimus autem angulos ``ΕΓΒ``, ``ΔΑΙ`` aequales esse, uti arcus ``ΒΓ``, ``ΑΙ`` aequales, apud quos sunt anguli aequales: quare (*per 14*\ :sup:`m` *hujus*) arcus ``ΑΘ``, ``ΓΕ`` erunt aequales, atque adeo arcus ``ΑΔ`` minor erit quam ``ΕΓ``. Dico quoque quod arcus ``ΑΒ``, ``ΒΓ`` simul excedunt arcus ``ΔΒ``, ``ΒΕ`` simul sumptos. Nam cum ``ΒΑ``, ``ΑΙ`` simul (*per 6*\ :sup:`m` *hujus*) majores sunt quam ``ΒΔ``, ``ΔΙ``; & arcus ``ΑΙ``, ``ΒΓ`` sunt aequales; erunt arcus ``ΑΒ``, ``ΒΓ`` simul majores quam ``ΒΔ``, ``ΔΙ``. Angulus autem ``ΑΖΙ`` major est recto, ac arcus ``ΑΙ`` major arcu ``ΖΙ``; quare (*per 1*\ :sup:`m` *III. Theod.*) arcus ``ΔΙ`` major est arcu

@@ -1,0 +1,13 @@
+Folio 0083 — Philological Notes
+===============================
+
+- **Printed page number:** ``67`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** Signature ``I 2`` centered at foot; catchword ``modo`` at bottom right.
+- **Section / boundaries:** Continuation of Book II, Prop. IX (concluding the isosceles case ``ΑΒ = ΒΓ`` with ``Q. E. D.``, then opening and setting up the second case ``ΒΓ < ΒΑ``).
+- **Diagrams / non-text elements:** One full-width centered geometric diagram placed between lines 21 and 22 (splitting ``Sint hi arcus ΒΠ,`` / ``ΔΣ, ΕΟ, ΖΧ:``), depicting spherical triangle ``ΑΒΠ`` with extended base ``Α, Ι, Θ, Λ, Μ, Κ, Ν, Ξ, Γ, Χ, Ο, Σ, Π``, divisions ``Β, Δ, Ε, Ζ`` on ``ΒΓ``, equal-arc pairs ``ΒΑ/ΒΠ``, ``ΔΙ/ΔΣ``, ``ΕΘ/ΕΟ``, ``ΖΚ/ΖΧ``, and perpendiculars ``ΒΛ, ΔΜ, ΕΝ, ΖΞ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſive``, ``ipſius``, ``ſupra``, ``exceſſus``, ``eſt``, ``ſit``, ``exceſſûs``, ``ipſi``, ``ſuper``, ``demonſtrata``, ``ſic``, ``ſunt``, ``ſinguli``, ``poteſt``, ``ſimul``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``æquales``.
+  - Preserved orthography: ``&``, ``à``, ``quartâ``, 4th-declension genitive circumflex ``excessûs`` (lines 5, 29), ``Q. E. D.``, missing period after ``ΘΚ`` at end of paragraph 2 (line 15).
+- **Cross-folio continuity:** Opens mid-sentence (``arcus ΓΙ...``) continuing ``supra dimidium`` from folio ``0082`` (p. 66); ends mid-sentence (``Pari``), continued by ``modo`` on folio ``0084`` (p. 68).
