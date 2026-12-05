@@ -1,0 +1,22 @@
+Folio 0046 Notes (p. 30)
+========================
+
+- **Running header**: ``30`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 30.
+- **Quire signature**: none.
+- **Catchword**: ``ΒΔΕ`` (bottom right), continuing ``quare (per 8m huj.) angulus`` onto p. 31 (folio 0047).
+- **Proposition / section boundaries**:
+  - Conclusion of Book I, Prop. XXIV (lines 1–10, ending ``Q. E. D.``).
+  - Opening of ``PROP. XXV. THEOR.``: italicized enunciation, ecthesis/diorismos, and proof of Case 1 (``∠Α`` right angle, continued onto p. 31).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside the demonstration of Prop. XXV, showing spherical triangle ``ΑΒΓ`` with midpoints ``Δ`` on ``ΑΒ``, ``Ε`` on ``ΒΓ``, ``Ζ`` on ``ΑΓ``, pole ``Ι`` of ``ΑΓ``, semicircle ``ΘΔΙΚ`` over base ``ΘΑΖΛΓΚ``, and auxiliary arcs ``ΑΕ``, ``ΕΔ``, ``ΕΖ``, ``ΔΖ``, ``ΔΛ``, ``ΑΙ``, ``ΓΙ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & paleographic notes**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ipſius*, *demonſtratum*, *baſis*, *Oſtendimus*, *oppoſitum*, *biſectionis*, *ſic*, *conſtat*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *praecedente*, *aequalis*, *Sphaerici*).
+  - Grave accent preserved in *à* (``à puncto bisectionis``); ablative *base* (line 36, beside *basi* on line 7) and ampersands (`&`) preserved verbatim.
+  - Compositor omission preserved verbatim: line 30 prints ``quare duo anguli Β, Γ sunt angulo Α :`` (omitting ``majores`` before ``sunt``, leaving noticeably wide interword spacing on that line).
+  - Line 32 prints a stray hyphen after ``(ex`` at the line break before ``demonstratis``; joined cleanly as ``(ex demonstratis in Prop. 20.)``.
+  - Superscript citations normalized as ``23\ :sup:`ia```, ``(*per 23*\ :sup:`m` *hujus*)``, ``(*Prop. 11*\ :sup:`ma` *huj.*)``, and ``(*per 8*\ :sup:`m` *huj.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0045 (p. 29): ``... Sed`` / ``arcus ΔΕ major est ...``.
+  - Ends mid-sentence at ``quare (*per 8*\ :sup:`m` *huj.*) angulus``, continuing ``ΒΔΕ minor est ...`` on folio 0047 (p. 31).

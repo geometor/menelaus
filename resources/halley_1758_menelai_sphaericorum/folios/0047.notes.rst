@@ -1,0 +1,20 @@
+Folio 0047 Notes (p. 31)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``31`` (top right).
+- **Printed page number**: 31.
+- **Quire signature**: none.
+- **Catchword**: ``PROP.`` (bottom right), anticipating ``PROP. XXVI. THEOR.`` on p. 32 (folio 0048).
+- **Proposition / section boundaries**:
+  - Conclusion of Book I, Prop. XXV: completes Case 1 (``∠Α`` right angle) and gives the full proof of Case 2 (``∠Α >`` right angle, invoking Theodosius *Sphaerica* I.13 and III.1), ending ``Q. E. D.``.
+- **Diagrams**: None on this folio (references the diagram printed on p. 30, folio 0046).
+- **Orthographic normalizations & paleographic notes**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſcilicet*, *manifeſta*, *obtuſo*, *ipſi*, *ſinguli*, *Conſtituantur*, *uſque*, *inſiſtit*, *ſemicirculus*, *diviſus*, *ſubtendit*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *quae*, *inaequales*).
+  - Ablative circumflexes preserved in *quâvis aliâ rectâ* (line 28) and *junctâ* (line 33); ampersands (`&`) preserved verbatim.
+  - Compositor slip preserved verbatim: line 36 prints ``ΛΛ`` (both glyphs hollow without crossbar) for mathematically required ``ΑΛ`` (cf. line 31 ``Fiat ΑΛ aequalis ipsi ΕΔ``).
+  - Superscript citations normalized as ``(*per 22*\ :sup:`m` *hujus*)``, ``(*per 8*\ :sup:`m` *hujus*)``, ``(*per 22*\ :sup:`m` *huj.*)``, ``(*per 13*\ :sup:`m` *I. Theod.*)``, and ``(*per 1*\ :sup:`m` *III. Theod.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0046 (p. 30): ``quare (*per 8*\ :sup:`m` *huj.*) angulus`` / ``ΒΔΕ minor est ...``.
+  - Ends cleanly at the conclusion of Prop. XXV (``Q. E. D.``); Prop. XXVI begins on folio 0048 (p. 32).

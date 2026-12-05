@@ -1,0 +1,19 @@
+:folio: 0072
+:page: 56
+:book: II
+:section: Prop. V
+:title: Prop. V (continued) and Editorial Note
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+Fiat ``ΔΛ`` ipsi ``ΖΓ`` aequalis, & ducatur ``ΛΜ`` continens cum ``ΑΓ`` angulum aequalem angulo ``Γ``; & erit ``ΛΜ`` ipsi ``ΓΚ`` aequalis, & ``ΔΜ`` ipsi ``ΚΖ``. Cum autem ``ΛΔ`` aequalis sit ipsi ``ΓΖ``, & ``ΕΖ`` ipsi ``ΔΑ``, erit totus ``ΓΕ`` aequalis toti ``ΑΛ``; adeoque ``ΛΝ`` aequalis est ipsi ``ΓΘ``, & ``ΑΝ`` ipsi ``ΕΘ``, uti ``ΓΚ`` ipsi ``ΛΜ``; quare ``ΜΝ`` aequalis est ipsi ``ΘΚ``. Sed (*per* 3\ :sup:`m` II. *huj.*) arcus ``ΜΝ`` major est arcu ``ΙΒ``; quare ``ΙΒ`` minor est quam ``ΘΚ``. Q. E. D.
+
+Dico quoque quod ``ΑΒ``, ``ΖΚ`` simul minores sunt ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis. Quoniam enim (*per eandem* 3\ :sup:`m`) arcus ``ΙΜ`` major est arcu ``ΒΝ``; adjiciatur utrinque ``ΑΝ``, & erunt ``ΙΜ``, ``ΑΝ`` simul majores quam ``ΑΒ``. Est autem ``ΑΝ`` aequalis arcui ``ΕΘ``, quare ``ΑΒ`` minor est arcubus ``ΙΜ``, ``ΕΘ`` simul sumptis. His adde arcum ``ΔΜ``, hoc est ``ΖΚ``, utrinque; & erunt ``ΑΒ``, ``ΖΚ`` simul minores ipsis ``ΔΙ``, ``ΕΘ``, simul sumptis. Q. E. D.
+
+Si vero ponantur arcus aequales apud terminos arcus ``ΑΓ``, ut ``ΑΔ``, ``ΓΕ``; & ducantur arcus ``ΔΙ``, ``ΕΘ`` constituentes angulos cum ipso ``ΑΓ`` aequales angulo ``Α``: dico quod ``ΒΙ`` minor est quam ``ΓΘ``, & ``ΑΒ`` minor ipsis ``ΙΔ``, ``ΘΕ`` simul sumptis.
+
+Ad punctum ``Δ`` cum arcu ``ΑΓ`` fiat angulus ``ΑΔΤ`` aequalis angulo ``Γ``: cumque ``ΑΔ`` aequalis sit ipsi ``ΕΓ``, & anguli, qui sunt apud arcus aequales in utroque triangulo ``ΓΘΕ``, ``ΑΔΤ``, sint respective aequales; erit (*per* 14\ :sup:`m` I. *huj.*) arcus ``ΑΤ`` ipsi ``ΕΘ``, & ``ΔΤ`` ipsi ``ΓΘ`` aequales. Sed ``ΔΤ`` major est quam ``ΙΒ``; quare ``ΓΘ`` major est quam ``ΙΒ``. Cum autem arcus ``ΔΙ`` (*per eandem*) major sit quam ``ΒΤ``; si utrinque addatur arcus ``ΑΤ``, qui aequalis est ipsi ``ΕΘ``, erit totus arcus ``ΑΒ`` minor utrisque ``ΔΙ``, ``ΕΘ`` simul sumptis. Q. E. D.
+
+*In Codd.* Arabicis *Prop.* II. IV. *& haec Quinta in binas partitae sunt; ita ut apud eos quae sequitur loco Sextae Nona sit.*

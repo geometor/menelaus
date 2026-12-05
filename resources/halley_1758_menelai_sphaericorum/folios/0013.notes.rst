@@ -1,0 +1,24 @@
+Folio 0013 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ V ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[v]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``“ Andelo-`` at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: describes the second Bodleian Hebrew MS (*Hunting.* 6270. 524, containing Theodosius, Menelaus, Thābit ibn Qurra, and Jābir ibn Aflaḥ), followed by biographical notices of Thābit ibn Qurra and Jābir ibn Aflaḥ (*Ebn Aphla*).
+- **Footnotes / citations:** Seven numbered footnotes (13–19):
+  13. Birth and death dates of Thābit ibn Qurra (AH 221 / AD 835 – AH 288 / AD 900).
+  14. ``Hist. Dyn. p. 184.``
+  15. ``Abulfarag. Hist. Dyn. p. 178. & Sepher Juchasin p. 156. Colum. 2. Vid. Weidler Hist. Astron. p. 211. Pocock Specim. Hist. Arab. pag. 377.``
+  16. ``Weidler, Hist. Astron. p. 266.``
+  17. ``Hist. Dyn. pag. 305.`` (final digit ``5`` slightly ink-smudged at upper-right bar).
+  18. ``Bibliothec. Rabbin.``
+  19. ``More Nebuch. Part II. c. IX.`` (Maimonides, *Moreh Nevukhim* II.9).
+- **Arabic citations:**
+  - Paragraph 3, line 1: ``(بن افلح)`` (*bn Aflaḥ*, Jābir ibn Aflaḥ).
+  - Paragraph 3, line 5: ``الاندلسي`` (*al-Andalusī*, "the Andalusian", glossed *Hispanum*; printed with undotted final ``ي``).
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``quibuſdam``, ``Uſum``, ``Theodoſium``, ``poſtrema``, ``forſan``, ``ſubtexere``, ``inſignem``, ``fuiſſe``, ``Teſte``, ``ſcripſit``, ``Diſciplinis``, ``ſuum``, ``dediſſe``, ``auſpicatus``, ``niſi``, ``Aſtronomiam``, ``Moſis``, ``compoſuit``, ``Hiſpanum``, ``ſed``, ``Hiſt.``, ``Juchaſin``, ``Aſtron.``).
+  - Ligatures (``æ`` -> ``ae``): ``præcipue``, ``Sphæricis``, ``hæc``, ``quævis``, ``Sectæ``, ``Sæculo``, ``Ævo``, ``Hebræus``, ``Judæum``.
+  - Typography: ``*Menelao*\ que`` preserves italic stem with roman enclitic ``-que``; ``(X\ :sup:`ti.` 892.)`` uses superscript ``ti.`` in main text while footnote 13 sets ``(Xti. 835.)`` on the baseline.
+- **Cross-folio continuity:** Opens with complete sentence matching catchword ``Codex`` from folio ``0012``. Ends with complete sentence ``...inducor ut credam.``; catchword ``“ Andelo-`` leads into the Maimonides quotation on folio ``0014``.

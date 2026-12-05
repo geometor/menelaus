@@ -1,0 +1,13 @@
+Folio 0080 — Philological Notes
+===============================
+
+- **Printed page number:** ``64`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``latere`` at bottom right.
+- **Section / boundaries:** Concludes Halley's editorial supplement to Book II, Prop. VII (proving both parts and ending with ``Q. E. D.``), followed by Halley's editorial note on the Arabic subdivision (*Subdividitur etiam haec Arabibus in tres diversas, quarum ultima & XVIma alia Propositio merito censenda est.*), and opens ``PROP. VIII. THEOR.`` (enunciation begins and continues onto folio ``0081``, p. 65).
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 11–18), depicting spherical triangle ``ΑΒΓ`` with ``Δ, Ε, Ζ`` on ``ΒΑ``, ``Λ, Μ, Ν`` on ``ΒΓ``, ``Χ, Κ, Π, Θ, Ξ, Ι`` on base ``ΑΓ``, and intersecting arcs ``ΔΙ, ΕΘ, ΖΚ`` and ``ΛΧ, ΜΠ, ΝΞ``. Heavy verso ink bleed-through from folio ``0079`` (p. 63) partially obscures lines 19–28 and the small italic note, verified both optically and geometrically.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``oppoſitus``, ``ſit``, ``ſuo``, ``ſint``, ``ſemicirculo``, ``ipſi``, ``ſunt``, ``ipſis``, ``ſimul``, ``demonſtrata``, ``ipſos``, ``eſt``, ``ſumpti``, ``ſuperant``, ``ſumptos``, ``Conſimili``, ``Demonſtravimus``, ``eſſe``, ``ſi``, ``reſtabit``, ``ſublato``, ``Subdividitur``, ``diverſas``, ``Propoſitio``, ``cenſenda``, ``baſim``, ``ſub``, ``baſi``, ``abſcindantur``.
+  - Ligatures (``æ`` -> ``ae``): ``æquales``, ``æqualium``, ``æqualis``, ``æqualia``, ``hæc``, ``Sphærici``, ``inæquales``.
+  - Preserved orthography: ``&``, ``à``, ``è``, ablative circumflexes ``hâc figurâ``, ``eâ``, ``I. huj.``, ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence (``duos habeant angulos...``) continuing from folio ``0079`` (p. 63); ends mid-sentence inside the enunciation of Prop. VIII (``abscindantur autem tam è``), continued by ``latere`` on folio ``0081`` (p. 65).

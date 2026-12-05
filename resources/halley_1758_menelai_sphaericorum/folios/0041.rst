@@ -1,0 +1,23 @@
+:folio: 0041
+:page: 25
+:book: I
+:section: Prop. XX–XXI
+:title: Prop. XX (end), Corollarium, and Prop. XXI
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΔΕΓ``; arcus autem ``ΒΕ`` aequalis est ipsi ``ΕΓ``, & est arcus ``ΕΔ`` communis utrique triangulo; quare arcus ``ΓΔ`` aequalis est arcui ``ΒΔ``: ``ΓΔ`` vero semissis est arcus ``ΑΓ``; adeoque ``ΒΔ`` aequalis est semissi arcus ``ΑΓ``. Q. E. D.
+
+Quod si angulus ``ΑΒΓ`` major fuerit duobus reliquis angulis: dico ``ΒΔ`` minorem esse quam ``ΔΓ``: Eodem etenim argumento probabitur angulum ``ΖΑΔ`` aequalem esse angulo ``ΔΓΕ``: ac si adjiciatur angulus ``ΒΑΓ`` communis, manifestum est angulum ``ΒΑΖ``, qui aequalis est utrisque ``ΒΑΔ``, ``ΒΓΔ`` simul, minorem esse angulo ``ΑΒΓ``; ac proinde angulus ``ΑΒΓ`` major est angulo ``ΒΑΖ``; unde arcus ``ΑΙ`` excedet arcum ``ΒΙ``. Est autem ``ΒΕ`` aequalis arcui ``ΑΖ``, quare reliquus arcus ``ΖΙ`` major est reliquo ``ΕΙ``, ac propterea angulus ``ΖΕΙ`` major angulo ``ΕΖΙ``; adeoque angulus ``ΑΖΔ`` major est angulo ``ΒΕΔ``: sed angulus ``ΔΕΓ`` aequalis est angulo ``ΑΖΔ``; quare angulus ``ΔΕΓ`` major est angulo ``ΒΕΔ``, & arcus ``ΒΕ`` aequalis est arcui ``ΕΓ``, & arcus ``ΕΔ`` communis: quare arcus ``ΔΓ`` excedit arcum ``ΔΒ``. Sed ``ΔΓ`` semissis est arcus ``ΑΓ``: constat itaque propositum, nempe quod si duo reliqui anguli trianguli ``ΑΒΓ`` minores fuerint angulo ``Β``, arcus eductus ab angulo ``Β`` ad bisectionem lateris eidem subtensi minor erit dimidio ejus.
+
+Ac pari processu demonstraberis quod, si trianguli ``ΑΒΓ`` angulus ``Β`` minor fuerit duobus angulis ``Α``, ``Γ``, erit arcus ``ΒΔ`` major arcu ``ΔΓ``, hoc est dimidio ipsius ``ΑΓ``.
+
+Dico etiam quod, si angulus ``Β`` non fuerit major recto, arcus ``ΒΔ`` major erit arcu ``ΔΓ``. Etenim tres anguli cujuscunque trianguli Sphaerici (*per 11*\ :sup:`mam` *hujus*) majores sunt duobus angulis rectis; adeoque erunt duo anguli ``Α``, ``Γ`` simul majores recto; ac proinde majores sunt angulo ``Β``: & per nuper demonstrata, si fuerit angulus ``Β`` minor angulis ``Α``, ``Γ`` simul sumptis, erit arcus ``ΒΔ`` major arcu ``ΔΓ``.
+
+*Coroll. Hinc manifestum est angulum in semicirculo, qui in plano rectus est, in superficie Sphaerae semper majorem esse recto. In hoc autem conveniunt, quod angulus ille sit ubique aequalis duobus reliquis trianguli inscripti angulis simul sumptis.*
+
+PROP. XXI.
+
+*In omni triangulo Sphaerico, si angulus aliquis, non minor recto, contineatur sub arcubus quorum uterque sit minor quadrante: erit uterque angulus reliquus acutus.*

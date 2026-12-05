@@ -3,6 +3,7 @@
 :canonical_id: III.15
 :breadcrumb_title: Proposition III.15 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0123
+:folios: halley_1758_menelai_sphaericorum:0123, halley_1758_menelai_sphaericorum:0124, halley_1758_menelai_sphaericorum:0125, halley_1758_menelai_sphaericorum:0126, halley_1758_menelai_sphaericorum:0127, halley_1758_menelai_sphaericorum:0128
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-15-summary:
@@ -11,9 +12,6 @@ Analytical Summary: Exact Sine-Difference Formula & Apollonian Extremum
 =======================================================================
 
 .. rubric:: *Deductive Decomposition of Proposition III.15 (Halley 1758, pp. 107–112)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0123
-   :page: 107
 
 1. **Exact Sine-to-Sine Product Ratio (Part I, p. 108)**:
    For ecliptic arc :math:`\widehat{\mathrm{\Delta E}}` projecting orthogonally via declination circles from pole :math:`\mathrm{Z}` onto equatorial arc :math:`\widehat{\mathrm{\Gamma H}}`:

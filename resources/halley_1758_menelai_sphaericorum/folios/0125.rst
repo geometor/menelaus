@@ -1,0 +1,20 @@
+:folio: 0125
+:page: 109
+:book: III
+:section: Prop. XV
+:title: Halley 1758 p. 109 — Liber III Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_15
+:kind: body
+:status: verified
+
+.. picture:: 0125.g1.svg
+   :alt: Calibrated vector diagram for folio 0125.g1
+
+ratio arcus ``ΓΗ`` ad arcum ``ΔΕ`` certa quadam ratione major est, quadam vero minor.
+
+Jam si duo circuli magni ``ΑΒ``, ``ΒΘ`` inclinentur ad invicem, & ducatur circulus transiens per polos utriusque, ut ``ΖΑΘ``, & punctum ``Ζ`` sit polus circuli ``ΒΘ``; ducatur etiam è puncto ``Ζ`` arcus circuli magni ``ΖΚΜ`` occurrens arcui ``ΑΒ`` in ``Κ``, ita ut sinus arcus ``ΖΚ`` media proportionalis sit inter sinus arcuum ``ΖΑ``, ``ΖΘ``; hoc est, ut diameter circuli per ``Κ`` transeuntis circuloque ``ΒΘ`` aequidistantis, media proportionalis fit inter diametrum Sphaerae & diametrum circuli contingentis circulum ``ΑΒ`` circuloque ``ΒΘ`` aequidistantis: dico excessum quo arcus ``ΒΚ`` superat arcum ``ΒΜ`` datum esse; excessumque illum majorem esse quovis alio inter quoslibet duos arcus ad hunc modum abscissos.
+
+Est enim sinus arcus ``ΜΖ`` ad sinum arcus ``ΖΚ`` sicut sinus arcus ``ΖΚ`` ad sinum arcus ``ΑΖ``, ac proinde sinus arcus ``ΜΘ`` est ad sinum arcus ``ΑΚ`` ut sinus arcus ``ΚΒ`` ad sinum arcus ``ΒΜ``. Sed arcus ``ΒΘ`` aequalis est arcui ``ΑΒ``; quare arcus ``ΘΜ`` aequalis est arcui ``ΒΚ``, & arcus ``ΚΑ`` arcui ``ΒΜ``. Quoniam vero sinus arcus ``ΜΖ`` est ad sinum arcus ``ΖΚ`` sicut sinus arcus ``ΖΚ`` ad sinum arcus ``ΖΑ``, erit sinus ``ΜΖ`` ad sinum ``ΖΑ``, sive diameter sphaerae ad diametrum circuli ipsi ``ΒΘ`` aequidistantis & circulum ``ΑΒ`` contingentis in puncto ``Α``, sicut quadratum è sinu arcus ``ΖΜ`` ad quadratum è sinu arcus ``ΖΚ``, hoc est, ut quadratum è sinu arcus ``ΘΜ`` ad quadratum è sinu arcus ``ΑΚ``. Componendo igitur ac dividendo, erit ut summa dictarum diametrorum ad earundem differentiam ita summa quadratorum ex sinibus arcuum ``ΘΜ``, ``ΚΑ`` qui quadrantem conficiunt, hoc est, quadratum ex semidiametro sphaerae, ad differentiam quadratorum ex iisdem sinibus. Sed dictae diametri datae sunt, data est igitur differentia illa quadratorum; & dato eorundem aggregato, dantur quoque ipsa quadrata è sinibus arcuum ``ΘΜ``, ``ΑΚ``: dantur ideo ipsi arcus, ac proinde eorundem differentia data est. Quum autem hi duo arcus simul sumpti quadrantem circuli conficiunt; dico eorundem differentiam majorem esse quavis alia differentia arcuum ad hunc modum abscissorum.
+
+Ducantur enim per polum ``Ζ`` arcus circulorum magnorum ``ΖΔΓ``,

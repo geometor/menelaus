@@ -134,7 +134,9 @@ def test_canonical_book_codex_tracks_and_zero_embedded_py_file() -> None:
         index_content = book_index.read_text(encoding="utf-8")
         assert ":layout: book" in index_content
         assert ":folio:" in index_content
-        assert ".. folio::" in index_content
+        assert ":folios:" in index_content
+        assert ".. folio::" not in index_content
+        assert (book_dir / "summary.rst").is_file(), f"Missing container summary: {book_dir / 'summary.rst'}"
 
         for sec in sections:
             sec_dir = book_dir / sec
@@ -145,8 +147,11 @@ def test_canonical_book_codex_tracks_and_zero_embedded_py_file() -> None:
                 content = track_path.read_text(encoding="utf-8")
                 assert ":layout: book" in content
                 assert ":folio:" in content
-                assert ".. folio::" in content, f"Missing .. folio:: directive in {track_path}"
+                assert ":folios:" in content, f"Missing :folios: frontmatter in {track_path}"
+                assert ".. folio::" not in content, f"Inline .. folio:: found in {track_path}"
                 assert ":tracks:" in content
+                if track_file == "index.rst":
+                    assert ":excerpt:" in content, f"Missing :excerpt: in {track_path}"
 
     # Verify legacy anchors preserved on containers
     liber_i_content = (sphaerica_dir / "liber_i" / "index.rst").read_text(encoding="utf-8")

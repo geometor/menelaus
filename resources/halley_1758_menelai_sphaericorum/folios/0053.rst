@@ -1,0 +1,25 @@
+:folio: 0053
+:page: 37
+:book: I
+:section: Prop. XXX
+:title: Prop. XXX (continued) and Corollaria 1–2
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+gulus ``ΒΖΔ``, hoc est ``ΒΑΔ``, & restabit angulus ``ΔΖΓ`` major angulo ``ΒΓΔ``; adeoque arcus ``ΔΓ`` major erit arcu ``ΔΖ``. Sed ``ΔΖ`` aequalis est arcui ``ΑΔ``; quare ``ΔΓ`` major est arcu ``ΑΔ``. Q. E. D.
+
+Quod si arcus ``ΒΔ`` diviserit arcum ``ΑΓ`` in portiones aequales: dico angulum ``ΑΒΔ`` majorem esse angulo ``ΔΒΓ``.
+
+Quoniam enim ``ΒΓ`` major est ipso ``ΑΒ``, ponatur ``ΒΖ`` aequalis ipsi ``ΑΒ``, & ducatur arcus ``ΑΖ``. Jam quia duo anguli ``ΓΑΒ``, ``ΒΓΑ`` sunt minores duobus rectis, & angulus ``ΒΑΖ`` aequalis est angulo ``ΒΖΑ``; sunt autem duo anguli ``ΒΖΑ``, ``ΖΑΓ`` aequales angulo ``ΓΑΒ``: erunt tres anguli ``ΒΖΑ``, ``ΖΑΓ``, ``ΒΓΑ`` simul sumpti minores duobus rectis. Verum duo anguli ``ΒΖΑ``, ``ΑΖΓ`` sunt aequales duobus rectis; quare, sublato communi ``ΒΖΑ``, erit reliquus angulus ``ΑΖΓ`` major duobus reliquis ``ΖΑΓ``, ``ΒΓΑ``; ac proinde (*per 20*\ :sup:`m` *hujus*) erit arcus de puncto ``Ζ`` ad bisectionem arcus ``ΑΓ`` ductus minor dimidio ipsius ``ΑΓ``: quapropter arcus ``ΔΖ`` minor est quam ``ΑΔ``, & ``ΑΒ`` aequalis est ipsi ``ΒΖ``, ``ΒΔ`` vero communis: proinde (*per 8*\ :sup:`m` *hujus*) angulus ``ΑΒΔ`` major erit angulo ``ΔΒΖ``. Q. E. D.
+
+*Coroll. 1. Si vero trianguli latera simul sumpta majora sint semicirculo, & ex angulo ab iisdem contento ducatur arcus angulum illum bifariam dividens; è contra, segmentum majus tertii lateris adjacebit lateri trianguli minori, minus majori.*
+
+*Coroll. 2. Quod si, iisdem positis, arcus eductus latus tertium bifariam diviserit; major pars anguli divisi majori trianguli lateri adjacebit, minor minori.*
+
+*Iisdem positis, sive angulus, sive latus eidem subtensum bifariam secetur arcu ab angulo prodeunte; erunt trianguli latera angulum illum continentia simul sumpta majora duplo arcus bisecantis.*
+
+In triangulo ``ΑΒΓ`` sit primo arcus ``ΑΓ`` bifariam sectus arcu ``ΒΔ`` ex angulo ``Β`` educto: dico duos arcus ``ΑΒ``, ``ΒΓ`` simul sumptos majores esse duplo arcûs ``ΒΔ``.
+
+Producantur arcus ``ΒΔ``, ``ΒΓ`` ad occursum in puncto ``Ε``, & per jam demonstrata (*in 29*\ :sup:`ma` *huj.*) erit arcus ``ΒΔ`` minor quadrante, adeoque ``ΔΕ`` major erit quam ``ΒΔ``. Fiat ``ΔΙ`` aequalis ipsi ``ΒΔ``, & ducatur ``ΓΙ`` arcus circuli magni. Itaque quoniam arcus ``ΓΔ`` aequalis est ipsi ``ΔΑ``, & ``ΔΒ`` ipsi ``ΔΙ``, & duo anguli ``ΑΔΒ``, ``ΓΔΙ`` aequales; erit arcus ``ΓΙ`` aequalis arcui ``ΑΒ``. Adjiciatur utrinque

@@ -1,0 +1,15 @@
+:folio: 0068
+:page: 52
+:book: II
+:section: Prop. III
+:title: Prop. III (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*intra triangulum, per quod ducatur ad latus reliquum angulo illi subtensum duo arcus circulorum magnorum, qui cum eodem angulos angulis trianguli reliquis contineant respective aequales: erit utrumque latus figurae quadrilaterae apud verticem trianguli, è lateribus ejus à ductis arcubus abscissum, minus latere eidem opposito.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sit angulus ``Β`` non major recto; utrumque vero latus ``ΑΒ``, ``ΒΓ`` sit quadrante minus, & è sumpto puncto ``Δ`` educatur (*per praeced*) arcus circuli magni ``ΘΔΖ``, qui faciat angulum ``ΔΖΓ`` aequalem angulo ``Α``; transeat etiam per ``Δ`` arcus ``ΕΔΙ``, constituens angulum ``ΔΕΖ`` aequalem angulo ``Γ``: dico quod duo latera quadrilateri ``ΘΒ``, ``ΙΒ``, quae abscissa sunt è lateribus trianguli, minora sunt lateribus iisdem oppositis; nempe quod arcus ``ΒΘ`` minor est arcu ``ΔΙ``, & arcus ``ΒΙ`` minor quam ``ΘΔ``. Conspicuum autem est, quod, si ``ΖΔ``, ``ΔΕ`` ulterius producerentur, convenient cum ipsis ``ΑΒ``, ``ΒΓ`` supra quadrilaterum, ut in figura videre est.
+
+Producantur itaque ``ΓΒ``, ``ΕΙ`` ad occursum in ``Κ``, & ``ΑΒ``, ``ΖΘ`` ad occursum in ``Λ``, & ducatur ``ΒΔ`` arcus circuli magni. Jam quoniam angulus ``ΔΖΕ`` aequalis est angulo ``Α``, erunt arcus ``ΑΛ``, ``ΛΖ`` simul sumpti (*per* 10\ :sup:`m` I. *huj*) aequales semicirculo; adeoque ``ΒΛ``, ``ΛΔ`` simul sunt minores semicirculo: unde (*per* 10\ :sup:`m` I. *huj.*) angulus ``ΙΒΔ`` major erit angulo ``ΒΔΛ``. Ac pari argumento, cum ``ΒΚ``, ``ΚΔ`` sint minores semicirculo, erit angulus ``ΘΒΔ`` major angulo ``ΒΔΚ``; adeoque totus angulus ``ΘΒΙ``, quem supponimus recto non majorem, major erit angulo ``ΘΔΙ``: ac proinde anguli ``ΘΒΙ``, ``ΘΔΙ`` simul sumpti erunt minores duobus rectis. Quoniam vero in omni triangulo Sphaerico tres anguli (*per* 11\ :sup:`m` *huj.*) sunt majores duobus rectis, patet quatuor angulos quadrilateri majores esse quatuor rectis: cum autem demonstratum sit duos angulos ad ``Β`` & ``Δ`` minores esse duobus rectis; erunt duo reliqui anguli ``ΒΘΔ``, ``ΒΙΔ`` majores duobus rectis. Habent igitur duo triangula ``ΘΒΔ``, ``ΒΔΙ`` arcum ``ΒΔ`` communem utrique; &, per jam dicta, angulus

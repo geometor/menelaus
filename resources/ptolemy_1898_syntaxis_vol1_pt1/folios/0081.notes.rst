@@ -1,0 +1,36 @@
+Folio 0081 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 71.
+- **Running header**: ``ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ Α΄.`` (centered) | ``71`` (top right); omitted from ``0081.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15``, ``20`` printed in the right margin (24 lines total).
+- **Section boundaries**:
+  - Lines 1–13 state and prove the first circular chord-ratio lemma, ending ``ὅπερ ἔδει δεῖξαι.``
+  - Lines 14–24 open its converse corollary (given total arc ``ΑΓ`` and the ratio ``crd(2·ΑΒ) : crd(2·ΒΓ)``, both arcs ``ΑΒ`` and ``ΒΓ`` are given).
+- **Diagrams**:
+  - ``0081.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0081.g1.svg``): circle ``ΑΒΓ`` on the left beside lines 14–22 with center ``Δ``, radius ``ΑΔ``, chord ``ΑΕΓ``, vertical radius ``ΔΕΒ``, and perpendicular ``ΔΖ`` dropped from center ``Δ`` onto chord ``ΑΕΓ``. Pre-existing ``0081.json`` graphics array preserved verbatim.
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's bracketed citation ``[Eucl. VI, 4]`` (line 8).
+  - Rejoined line-end hyphenated words: ``ἡμί-σεια`` (lines 10–11), ``ἐκτεθεί-σης`` (lines 20–21).
+- **Cross-folio continuity**:
+  - Opens at a fresh paragraph continuing the setup from p. 70 (``0080``).
+  - Ends mid-sentence at line 24 (``... ἥ τε ὑπὸ ΑΔΖ``), continuing directly on p. 72 (``0082``) line 1 (``γωνία τὴν ἡμίσειαν αὐτῆς...``).
+
+Heiberg Critical Apparatus (p. 71)
+----------------------------------
+
+- **1.** ``τῆς — 2. ΒΓ] mg. BC³, τῆς ΒΓ etiam in textu BC.``
+- **3.** ``πρός] supra scr. D³.``
+- **6.** ``εὐθεῖα] corr. ex εὐθείας D.``
+- **8.** ``ΕΓ] τὴν ΕΓ D.`` | ``ὁ (alt.)] om. D.``
+- **9.** ``τῆς (pr.)] corr. ex τῇ D³.``
+- **10.** ``περιφερείας] supra scr. D.``
+- **12.** ``ΕΓ] τὴν ΕΓ D.``
+- **13.** ``ΒΓ] ΓΒ D.`` | ``ὅπερ ἔδει δεῖξαι] supra scr. D³.``
+- **14.** ``δ’] comp. ins. D³.``
+- **15.** ``ΑΓ] corr. ex ΓΑ D³.`` | ``Post ὅλη del. ἡ D³.``
+- **17.** ``τήν] τ- e corr. C.``
+- **18.** ``ΒΓ] corr. ex ΓΒ D³.``
+- **19.** ``καί] ins. D³.``
+- **23.** ``ΑΕΓ] corr. ex ΔΕΓ BC².``

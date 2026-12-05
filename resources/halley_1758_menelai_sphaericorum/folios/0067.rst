@@ -1,0 +1,19 @@
+:folio: 0067
+:page: 51
+:book: II
+:section: Prop. II, Scholion, & Prop. III
+:title: Prop. II (continued), Scholion, and Prop. III. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+medio inter eos, erit saltem alter ex arcubus ``ΑΒ``, ``ΒΓ`` major arcu ``ΒΖ``: ac si fuerit ``ΒΓ`` major arcu ``ΒΖ``, manifestum est ``ΑΒ``, ``ΒΖ`` simul minores esse semicirculo. Etiamsi vero ``ΒΓ`` non fuerit major quam ``ΒΖ``, supponitur tamen ``ΑΒ`` minor quadrante, qui quidem major est quam ``ΒΖ``: quare ``ΑΒ``, ``ΒΖ`` simul sumpti minores sunt semicirculo, atque adeo angulus exterior ``ΒΖΓ`` major est angulo ``Α``. Arcus igitur de puncto ``Δ`` eductus ad arcum ``ΑΓ``, ac cum eodem angulum continens aequalem angulo ``Α``, cadet inter puncta ``Ζ``, ``Α``; ac proinde arcus ``ΚΔ`` productus occurret arcui ``ΒΓ``. Q. E. D.
+
+SCHOLION.
+
+*Non video quid opus sit tantis ambagibus in re facili & manifesta. Etenim in omni casu, & quocunque modo sumatur punctum* ``Δ``, *vel in arcu* ``ΒΓ``, *vel intra vel extra triangulum, in spatio omni interjacente circulum majorem* ``ΑΓ`` *& minorem ipsi* ``ΑΓ`` *parallelum, quem contingit circulus* ``ΑΒ``, *possumus arcum per* ``Δ`` *ducere qui cum arcu* ``ΑΓ`` *contineat angulum aequalem angulo* ``Α``. *Sit enim* ``Ζ`` *polus arcus* ``ΑΓ``: *& polo* ``Ζ``, *intervallo* ``ΖΔ``, *describatur arcus circuli minoris, qui, cum inter dictos parallelos sit, necessario occurret arcui* ``ΑΒ``, *si opus sit producto. Occurrat in puncto* ``Ε``. *Dein fiat arcus* ``ΔΗ`` *ipsi* ``ΑΕ`` *aequalis, & describatur arcus circuli magni* ``ΔΗ``: *dico angulum* ``ΔΗΓ`` *aequalem esse angulo* ``ΒΑΓ``. *Demissis enim ad arcum* ``ΑΓ`` *normalibus* ``ΕΘ``, ``ΔΚ``; *ex* 12\ :sup:`ma` I. *hujus, constabit triangula* ``ΑΕΘ``, ``ΗΔΚ`` *per omnia aequalia esse.*
+
+PROP. III. THEOR.
+
+*Si trianguli Sphaerici angulus aliquis non major fuerit recto, ac fuerit utrumque latus angulum illum continens circuli quadrante minus; ac si capiatur punctum*

@@ -1,0 +1,17 @@
+:folio: 0090
+:page: 74
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 74)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*gulus* ``Α`` *datus erit. Nec video an leviori opera haec omnia accuratè definiri queant. Observandum tamen duos illos angulos* ``Α`` *una cum angulo* ``Γ`` *simul sumptos conficere angulum rectum: cujus rei demonstrationem nondum assecutus sum.*
+
+*Si vero angulus* ``Α`` *aequalis vel minor fuerit angulo* ``Γ``, *eadem ipsa evenient quae in prius descriptis, sed absque interveniente Diorismo. Nam si punctum* ``Β`` *motu aequabili feratur per arcum* ``ΓΒΛ``, *velocitas puncti* ``Α`` *continuo augebitur, ac proinde arcus, velocitatibus illis aequalibus temporibus descripti, quo longius absunt à puncto* ``Γ``, *eo majores fiunt: id quod à* Menelao *in 4*\ :sup:`ta` *& 9*\ :sup:`na` *hujus docetur. Idem etiam dicendum, si angulus* ``Γ`` *fuerit obtusus,* ``Α`` *vero minor eo qui ipsi* ``Γ`` *deinceps est. Arcus autem divisus* ``ΒΓ``, *in utroque casu, major esse nequit eo cujus sinus est ad radium sicut sinus anguli* ``Α`` *ad sinum anguli* ``Γ``, *existente scilicet arcu* ``ΑΒ`` *quadrante circuli.*
+
+*Restat jam ut paucula subjiciam de altera parte harum Propositionum; nempe quod si capiantur duo arcus aequales in latere trianguli majore, ac ducantur ad basim arcus cum eadem angulos aequales constituentes, erunt duo extremi ex his ductis arcubus simul sumpti minores duobus intermediis: E contra vero, si sumantur arcus illi è minore latere, erunt arcus extremi majores intermediis simul sumptis. Horum prius verum quidem est in omni casu absque limite, nec refert an angulus* ``Β`` *fuerit obtusus vel acutus, aut* ``ΒΓ`` *major vel minor quadrante, modo angulus* ``Α`` *major sit angulo* ``Γ``. *In altero vero ubi angulus* ``Γ`` *major est angulo* ``Α``, *sive* ``Γ`` *obtusus fuerit vel acutus, arcus indivisus & è quatuor ductis maximus non major esse potest quadrante, eoque necessario minor est arcus divisus* ``ΒΓ``, *uti recte monitum est in ultima parte* Prop. VII\ :sup:`mae` *hujus.*
+
+*Denique si capiantur in basi duo arcus aequales, ac ducantur ad latus alterutrum cujuscunque trianguli Sphaerici qua-*

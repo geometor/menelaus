@@ -1,0 +1,15 @@
+Folio 0030 — Philological Notes
+===============================
+
+- **Printed page number:** ``14`` (top left).
+- **Running header:** ``Menelai Alexandrini`` (italic, centered at head).
+- **Quire signature / catchword:** No signature; catchword ``erit`` at bottom right.
+- **Section / boundaries:**
+  - Concludes **Prop. XIII** (right-angle case), ending with ``Q. E. D.``
+  - Opens **PROP. XIV. THEOR.** (ASA spherical triangle congruence: enunciation, ekthesis, and beginning of the right-angle case; continues on folio ``0031``, p. 15).
+- **Diagrams / non-text elements:** One full-width woodcut diagram placed in the lower third of the page (interrupting the hyphenated word ``pro-`` / ``ducatur``, not yet calibrated as ``.g*.svg``): two right spherical triangles ``ΑΒΓ`` and ``ΔΕΖ`` whose bases ``ΑΓ`` and ``ΔΖ`` are produced to poles ``Θ`` and ``Η`` of ``ΑΒ`` and ``ΔΕ``, with quadrant arcs ``ΘΒ`` and ``ΗΕ`` drawn; labels ``Β``, ``Α``, ``Γ``, ``Θ`` and ``Ε``, ``Δ``, ``Ζ``, ``Η``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``inſiſtunt``, ``ſuper``, ``ſegmenta``, ``ſunt``, ``ſint``, ``ſe``, ``unuſquiſque``, ``ſuo``, ``manifeſtum``, ``eſſe``, ``Si``, ``reliquuſque``, ``ſit``, ``ipſi``, ``ſi``, ``tranſibit``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualium``, ``æqualia``, ``æquales``, ``æqualem``, ``æqualis``, ``junctæ``, ``Sphærica``.
+  - Preserved orthography: ``à punctis``, ``(*per eandem* 11\ :sup:`m` II. *Theod.*)``, ``(*ex* 4\ :sup:`ta` *hujus*)``, uppercase Greek point letters in double backticks.
+- **Cross-folio continuity:** Opens mid-sentence with ``insistunt igitur`` completing ``per polos circuli ΕΔ:`` from folio ``0029`` (p. 13). Ends mid-sentence with ``ideo reliquus arcus ΘΓ aequalis``, continued by ``erit`` on folio ``0031`` (p. 15).

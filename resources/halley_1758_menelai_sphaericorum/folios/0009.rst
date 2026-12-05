@@ -1,0 +1,20 @@
+:folio: 0009
+:page: [i]
+:book: Praefatio
+:section: Praefatio
+:title: Benevolo Lectori — Praefatio Georgii Costard (p. [i])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+BENEVOLO LECTORI.
+=================
+
+EUCLIDEM, qui Mathematicorum Agmen ducit, à Viro Doctissimo Davide Gregorio, Astronomiae Professore Saviliano longe Celeberrimo A.D. 1703. editum, sequebantur Apollonii Pergaei Libri de *Sectione Rationis & Spatii*; quos conclamatos habitos, tandem ex Arabico MS. Latine verterat, ac restituerat A.D. 1706, Vir omni Laude major Edm. Halleius, Gregorii Collega conjunctissimus. [*]_ Anno proxime sequenti, Auctorem hunc exceperunt Theodosii Sphaerica, quorum Editionem curavit Jos. Hunt, Collegii Balliolensis Magister Dignissimus.
+
+Preli Oxoniensis exornandi Studio, ad hunc modum excitato, A.D. 1710 sequebatur Apollonius Pergaeus, cum Pappi Alexandrini Lemmatibus, & Eutocii Ascalonitae Commentarijs locupletatus. His accedebat Serenus Antissensis de Sectione Cylindri & Coni. Horum Editionem curavit Vir summus, supra memoratus, Edm. Halleius.
+
+Quo Consilio, & quibus hortantibus, Opus illud nobile suscepit, ipse satis inter praefandum aperuit. Ejusdem Studiis & Vigiliis *Menelaum* hunc nostrum debet Respublica Mathematica, quem, (licet eo ipso curante Typis Academicis *integrum* expressum) in Lucem nondum prodiis-
+
+.. [*] A. D. 1707.

@@ -1,0 +1,13 @@
+Folio 0079 — Philological Notes
+===============================
+
+- **Printed page number:** ``63`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** No quire signature; catchword ``duos`` at bottom right.
+- **Section / boundaries:** Concludes the main proof of Book II, Prop. VII (``ΒΔ > ΕΖ``, ending with ``Q. E. D.``), followed by Halley's italicized editorial supplement marked with marginal quotation marks on every line (*His praemonstratis, quod in propositione sexta omissum videatur...*) and the opening of its two-part proof.
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 4–14), depicting spherical triangle ``ΓΒΑ`` with ``ΒΑ`` extended to ``Μ``, ``ΘΕ`` extended to ``Ν``, points ``Γ, Ζ, Ε, Δ, Β`` on ``ΓΒ``, ``Γ, Κ, Θ, Ι, Λ, Α`` on ``ΓΑ``, and auxiliary arcs ``ΒΛ, ΒΙ, ΛΜ, ΖΘ, ΖΝ, ΕΧΠ, ΝΠ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``Manifeſtum``, ``eſſe``, ``eſt``, ``ſunt``, ``ipſi``, ``ſed``, ``præmonſtratis``, ``propoſitione``, ``ſexta``, ``omiſſum``, ``demonſtrare``, ``ſi``, ``diviſum``, ``indiviſo``, ``indiviſum``, ``oppoſito``, ``reliquis``, ``iiſdem``, ``poſitis``, ``ſimul``, ``ſumptis``, ``abſciſſus``, ``ſit``, ``ſub``, ``ſumpti``, ``ſuperant``, ``ipſos``, ``ipſis``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``æquales``, ``præmonſtratis``, ``Sphærico``, ``æqualibus``.
+  - Preserved orthography: ``&``, ``è``, ``Q. E. D.``. The editorial paragraph (lines 22–30) is set in italic with opening double quotation marks (``“``) repeated in the left margin of all nine lines; rendered in rST with opening/closing double quotes around the italicized paragraph.
+- **Cross-folio continuity:** Opens mid-word (``re``) completing ``qua-`` from folio ``0078`` (p. 62); ends mid-sentence (``Cum autem duo triangula ΓΛΧ, ΑΙΔ``), continued by ``duos`` on folio ``0080`` (p. 64).

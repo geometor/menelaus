@@ -3,6 +3,7 @@
 :canonical_id: III.10
 :breadcrumb_title: Proposition III.10 (Summary)
 :folio: halley_1758_menelai_sphaericorum:0111
+:folios: halley_1758_menelai_sphaericorum:0111, halley_1758_menelai_sphaericorum:0112
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-10-summary:
@@ -11,9 +12,6 @@ Analytical Summary: The Orthic Axis & Triple Menelaus Proof
 ===========================================================
 
 .. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.10*
-
-.. folio:: halley_1758_menelai_sphaericorum:0111
-   :page: 95
 
 1. Deductive Architecture of Menelaus's Masterpiece
 ---------------------------------------------------

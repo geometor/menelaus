@@ -1,0 +1,23 @@
+Folio 0040 Notes (p. 24)
+========================
+
+- **Running header**: ``24`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 24.
+- **Quire signature**: none.
+- **Catchword**: ``ΔΕΓ;`` (bottom right), continuing ``aequales igitur sunt anguli ΔΕΒ,`` onto p. 25 (folio 0041).
+- **Proposition / section boundaries**:
+  - Conclusion of Book I, Prop. XIX (lines 1–3, ending ``Q. E. D.``).
+  - Opening of ``PROP. XX. THEOR.``: italicized enunciation (all three cases of the median to the base), ecthesis/diorismos for Case 1 (``∠Β = ∠Α + ∠Γ``), construction, and first part of the proof (continued onto p. 25).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside the demonstration of Prop. XX, showing spherical triangle ``ΑΒΓ`` with midpoints ``Δ`` on ``ΑΓ`` and ``Ε`` on ``ΒΓ``, median ``ΒΔ``, transversal ``ΕΔΖ``, and extended arcs ``ΒΕΓΙ`` and ``ΑΖΙ`` meeting at ``Ι``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & paleographic notes**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *ſumptis*, *ſubtenſum*, *baſis*, *tranſeat*, *Oſtenſus*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Sphaerico*, *aequalis*, *aequales*).
+  - Grave accent preserved in *à* (``ac à majori angulo``); ampersands (`&`) preserved verbatim.
+  - Line 18–19 sets the clause ``*ad* Ζ, *ita ut* ΔΖ *sit aequalis ipsi*`` in italics in the print (likely an editorial supplement by Halley); preserved in italics.
+  - Line 35 prints a stray italic *angulo* in ``hoc est ΑΖΔ angulo ΔΕΒ`` (normalized to roman as a compositor wrong-font slip).
+  - Line 22–23 prints a period before lowercase ``qui`` (``basi ΑΖ. qui ΕΓ aequalis est ipsi ΕΒ;``); preserved verbatim.
+  - Superscript citations normalized as ``(*per 4*\ :sup:`m.` *huj.*)``, ``(*per eandem 4*\ :sup:`tam`)``, ``(*ex hypoth.*)``, and ``(*per 2*\ :sup:`m` *hujus*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0039 (p. 23): ``Sed arcus ΑΙ aequalis est arcui`` / ``ΔΕ; ...``.
+  - Ends mid-sentence at ``aequales igitur sunt anguli ΔΕΒ,``, continuing ``ΔΕΓ; ...`` on folio 0041 (p. 25).

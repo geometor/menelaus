@@ -1,0 +1,20 @@
+Folio 0061 Notes (p. 45)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``45`` (top right).
+- **Printed page number**: 45.
+- **Quire signature**: none.
+- **Catchword**: ``ΙΘ, at-`` (bottom right), continuing onto p. 46 (folio 0062).
+- **Proposition / section boundaries**:
+  - Begins Book I, ``PROP. XXXIV. THEOR.`` (enunciation, setting-out, and main body of proof; finishes on folio 0062).
+- **Diagrams**: One geometric diagram set into the right margin beside the middle of the third paragraph, showing spherical triangle ``ΑΒΓ`` with base points ``Δ``, ``Θ``, ``Ζ``, ``Ε``, median ``ΒΖ`` produced to ``Ι``, and arcs ``ΒΔ``, ``ΒΕ``, ``ΑΙ``, ``ΔΙ``, ``ΘΙ``. Points labeled ``Β``, ``Α``, ``Δ``, ``Θ``, ``Ζ``, ``Ε``, ``Γ``, ``Ι``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *ſemicirculo*, *abſcindent*, *ſumpti*, *ſint*, *ipſis*, *oſtendimus*, *Demonſtravimus*, *eſſe*, *ſunt*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Sphaerico*, *inaequalia*, *aequales*, *inaequales*, *praecedente*, *aequalis*).
+  - Accents preserved verbatim: *utrâque*, *è lateribus*.
+  - Neuter *majus* (``ΒΓ majus quam ΑΒ``, agreeing with implied *latus*) preserved verbatim.
+  - Superscript ordinals normalized as ``(*per 14*\ :sup:`m` *hujus*)``, ``(*per 6*\ :sup:`m` *hujus*)``, and ``(*per 1*\ :sup:`m` *III. Theod.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Begins cleanly with ``PROP. XXXIV. THEOR.``
+  - Ends mid-sentence (``arcus ΔΙ major est arcu``) with catchword ``ΙΘ, at-`` continuing onto folio 0062 (p. 46).

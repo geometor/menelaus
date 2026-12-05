@@ -1,0 +1,17 @@
+:folio: 0063
+:page: 47 [misprinted 67]
+:book: I
+:section: Prop. XXXV & Scholion
+:title: Prop. XXXV (continued), Corollarium, and Scholion (End of Book I)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΒΔ`` simul majores esse duplo arcus ``ΒΖ``. Atqui ``ΒΔ``, ``ΒΕ`` simul aequales sunt ipsis ``ΑΒ``, ``ΒΓ``; quare ``ΑΒ``, ``ΒΓ`` majores sunt duplo ipsius ``ΒΖ``: & ``ΒΓ`` major est quam ``ΑΒ``, ac proinde quam ``ΒΖ``. Sunt autem ``ΒΖ``, ``ΖΙ`` aequales; quare ``ΖΙ`` minor est quam ``ΒΓ``. Verum ``ΑΙ`` major est quam ``ΒΓ``, quare possibile est ut ducatur à puncto ``Ι`` ad arcum ``ΑΖ`` arcus qui cadat inter puncta ``Α``, ``Ζ``, ipsique ``ΒΓ`` aequalis. Sit ille arcus ``ΙΘ``; & erit (*per 4*\ :sup:`m` *huj.*) ``ΘΖ`` aequalis ipsi ``ΖΓ``. Arcus autem ``ΖΔ`` ipsi ``ΖΕ`` aequalis est. Restabit igitur ``ΔΘ`` ipsi ``ΕΓ`` aequalis; unde manifestum erit arcum ``ΑΔ`` majorem esse arcu ``ΕΓ``. Et (*per 32*\ :sup:`m` *huj.*) constabit angulum ``ΑΒΔ`` majorem esse angulo ``ΑΙΔ``, multoque majorem angulo ``ΘΙΔ``. Sed angulus ``ΘΙΔ`` aequalis est angulo ``ΕΒΓ`` (quoniam anguli ``ΖΒΓ``, ``ΖΙΘ``; ``ΖΒΕ``, ``ΖΙΔ`` sunt respective aequales, adeoque & reliquus ``ΕΒΓ`` reliquo ``ΘΙΔ`` aequalis) quare angulus ``ΑΒΔ`` major est angulo ``ΕΒΓ``. Q. E. D.
+
+*Coroll. Quod si latera trianguli majora fuerint semicirculo, tum angulus major, tum arcus abscissus major, erit apud latus majus. Quae omnia manifesta erunt, si producantur arcus* ``ΑΒ``, ``ΒΔ``, ``ΒΕ``, ``ΒΓ`` *ad occursum.*
+
+SCHOLION.
+
+*Propositio* XXX. *eamque subsequentes quinque, locum habent etiam in triangulis planis rectilineis; id quod proclive esset demonstrationibus propriis in singulis comprobare. In praesentiarum sufficiat indicasse triangula Sphaerica minima formam rationemque habere triangulorum planorum; unde manifestum est eadem omnia quae in dictis propositionibus de Sphaericis demonstrata dedit* Menelaus, *etiam de Planis non minus vera esse.*

@@ -1,0 +1,19 @@
+:folio: 0071
+:page: 55
+:book: II
+:section: Prop. IV–V
+:title: Prop. IV (continued) and Prop. V. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+Fiat ``ΙΛ`` ipsi ``ΚΓ`` aequalis, & ducatur arcus ``ΛΜΝ`` continens cum ``ΑΓ`` angulum ``ΑΛΜ`` aequalem angulo ``Γ``. Itaque quoniam ``ΙΛ`` aequalis est ipsi ``ΓΚ``, & anguli qui sunt super arcus aequales, sunt in utroque triangulo ``ΖΓΚ``, ``ΜΛΙ`` respective aequales; erit (*per* 14\ :sup:`m` I. *hujus*) ``ΓΖ`` ipsi ``ΛΜ`` aequalis. Cum autem ``ΓΚ``, ``ΛΙ``, & ``ΚΘ``, ``ΑΙ`` sunt aequales, erit ``ΓΘ`` ipsi ``ΑΛ`` aequalis, adeoque & ``ΛΝ`` ipsi ``ΓΕ``. At vero ``ΓΖ`` aequalis est ipsi ``ΛΜ``; quare ``ΜΝ`` aequalis est ipsi ``ΖΕ``. Sed (*per* 3\ :sup:`m` II. *huj.*) ``ΜΝ`` major est quam ``ΒΔ``; quare ``ΕΖ`` major est quam ``ΒΔ``.
+
+Dico quoque quod ``ΑΒ``, ``ΖΚ`` simul sunt minores ipsis ``ΔΙ``, ``ΕΘ``. Nam cum ``ΒΔ`` minor est quam ``ΕΖ``, adjecto utrinque ``ΔΕ``, erit totus ``ΒΕ`` minor arcu ``ΔΖ``. Addatur utrinque communis ``ΖΓ``, & erunt arcus ``ΒΕ``, ``ΖΓ`` simul minores arcu ``ΔΓ``. His adjiciatur utrinque arcus ``ΓΕ``, & erunt arcus ``ΒΓ``, ``ΓΖ`` simul minores ipsis ``ΔΓ``, ``ΓΕ`` simul sumptis. Sed ``ΒΓ`` aequalis est ipsi ``ΒΑ``, & ``ΓΖ`` ipsi ``ΖΚ``; uti ``ΔΓ`` ipsi ``ΔΙ``, atque ``ΕΓ`` arcui ``ΘΕ``: quapropter ``ΑΒ``, ``ΖΚ`` simul minores sunt ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis. Q. E. D.
+
+PROP. V. THEOR.
+
+*Si in triangulo Sphaerico aliquis ex angulis non major fuerit recto; & arcus ipsum continentes fuerint inaequales, nec major eorum excesserit quadrantem; & si capiantur in basi utcunque duo arcus aequales, à quorum terminis ducantur arcus circulorum magnorum ad arcum majorem, continentes cum basi angulos aequales contento sub basi & arcu reliquo: abscindent hi arcus ex arcu majori segmenta inaequalia, quorum majus erit illud quod propius distat à basi. Et erit arcus indivisus, una cum eo qui adjacet angulo trianguli eidem opposito simul sumpto, minor duobus reliquis arcubus intermediis.*
+
+In triangulo Sphaerico ``ΑΒΓ``, sit angulus ``Β`` non major recto, & sit ``ΒΓ`` major quam ``ΑΒ``, sed non major quartâ circuli; & in ``ΑΓ`` capiantur duo arcus aequales ``ΑΔ``, ``ΕΖ``, & ducantur arcus ``ΔΙ``, ``ΕΘ``, ``ΖΚ``, continentes cum ``ΑΓ`` angulos aequales angulo ``Α``. dico quod arcus ``ΙΒ`` minor est arcu ``ΘΚ``; quodque arcus ``ΑΒ``, ``ΖΚ`` simul minores sunt ipsis ``ΔΙ``, ``ΕΘ`` simul sumptis.

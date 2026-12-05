@@ -1,0 +1,20 @@
+Folio 0073 Notes (p. 57)
+========================
+
+- **Running header**: *Sphaericorum* Lib. II. (centered), ``57`` (top right).
+- **Printed page number**: 57.
+- **Quire signature**: ``H`` (centered at bottom).
+- **Catchword**: ``cus`` (bottom right), completing the split word ``ar-`` at the end of the last line onto p. 58 (folio 0074).
+- **Proposition / section boundaries**:
+  - Begins Book II, ``PROP. VI. THEOR.`` (enunciation, setting-out, and opening of proof; continues onto folio 0074).
+- **Diagrams**: One geometric diagram set into the right margin beside the setting-out paragraph, depicting spherical triangle ``ΑΒΓ`` with division points ``Δ``, ``Ε``, ``Ζ`` on ``ΒΓ``, equal-angle arcs ``ΔΙ``, ``ΕΘ``, ``ΖΚ`` to base ``ΑΓ``, auxiliary arc ``ΛΜΝ`` meeting ``ΑΒ`` at ``Ν``, and point ``Χ`` on ``ΜΝ`` with arc ``ΧΠ`` to ``ΑΓ``. Points labeled ``Β``, ``Δ``, ``Ε``, ``Ζ``, ``Ν``, ``Χ``, ``Μ``, ``Α``, ``Π``, ``Ι``, ``Θ``, ``Λ``, ``Κ``, ``Γ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *arcuſque*, *ipſum*, *exceſſerit*, *abſcindantur*, *baſim*, *conſtituentes*, *baſi*, *abſcindent*, *ſegmenta*, *indiviſo*, *diviſus*, *oppoſito*, *ſimul*, *ſumptis*, *ſit*, *ſint*, *ipſis*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Sphaerico*, *inaequales*, *aequales*, *inaequalia*, *inaequalia*, *aequalis*, *aequalem*).
+  - Grave accents preserved verbatim: *à quorum*, *è basi*, *è contra*.
+  - Halley's editorial supplements (the case where the divided side is smaller than the undivided side) are marked in the 1758 print by running opening quotation marks (``“``) at the left edge of each printed line (lines 13–16 of the enunciation and lines 12–15 of the setting-out). In continuous prose, the opening ``“`` is retained at the beginning of each flagged clause and the running line-initial marks are documented here.
+  - Citation normalized as ``(*per* 14\ :sup:`m` I. *hujus*)``.
+  - Uppercase Greek point letters wrapped in double backticks (including ``Θ``, ``Λ``).
+- **Cross-folio continuity**:
+  - Begins cleanly with ``PROP. VI. THEOR.``
+  - Ends mid-word (``ar-``) with catchword ``cus`` continuing onto folio 0074 (p. 58).

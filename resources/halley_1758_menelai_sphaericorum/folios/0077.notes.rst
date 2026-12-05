@@ -1,0 +1,13 @@
+Folio 0077 — Philological Notes
+===============================
+
+- **Printed page number:** ``61`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``latus`` at bottom right.
+- **Section / boundaries:** Concludes Book II, Prop. VI (final sub-case proving ``ΕΚ + ΔΙ > ΑΒ``, ending with ``Q. E. D.``), followed by Halley's editorial note on the Arabic subdivision (*Propositio haec apud Arabes in quinque diversas subdivisa est, earumque ultima XIIIma habetur.*), and opens ``PROP. VII. THEOR.`` (enunciation begins and continues onto folio ``0078``, p. 62).
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 5–13), depicting spherical triangle ``ΑΒΓ`` with points ``Β, Ε, Δ, Γ`` on side ``ΒΓ``, ``Α, Μ, Κ, Ι, Γ`` on base ``ΑΓ``, arcs ``ΒΜ, ΒΚ, ΕΚ, ΔΙ``, extension ``ΙΔΝ``, and auxiliary triangles ``ΓΔΝ``, ``ΓΔΛ``, ``ΓΔΠ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``conſtabit``, ``eſſe``, ``ipſique``, ``caſurum``, ``eſt``, ``obtuſus``, ``ſit``, ``ipſi``, ``ſunt``, ``ſimul``, ``ſumpti``, ``ſuperant``, ``Propoſitio``, ``diverſas``, ``ſubdiviſa``, ``ipſum``, ``ſi``, ``baſim``, ``baſi``.
+  - Ligatures (``æ`` -> ``ae``): ``præcedentibus``, ``æquales``, ``æqualem``, ``æqualia``, ``æqualis``, ``hæc``, ``Sphærici``, ``inæqualia``.
+  - Preserved orthography: ``&``, ablative circumflexes ``quartâ``, ``eâ``, abbreviated citation ``I. huj.`` alongside ``I. hujus``, comma after ``adeoque,`` (line 28), ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence (``arcus ΒΚ major quam ΝΓ.``) continuing ``erit`` from folio ``0076`` (p. 60); ends mid-sentence inside the italicized enunciation of Prop. VII (``fuerit autem reliquum illud``), continued by ``latus`` on folio ``0078`` (p. 62).

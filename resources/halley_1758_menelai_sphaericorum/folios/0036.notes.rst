@@ -1,0 +1,20 @@
+Folio 0036 Notes (p. 20)
+========================
+
+- **Running header**: ``20`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 20.
+- **Quire signature**: none.
+- **Catchword**: ``cus`` (bottom right), continuing ``ar-`` / ``cus`` onto p. 21 (folio 0037).
+- **Proposition / section boundaries**:
+  - Continuation of Book I, Prop. XVIII (begins on p. 19, folio 0035): concludes the diorismos/statement of the three cases, demonstrates Case 1 (``ΑΓ + ΕΖ =`` semicircle, proving ``ΑΒ = ΔΕ`` and ``ΔΖ > ΒΓ``), and opens Case 2 (``ΑΓ + ΖΕ <`` semicircle).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right margin beside paragraphs 2–4, showing the lune/produced spherical figure ``ΑΒΓΘΙΚ`` on the left and the auxiliary spherical triangle ``ΔΕΖ`` on the right. No calibrated vector crop exists yet.
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſemicirculo*, *ſi*, *ſit*, *ſublato*, *inſuper*, *quiſque*, *ſuo*, *ſumpti*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *aequales*, *praecedente*).
+  - Ampersands (`&`) preserved verbatim.
+  - Superscript ordinal citation normalized as ``(*per 1*\ :sup:`mam` *huj.*)``.
+  - Uppercase Greek point letters wrapped in double backticks; exact letter order preserved (e.g., ``ΖΕ`` in paragraph 6 vs. ``ΕΖ`` earlier).
+  - Note: Moderate bleed-through from verso (p. 19) on lines 26–39, fully legible.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0035 (p. 19): ``... sit aequalis semicirculo, erit arcus ΑΒ ...``.
+  - Ends mid-word at ``Quoniam vero ar-``, continuing ``cus ΑΓ, ΕΖ ...`` on folio 0037 (p. 21).

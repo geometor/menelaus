@@ -1,0 +1,21 @@
+Folio 0064 — Philological Decision Log
+======================================
+
+- **Witness**: Menelaus of Alexandria, *Sphaericorum Libri III*, ed. Edmund Halley & George Costard (Oxford: Sheldonian Theatre, 1758), Book II, p. 48.
+- **Running header / page number**: Centered bracketed page number ``[ 48 ]`` above a double horizontal rule (no running title on book-opening page); omitted from ``0064.rst``.
+- **Quire signature**: None on this page.
+- **Catchword**: ``angulus`` (bottom right, anticipating ``angulus ΕΑΒ major angulo Γ.`` on p. 49); omitted from ``0064.rst``.
+- **Section boundaries**:
+  - Book II title heading (``MENELAI ALEXANDRINI SPHAERICORUM Lib. II.``), separated from the text by a single horizontal rule.
+  - Book II, Proposition I (``PROP. I. PROBL.``, ``:unit: sphaerica/liber_ii/prop_01``): complete italic enunciation, exposition, and opening of the construction/proof.
+- **Diagrams**:
+  - ``0064.g1.svg`` (pre-calibrated vector diagram, embedded via ``.. picture:: 0064.g1.svg``): figure positioned on the right beside the construction paragraphs, showing obtuse spherical triangle ``ΑΒΓ``, pole ``Μ`` of ``ΑΓ``, great-circle arcs ``ΜΕ``, ``ΜΛΖ``, ``ΜΔΙ``, small-circle arc ``ΚΛΔ`` centered at ``Μ``, and constructed arc ``ΔΘ`` meeting ``ΑΓ`` at ``Θ``. Pre-existing ``0064.json`` graphics array preserved verbatim.
+- **Orthographic & typographic normalizations**:
+  - Long-s normalized (``ſ`` → ``s``): ``ſumpto`` → ``sumpto``, ``obtuſanguli`` → ``obtusanguli``, ``obtuſo`` → ``obtuso``, ``oppoſito`` → ``opposito``, ``deſcripſimus`` → ``descripsimus``, ``ſint`` → ``sint``, ``ſemicirculo`` → ``semicirculo``, ``ipſo`` → ``ipso``, ``ſimul`` → ``simul``, ``ſunt`` → ``sunt``.
+  - Ligature expanded (``æ`` → ``ae``): ``SPHÆRICORUM`` → ``SPHAERICORUM``, ``Sphærici`` → ``Sphaerici``, ``æqualem`` → ``aequalem``, ``æquales`` → ``aequales``.
+  - Preserved ampersand ``&``, grave accent on ``à`` (``à puncto Δ``), and superscript ordinal ``13mam`` rendered as ``13\ :sup:`mam```.
+  - Uppercase Greek geometric point labels wrapped in double backticks (e.g., ``ΑΒΓ``, ``ΜΔΙ``, ``ΒΑΓ``).
+  - Rejoined line-end hyphenated words: ``continen-tem``, ``aequa-lem``, ``ar-cus``.
+- **Cross-folio continuity**:
+  - Opens Book II cleanly.
+  - Ends mid-sentence at bottom of p. 48 (``... erit (*per* 13mam *hujus*)``), continuing directly on p. 49 (``0065``) line 1 (``angulus ΕΑΒ major angulo Γ.``).

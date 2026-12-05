@@ -1,0 +1,23 @@
+:folio: 0013
+:page: [v]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [v])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+Codex alter, & quo, Indiciis quibusdam inductus, Usum praecipue Halleium credo, est in Catalogo, *Hunting.* 6270. 524. & continet *Theodosium, Menelaum, Thabetem Ebn Korra, & Ebn Aphla* de Sphaericis. Scripta duo postrema, Commentarii, vel Supplementi Vices gerunt in priora. Et haec duo forsan, ob Argumenti Similitudinem vertere, *Menelao*\ que subtexere, in Animo habuerat Vir ad magna quaevis natus Halleius.
+
+De Thabete Ebn Korra [13]_ monere in Rem erit, insignem eum fuisse Geometram, qui, Teste *Abulfaragio*, [14]_ multa scripsit in Disciplinis Mathematicis, Medicina, & Logica; de Religione quoque *Sabiorum*, quorum Sectae Nomen suum dedisse fertur. Gratia multum pollebat apud Imperatorem *Almotadedum*, [15]_ qui Regnum auspicatus est Ann. Heg. 279. (X\ :sup:`ti.` 892.)
+
+Quo vero Saeculo vixerit (بن افلح) Ebn Aphla non bene liquet, nisi is forsan habendus sit qui Astronomiam, *Mosis Maimonidis* [16]_ Aevo, nempe circa A.D. 1160 celebrem, *Abulfaragio* [17]_ Teste, composuit. *Hispanum* الاندلسي vocat, sed an Origine *Hebraeus*, an *Arabs*, in Dubio est. Nam de Genere ejus nihil habet *Abulfaragius*, nihil *Bartoloccius*. [18]_ Judaeum vero potius fuisse, *Maimonidis* [19]_ Auctoritate fretus, inducor ut credam.
+
+.. [13] Natus est An. Heg. 221. (Xti. 835.) mortuus est A. Heg. 288. (900.)
+.. [14] Hist. Dyn. p. 184.
+.. [15] Abulfarag. Hist. Dyn. p. 178. & Sepher Juchasin p. 156. Colum. 2. Vid. Weidler Hist. Astron. p. 211. Pocock Specim. Hist. Arab. pag. 377.
+.. [16] Weidler, Hist. Astron. p. 266.
+.. [17] Hist. Dyn. pag. 305.
+.. [18] Bibliothec. Rabbin.
+.. [19] More Nebuch. Part II. c. IX.

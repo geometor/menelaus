@@ -1,0 +1,7 @@
+Folio 0099 Notes (Halley 1758, p. 83)
+=====================================
+
+- **Witness**: Edmond Halley & George Costard, *Menelai Sphaericorum Libri III* (Oxford, 1758), Book III, printed p. 83.
+- **Sections / Units**: Lemma I / Lemma II (``sphaerica/liber_iii/lemma_01``, ``sphaerica/liber_iii/lemma_02``).
+- **Calibrated Diagrams**: ``0099.g1.svg`` (routine geometric diagrams calibrated as ``.euclid-graphic`` SVGs with archival PNG crops preserved in ``resources/`` for side-by-side ``publish folio`` verification).
+- **Orthographic Normalization**: Historical long-s (``ſ`` -> ``s``) and Latin diphthongs (``æ`` -> ``ae``, ``œ`` -> ``oe``) normalized; uppercase Greek geometric point letters preserved verbatim in monospace spans.

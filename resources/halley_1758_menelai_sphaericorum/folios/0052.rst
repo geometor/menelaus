@@ -1,0 +1,21 @@
+:folio: 0052
+:page: 36
+:book: I
+:section: Prop. XXIX–XXX
+:title: Prop. XXIX (end), Corollarium, and Prop. XXX. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+& eidem opposito. Sed & angulus ``ΑΒΔ`` aequalis est angulo ``ΔΒΓ``, qui aequalis est angulo ``ΖΕΚ``: quare (*per 14*\ :sup:`m` *hujus*) arcus ``ΒΚ`` aequalis est arcui ``ΚΕ``. Est autem arcus ``ΒΚ`` quadrans circuli, quo minor est arcus ``ΒΔ``; quare arcus ``ΒΔ`` minor est quadrante circuli. Q. E. D.
+
+*Coroll. Hinc etiam manifestum est, quod, si latera duo trianguli simul sumpta excesserint semicirculum, erit arcus bifariam dividens tum angulum tum latus tertium quadrante major.*
+
+PROP. XXX. THEOR.
+
+*Si trianguli Sphaerici duo latera fuerint inaequalia, simulque sumpta minora semicirculo; & ab angulo sub iisdem contento educatur arcus dividens illum bifariam: erit latus reliquum in segmenta inaequalia divisum, quorum majus adjacebit majori è lateribus angulum continentibus Si vero arcus eductus diviserit latus reliquum bifariam: tum dividet angulum in portiones inaequales, quarum major adjacebit minori ex arcubus angulum divisum continentibus.*
+
+Sit trianguli Sphaerici ``ΑΒΓ`` majus latus ``ΒΓ``; sintque ``ΑΒ``, ``ΒΓ`` simul minores semicirculo, & ducatur arcus ``ΒΔ`` secans angulum ``ΑΒΓ`` bifariam, & occurrens tertio lateri ``ΑΓ`` in ``Δ``: dico quod arcus ``ΔΓ`` major est arcu ``ΔΑ``.
+
+Quoniam ``ΒΓ`` major est quam ``ΑΒ``, fiat ``ΒΖ`` ipsi ``ΑΒ`` aequalis, & ducatur ``ΔΖ`` arcus circuli magni. Cum autem ``ΒΖ`` aequalis est ipsi ``ΑΒ``, & ``ΒΔ`` est communis; angulus vero ``ΖΒΔ`` angulo ``ΑΒΔ`` aequalis: erit (*per 4*\ :sup:`m` *hujus*) arcus ``ΔΖ`` aequalis arcui ``ΑΔ``, & angulus ``ΒΖΔ`` angulo ``ΒΑΔ`` aequalis. Anguli autem ``ΒΑΔ``, ``ΒΓΔ`` simul sumpti (*per 10*\ :sup:`m` *huj*) minores sunt duobus rectis, quia duo arcus ``ΑΒ``, ``ΒΓ`` simul sumpti sunt minores semicirculo: quare duo anguli ``ΒΑΔ``, ``ΒΓΔ`` minores sunt angulis ``ΒΖΔ``, ``ΔΖΓ`` duobus rectis aequalibus. Auferatur communis an-

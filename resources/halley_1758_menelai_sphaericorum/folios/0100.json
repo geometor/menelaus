@@ -1,0 +1,24 @@
+{
+  "folio": "0100",
+  "page": "84",
+  "kind": "body",
+  "language": "la",
+  "white_point": 255,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0100.g1.png",
+      "svg_file": "0100.g1.svg",
+      "bbox": [
+        782,
+        377,
+        663,
+        378
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "invert_png": false,
+      "caption": "Calibrated vector diagram for folio 0100.g1"
+    }
+  ]
+}

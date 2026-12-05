@@ -1,0 +1,21 @@
+:folio: 0040
+:page: 24
+:book: I
+:section: Prop. XIX–XX
+:title: Prop. XIX (end) and Prop. XX. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΔΕ``; quare arcus ``ΔΕ`` major erit arcu ``ΑΒ``. Arcus autem ``ΓΙ`` aequalis est arcui ``ΕΖ``; ac propterea arcus ``ΓΒ`` excedet arcum ``ΖΕ``. Q. E. D.
+
+PROP. XX. THEOR.
+
+*In omni triangulo Sphaerico, si aliquis angulus aequalis fuerit duobus reliquis simul sumptis, ac à majori angulo educatur arcus circuli magni, bifariam dividens arcum angulo illi subtensum; erit arcus ille eductus aequalis dimidio lateris divisi. At si fuerit angulus ille major duobus reliquis, erit arcus eductus minor dimidio basis. Si vero minor fuerit duobus illis, tum major erit arcus ille dimidio basis.*
+
+Sit ``ΑΒΓ`` triangulum Sphaericum, cujus angulus ``Β`` aequalis sit duobus reliquis angulis ``Α``, ``Γ``; & dividatur arcus ``ΑΓ`` bifariam in ``Δ``, & per puncta ``Β``, ``Δ`` ducatur arcus circuli magni ``ΒΔ``: dico arcum ``ΒΔ`` aequalem esse arcui ``ΑΔ`` vel ``ΔΓ``.
+
+Dividatur arcus ``ΒΓ`` bifariam in ``Ε``, & per ``Ε``, ``Δ`` transeat arcus circuli magni ``ΕΔ``, qui producatur *ad* ``Ζ``, *ita ut* ``ΔΖ`` *sit aequalis ipsi* ``ΕΔ``; & ducatur arcus circuli magni ``ΑΖ``, qui productus occurrat arcui ``ΒΓ`` etiam producto in puncto ``Ι``.
+
+Quoniam arcus ``ΕΔ``, ``ΔΖ``; ``ΑΔ``, ``ΔΓ`` sunt aequales, uti angulus ``ΕΔΓ`` angulo ``ΑΔΖ``, erit (*per 4*\ :sup:`m.` *huj.*) basis ``ΕΓ`` aequalis basi ``ΑΖ``. qui ``ΕΓ`` aequalis est ipsi ``ΕΒ``; quare ``ΒΕ`` aequalis est ipsi ``ΑΖ``: & (*per eandem 4*\ :sup:`tam`) angulus ``ΔΑΖ`` aequalis est angulo ``ΕΓΔ``. Addatur utrinque communis angulus ``ΒΑΔ``; & erunt duo anguli ``ΒΑΓ``, ``ΒΓΑ``, hoc est (*ex hypoth.*) angulus ``ΑΒΓ``, aequales angulo ``ΒΑΙ``; quare (*per 2*\ :sup:`m` *hujus*) arcus ``ΑΙ`` aequalis est arcui ``ΒΙ``. Ostensus autem est arcus ``ΒΕ`` aequalis arcui ``ΑΖ``, adeoque reliquus arcus ``ΕΙ`` aequalis est reliquo ``ΙΖ``: unde & angulus ``ΙΖΕ`` aequalis est angulo ``ΙΕΖ``; & angulus ``ΑΖΕ`` aequalis angulo ``ΖΕΒ``, hoc est ``ΑΖΔ`` angulo ``ΔΕΒ``. Sed angulus ``ΑΖΔ`` aequalis est angulo ``ΔΕΓ``; aequales igitur sunt anguli ``ΔΕΒ``,

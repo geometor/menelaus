@@ -1,0 +1,19 @@
+:folio: 0056
+:page: 40
+:book: I
+:section: Prop. XXXI–XXXII
+:title: Prop. XXXI (continued), Corollarium, and Prop. XXXII. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+jor est angulo ``ΒΖΑ``, ac multo major angulo ``ΙΖΑ``. Angulus autem ``ΙΖΑ`` aequalis est angulo ``ΓΖΕ``; quare angulus ``ΒΑΓ`` major est angulo ``ΓΖΕ``. Addatur utrinque angulus ``ΒΓΑ``; & erunt duo anguli ``ΒΑΓ``, ``ΒΓΑ`` majores duobus ``ΓΖΕ``, ``ΒΓΑ``. Duo autem anguli ``ΒΑΓ``, ``ΒΓΑ`` (*per 10*\ :sup:`m` *huj.*) sunt minores duobus rectis; quare anguli ``ΒΓΑ``, ``ΓΖΕ`` sunt minores rectis: duo igitur triangula ``ΒΔΓ``, ``ΕΔΖ`` duos habent angulos ad verticem aequales; atque arcus duos alios angulos continentes aequales, nempe arcum ``ΒΔ`` arcui ``ΔΕ``, & arcum ``ΒΓ`` arcui ``ΖΕ``; reliqui vero anguli sunt minores rectis; quare (*per 13*\ :sup:`m` *hujus*) arcus reliquus aequalis erit arcui reliquo, ac duo anguli reliqui duobus reliquis respective aequales: adeoque angulus ``ΓΒΔ`` angulo ``ΖΕΔ``, atque arcus ``ΓΔ`` aequalis est arcui ``ΔΖ``. Sed arcus ``ΑΔ`` major est quam ``ΔΖ``, adeoque major quam ``ΓΔ``. Arcus autem ``ΕΖ``, hoc est arcus ``ΒΓ``, major est arcu ``ΒΑ``; arcus igitur ``ΕΙ`` major est arcu ``ΒΑ``, & multo major arcu ``ΙΒ``: quocirca angulus ``ΙΒΕ``, hoc est ``ΑΒΔ``, major est angulo ``ΙΕΒ``, hoc est ``ΖΕΔ``. Sed angulus ``ΖΕΔ`` aequalis est angulo ``ΓΒΔ``, uti jam demonstratum est; angulus igitur ``ΑΒΔ`` major est angulo ``ΓΒΔ``. Q. E. D.
+
+*Coroll. Si vero latera simul sumpta majora fuerint semicirculo, contrarium eveniet; & major pars tum anguli tum lateris divisi adjacebit lateri majori, minor vero minori.*
+
+PROP. XXXII. THEOR.
+
+*Si trianguli Sphaerici duo latera sint inaequalia & simul sumpta minora semicirculo; & educatur ab angulo sub iisdem contento arcus circuli magni, dividens latus reliquum bifariam; & in arcu illo educto capiatur punctum intra triangulum, à quo ad extremitates arcus bisecti ducantur arcus circulorum magnorum: ipsi continebunt cum lateribus trianguli primis angulos inaequales, quorum major erit cum latere minore, minor vero cum latere majore.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sint latera ``ΑΒ``, ``ΒΓ`` simul minora semicirculo, & ``ΒΓ`` major quam ``ΑΒ``; & ex angulo ``Β`` prodeat arcus circuli magni ``ΒΔ``, dividens arcum ``ΑΓ`` bifariam in ``Δ``; & sumatur in ``ΒΔ`` punctum aliquod ``Ε``, à quo ducantur ad

@@ -3,7 +3,9 @@
 :canonical_id: III.15
 :breadcrumb_title: Proposition III.15
 :folio: halley_1758_menelai_sphaericorum:0123
+:folios: halley_1758_menelai_sphaericorum:0123, halley_1758_menelai_sphaericorum:0124, halley_1758_menelai_sphaericorum:0125, halley_1758_menelai_sphaericorum:0126, halley_1758_menelai_sphaericorum:0127, halley_1758_menelai_sphaericorum:0128
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Concluding rising-time and small-circle extremum theorems of Book III (corresponding to Propositions III.15–25 in the Arabic redaction of Abū Naṣr Manṣūr).
 
 .. _liber-iii-prop-15:
 .. _sphaerica-iii-15:
@@ -13,21 +15,12 @@ Proposition III.15 — Theorem: Final Arc-Sine & Small-Circle Bounds (*Finis*)
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XV. Theor. (Halley 1758, pp. 107–112)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0123
-   :page: 107
-
 .. admonition:: Enunciation (*Halley 1758, p. 107*)
 
    *If upon the surface of a Sphere two great circles be inclined to one another, and on one of them two points be taken, through which two arcs be drawn to the other at right angles to the same: then the sine of the arc intercepted between the feet of the two perpendiculars shall be to the sine of the arc between the two taken points, as the rectangle contained under the semidiameter of the Sphere and the semidiameter of the circle which touches one of the circles and is parallel to the other is to the rectangle under the semidiameters of two circles passing through the two taken points and parallel to the other of the said great circles.*
 
-.. folio:: halley_1758_menelai_sphaericorum:0124
-   :page: 108
-
 .. picture:: 0124.g1.svg
    :alt: Calibrated vector diagram for folio 0124.g1
-
-.. picture:: 0124.g1.png
-   :alt: Archival scan of folio 0124.g1
 
 **Part I — Fundamental Rectangle of Semidiameters (p. 108).** Let :math:`\mathrm{AB}, \mathrm{B\Gamma}` be two great circles inclined to one another, and on :math:`\mathrm{AB}` let two points :math:`\mathrm{\Delta}, \mathrm{E}` be taken, through which let perpendiculars :math:`\mathrm{\Delta\Gamma}, \mathrm{EH}` be drawn to arc :math:`\mathrm{B\Gamma}`: I say that the sine of arc :math:`\widehat{\mathrm{\Gamma H}}` is to the sine of arc :math:`\widehat{\mathrm{E\Delta}}`, as the rectangle under the semidiameter of the sphere and the semidiameter of the circle parallel to :math:`\mathrm{B\Gamma}` and touching circle :math:`\mathrm{BA}` is to the rectangle under the semidiameters of the circles passing through points :math:`\mathrm{\Delta}, \mathrm{E}` and parallel to circle :math:`\mathrm{B\Gamma}`.
 
@@ -35,14 +28,8 @@ Let arcs :math:`\mathrm{\Gamma\Delta}, \mathrm{HE}` be produced to the pole of c
 
 Hence can be demonstrated, as we stated, the principal Proposition of the third book of the *Sphaerica* of Theodosius, yet in a different manner. For he shows that the ratio of arc :math:`\widehat{\mathrm{\Gamma\Theta}}` to arc :math:`\widehat{\mathrm{A\Delta}}` is less than the ratio of the diameter of the Sphere to the diameter of the circle parallel to :math:`\mathrm{B\Gamma\Theta}` and touching circle :math:`\mathrm{AB}` at point :math:`\mathrm{A}`. And this proposition is of Apollonius himself, in the book whose title is *Liber הכללי* (*perhaps* On Universal Principles). We, however, shall show in what follows how the matter stands universally, and when
 
-.. folio:: halley_1758_menelai_sphaericorum:0125
-   :page: 109
-
 .. picture:: 0125.g1.svg
    :alt: Calibrated vector diagram for folio 0125.g1
-
-.. picture:: 0125.g1.png
-   :alt: Archival scan of folio 0125.g1
 
 the ratio of arc :math:`\widehat{\mathrm{\Gamma H}}` to arc :math:`\widehat{\mathrm{\Delta E}}` is greater than a certain ratio, and when less.
 
@@ -52,14 +39,8 @@ For the sine of arc :math:`\widehat{\mathrm{MZ}}` is to the sine of arc :math:`\
 
 For through the pole :math:`\mathrm{Z}` let great-circle arcs :math:`\mathrm{Z\Delta\Gamma}, \mathrm{ZKM}, \mathrm{ZEH}` be drawn,
 
-.. folio:: halley_1758_menelai_sphaericorum:0126
-   :page: 110
-
 .. picture:: 0126.g1.svg
    :alt: Calibrated vector diagram for folio 0126.g1
-
-.. picture:: 0126.g1.png
-   :alt: Archival scan of folio 0126.g1
 
 and the sine of arc :math:`\widehat{\mathrm{\Gamma M}}` will be to the sine of arc :math:`\widehat{\mathrm{K\Delta}}` as the rectangle contained under the semidiameter of the sphere and the sine of arc :math:`\widehat{\mathrm{AZ}}` is to the rectangle under the sines of arcs :math:`\widehat{\mathrm{\Delta Z}}, \widehat{\mathrm{ZK}}`. But the rectangle under the semidiameter of the sphere and the sine of arc :math:`\widehat{\mathrm{AZ}}` is equal to the square from the sine of arc :math:`\widehat{\mathrm{KZ}}`; which square indeed is greater than the rectangle under the sines of :math:`\widehat{\mathrm{\Delta Z}}, \widehat{\mathrm{ZK}}`: wherefore arc :math:`\widehat{\mathrm{\Gamma M}}` is greater than arc :math:`\widehat{\mathrm{\Delta K}}`. In like manner it will be demonstrated that arc :math:`\widehat{\mathrm{MH}}` is less than arc :math:`\widehat{\mathrm{KE}}`. Since these things are so, the excess of arc :math:`\widehat{\mathrm{BK}}` above arc :math:`\widehat{\mathrm{MB}}` will be greater than the excess of arc :math:`\widehat{\mathrm{EB}}` above arc :math:`\widehat{\mathrm{BH}}`, and greater than the excess of arc :math:`\widehat{\mathrm{\Delta B}}` above arc :math:`\widehat{\mathrm{B\Gamma}}`. Whence it is manifest that arc :math:`\mathrm{ZKM}` cuts off from the two circles :math:`\mathrm{AB}, \mathrm{B\Theta}` two arcs whose difference is greater than that which exists between any other two arcs cut off in the same manner.
 
@@ -69,14 +50,8 @@ For since arc :math:`\widehat{\mathrm{AB}}` is not greater than a quadrant, and 
 
 And since the sine of arc :math:`\widehat{\mathrm{\Gamma H}}` is to the sine of arc :math:`\widehat{\mathrm{\Delta E}}` as the rectangle under the semidiameter of the sphere and the semidiameter of the circle which touches circle :math:`\mathrm{BE\Delta}` and is parallel to the plane of :math:`\mathrm{B\Gamma}` itself, is to the rectangle under the semidiameters of the circles passing through points :math:`\mathrm{\Delta}, \mathrm{E}` and parallel to the same plane; if arc :math:`\widehat{\mathrm{\Gamma H}}` be greater than :math:`\widehat{\mathrm{\Delta E}}`: I say that the ratio which arc :math:`\widehat{\mathrm{\Gamma H}}` has to arc :math:`\widehat{\mathrm{\Delta E}}` is greater than the said ratio of rectangles.
 
-.. folio:: halley_1758_menelai_sphaericorum:0127
-   :page: 111
-
 .. picture:: 0127.g1.svg
    :alt: Calibrated vector diagram for folio 0127.g1
-
-.. picture:: 0127.g1.png
-   :alt: Archival scan of folio 0127.g1
 
 For since arc :math:`\widehat{\mathrm{\Gamma H}}` is greater than arc :math:`\widehat{\mathrm{\Delta E}}`, the ratio of those same arcs will be greater than the ratio of the sine of arc :math:`\widehat{\mathrm{\Gamma H}}` to the sine of arc :math:`\widehat{\mathrm{\Delta E}}`. And this ratio is that which the rectangle under the semidiameter of the sphere and the semidiameter of the circle touching :math:`\mathrm{B\Delta}` and parallel to circle :math:`\mathrm{B\Gamma}` has to the rectangle under the semidiameters of the circles parallel to the same :math:`\mathrm{B\Gamma}` and passing through points :math:`\mathrm{\Delta}, \mathrm{E}`: therefore the ratio of arc :math:`\widehat{\mathrm{\Gamma H}}` to arc :math:`\widehat{\mathrm{\Delta E}}` is greater than the aforesaid ratio.
 
@@ -88,14 +63,8 @@ For let us suppose arc :math:`\widehat{\mathrm{\Gamma H}}` to be less than arc :
 
 Since the rectangle under the sines of arcs :math:`\widehat{\mathrm{EZ}}, \widehat{\mathrm{Z\Delta}}` is greater than the rectangle under the semidiameter of the Sphere and the semidiameter of the circle touching :math:`\mathrm{B\Delta}` and parallel to :math:`\mathrm{B\Gamma}` itself; let great-circle arcs :math:`\mathrm{ZKM}, \mathrm{Z\Lambda N}` be drawn through :math:`\mathrm{Z}`, pole of circle :math:`\mathrm{B\Gamma}`, so that the rectangles contained under the sines of arcs :math:`\widehat{\mathrm{\Delta Z}}, \widehat{\mathrm{Z\Lambda}}` and :math:`\widehat{\mathrm{EZ}}, \widehat{\mathrm{ZK}}` may each be equal to the rectangle contained under the semidiameter of the Sphere and the semidiameter of the circle touching circle :math:`\mathrm{B\Delta}`. First let point :math:`\mathrm{\Lambda}` fall between points :math:`\mathrm{\Delta}, \mathrm{E}`. And on account of those equal rectangles, (*by what has already been shown*) arc :math:`\widehat{\mathrm{\Gamma N}}` will be equal to arc :math:`\widehat{\mathrm{\Delta\Lambda}}`, as also :math:`\widehat{\mathrm{\Lambda E}}` to arc :math:`\widehat{\mathrm{\Gamma M}}`, and arc :math:`\widehat{\mathrm{HN}}` to arc :math:`\widehat{\mathrm{\Delta K}}`: wherefore arcs :math:`\widehat{\mathrm{\Gamma N}}, \widehat{\mathrm{NH}}` taken together are equal to arcs :math:`\widehat{\mathrm{\Lambda\Delta}}, \widehat{\mathrm{\Delta K}}` together, that is, arc :math:`\widehat{\mathrm{\Gamma H}}` to arc :math:`\widehat{\mathrm{K\Lambda}}`. In like manner arcs :math:`\widehat{\mathrm{M\Gamma}}, \widehat{\mathrm{\Gamma N}}` together (that is, arc :math:`\widehat{\mathrm{MN}}`)
 
-.. folio:: halley_1758_menelai_sphaericorum:0128
-   :page: 112
-
 .. picture:: 0128.g1.svg
    :alt: Calibrated vector diagram for folio 0128.g1
-
-.. picture:: 0128.g1.png
-   :alt: Archival scan of folio 0128.g1
 
 are equal to arc :math:`\widehat{\mathrm{\Delta E}}`. But (*by what was demonstrated above*) the ratio of arc :math:`\widehat{\mathrm{MN}}` to arc :math:`\widehat{\mathrm{K\Lambda}}`, or of arc :math:`\widehat{\mathrm{\Delta E}}` to arc :math:`\widehat{\mathrm{\Gamma H}}`, is less than the ratio of the semidiameter of the Sphere to the sine of arc :math:`\widehat{\mathrm{KZ}}`: which ratio indeed is the same as the ratio of the sine of arc :math:`\widehat{\mathrm{EZ}}` to the semidiameter of the circle touching circle :math:`\mathrm{BE\Delta}` and parallel to :math:`\mathrm{B\Gamma}` itself. Therefore the ratio of arc :math:`\widehat{\mathrm{\Delta E}}` to :math:`\widehat{\mathrm{\Gamma H}}` is less than the said ratios; and hence *invertendo*, the ratio of :math:`\widehat{\mathrm{\Gamma H}}` to :math:`\widehat{\mathrm{\Delta E}}` is greater than the ratio of the diameter of the circle touching circle :math:`\mathrm{B\Delta}` to the diameter of the circle passing through :math:`\mathrm{E}` and parallel to the plane of circle :math:`\mathrm{BHF}`. *Quod erat demonstrandum.*
 
@@ -112,10 +81,3 @@ But if the endpoint of the quadrant be not in the middle place between points :m
 **Corollary** (*Halley 1758, p. 112*). *Therefore, supposing arc* :math:`\widehat{\mathrm{B\Gamma}}` *to be described with an equable motion, the momenta of arc* :math:`\widehat{\mathrm{B\Delta}}` *will everywhere be as the squares of the sines of the distances from pole* :math:`\mathrm{Z}`. *Whence also will be established all those things which it would have behoved to demonstrate more fully in Proposition XII.*
 
 **FINIS.**
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

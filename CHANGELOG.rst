@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.0 (2026-12-05)
+------------------
+
+- Standardized all three archival witnesses (``resources/halley_1758_menelai_sphaericorum/`` — 129 scans, 121 verbatim Latin content folios, 39 paired diagram crops/SVGs; ``resources/ptolemy_1898_syntaxis_vol1_pt1/`` — 562 scans, 9 verbatim Greek *Almagest* I.13 folios, 5 paired diagram crops/SVGs; ``resources/bjornbo_1902_studien_menelaos/`` — 353 scans classified) into the canonical flat ``folios/`` Digital Scriptorium architecture with exact ``[x, y, w, h]`` bounding boxes, complete ``structure_map.json`` and ``folio_map.json``, and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic Book Codex assembler (``geometor.menelaus.assemble``) compiling ``docsrc/sphaerica/`` (4 collection containers, 31 units) strictly from ``resources/``, with footer-only qualified ``:folios:`` badges (317/317 resolved), curated ``:excerpt:`` cards, container summaries, healed cross-folio word splits, verified Euclid InterSphinx links, and cold-rebuild parity tests (``tests/test_assemble.py``).
+- Retired legacy ``extracted_text/`` and ``extracted_graphics/`` directories and pruned 44 superseded raster diagram PNGs from ``docsrc/sphaerica/`` while preserving them in ``resources/`` for side-by-side folio review.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``pytest`` (27 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.1.3 (2026-11-15)
 ------------------
 

@@ -1,0 +1,7 @@
+Folio 0027 Notes (Halley 1758, p. 11)
+=====================================
+
+- **Witness**: Edmond Halley & George Costard, *Menelai Sphaericorum Libri III* (Oxford, 1758), Book I, printed p. 11.
+- **Sections / Units**: Prop. XI (``sphaerica/liber_i/prop_11``).
+- **Calibrated Diagrams**: ``0027.g1.svg`` (routine geometric diagrams calibrated as ``.euclid-graphic`` SVGs with archival PNG crops preserved in ``resources/`` for side-by-side ``publish folio`` verification).
+- **Orthographic Normalization**: Historical long-s (``ſ`` -> ``s``) and Latin diphthongs (``æ`` -> ``ae``, ``œ`` -> ``oe``) normalized; uppercase Greek geometric point letters preserved verbatim in monospace spans.

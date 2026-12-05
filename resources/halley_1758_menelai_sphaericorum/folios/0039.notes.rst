@@ -1,0 +1,21 @@
+Folio 0039 Notes (p. 23)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``23`` (top right).
+- **Printed page number**: 23.
+- **Quire signature**: none.
+- **Catchword**: ``ΔΕ,`` (bottom right), continuing ``Sed arcus ΑΙ aequalis est arcui`` onto p. 24 (folio 0040).
+- **Proposition / section boundaries**:
+  - Conclusion of Book I, Prop. XVIII (lines 1–3, ending ``Q. E. D.``).
+  - Editorial scholium by Halley in smaller italic type noting that the Arabic manuscripts divide Prop. XVIII into three propositions so that Prop. XIX becomes Prop. XXII in Arabic codices, while Hebrew codices and Maurolycus keep it as one.
+  - Opening of ``PROP. XIX. THEOR.``: italicized enunciation, ecthesis/diorismos, and main demonstration (continued onto p. 24).
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right half of the page beside the demonstration of Prop. XIX, showing overlapping spherical triangles ``ΑΒΓ``, ``ΑΓΙ`` (with chordal arc ``ΒΙ``) on the left and triangle ``ΔΕΖ`` on the right. No calibrated vector crop exists yet.
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *quiſque*, *ſuo*, *ſequens*, *ſubtenduntur*, *ſubtenſi*, *conſtituatur*, *eoſdem*, *neceſſe*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Hebraeis*, *Sphaerica*, *aequalem*, *aequales*).
+  - Ampersands (`&`) preserved verbatim.
+  - Superscript ordinal endings normalized as ``XIX*\ :sup:`na```, ``(*per 4*\ :sup:`tam` *hujus*)``, and ``(*per 7*\ :sup:`m` *hujus*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-word from folio 0038 (p. 22): ``re-`` / ``liquis, quisque relativo suo ...``.
+  - Ends mid-sentence at ``Sed arcus ΑΙ aequalis est arcui``, continuing ``ΔΕ, ...`` on folio 0040 (p. 24).

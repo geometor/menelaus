@@ -1,0 +1,17 @@
+Folio 0015 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ VII ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[vii]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``magis`` at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: discusses Francesco Maurolico's 1543 *Cosmographia* preface to Cardinal Pietro Bembo, his 1558 Messina edition of Menelaus and Theodosius, and Marin Mersenne's 1644 *Synopsis Mathematica* edition (calling Menelaus *Mileus* and printing bare enunciations without demonstrations or diagrams).
+- **Footnotes / citations:** Three numbered footnotes (24–26):
+  24. ``Gesner. Bib. pag. 252.``
+  25. ``Vid. Weidler, Hist. Astron. pag. 363.``
+  26. ``Pag. 204.`` (Mersenne's *Synopsis Mathematica*, Praefatio).
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``uſus``, ``ſit``, ``conſtat``, ``Poſterius``, ``Coſmographiam``, ``ſcripta``, ``noſtriſque``, ``ſphæralium``, ``ſcaturit``, ``ſupra``, ``viguiſſe``, ``Teſtes``, ``poſtea``, ``ſimul``, ``Theodoſii``, ``Meſſanæ``, ``Merſennus``, ``Synopſi``, ``ſua``, ``ſibi``, ``ſequuntur``, ``aſsequor``, ``inveniſſem``, ``ſum``, ``corruptiſſimum``, ``reſtituere``, ``neceſſariis``, ``Propoſitionibus``, ``egiſſet``, ``ſuum``, ``inveniſſet``, ``ſcriptum``, ``dixiſſet``, ``abſque``, ``Demonſtrationibus``, ``Geſner.``, ``Hiſt.``, ``Aſtron.``).
+  - Ligatures (``æ`` -> ``ae``): ``Græco``, ``Præfatione``, ``Sphærica``, ``ſphæralium``, ``Sphæricis``, ``Meſſanæ``, ``quæ``, ``Græce``.
+  - Typography: Hanging line-initial ``“`` marks on both quotations (Maurolico and Mersenne) collapsed to standard opening and closing quotes. Small ink fleck above ``a`` in ``vulgavit`` (para 2) is a printing blemish, not an accent.
+- **Cross-folio continuity:** Opens with ``exemplari`` continuing ``Sed`` from folio ``0014``. Ends mid-sentence with ``Unde``, continued by ``magis`` on folio ``0016``.

@@ -1,0 +1,15 @@
+:folio: 0089
+:page: 73
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 73)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*juxta* ``Λ`` *velocitatem ejus maximam provenire. Unde si in crure trianguli majori* ``ΒΓ`` *vel* ``ΒΛ`` *capiantur ab utraque parte ipsius* ``Β`` *duo arcus aequales* ``ΒΙ``, ``ΘΚ``; *ac ducantur ad basim arcus* ``ΙΔ``, ``ΘΕ``, ``ΚΖ``; *erit segmentum basis* ``ΑΔ`` *ab iisdem interceptum majus intercepto* ``ΕΖ``; *quocunque ordine capiantur dicti arcus aequales, modo sint inter* ``Β``, ``Γ`` *vel* ``Β``, ``Λ``, *ac* ``ΚΖ`` *propior fuerit intersectioni basis & cruris divisi quam arcus* ``ΔΙ``. *Quod quidem ex parte tantum demonstratum dedit* Menelaus *in VI*\ :sup:`ta` *hujus.*
+
+*Fieri autem potest ut maxima trium medie proportionalium, inter summam & differentiam Sinuum complementorum utriusque anguli* ``Α``, ``Γ`` *ad angulos rectos, major sit quam summa Sinuum ipsorum angulorum, id est, in* Fig. pag. 71, *ut* ``ΖΛ`` *major sit quam* ``ΖΚ``, *quo in casu circulus centro* ``Ζ`` *intervallo* ``ΖΛ`` *descriptus minime occurret semicirculo* ``ΓΘΚ``. *Hoc quoties fit, Diorismus de quo agitur locum non habet; atque ubicunque sumpseris duos arcus aequales in basi* ``ΓΑΛ``, *ac duxeris ad semicirculum* ``ΓΒΛ`` *arcus, ut prius; erit segmentum illud ex eodem abscissum, quod propius est angulo* ``Γ``, *minus altero ab eodem remotiore: motus enim puncti* ``Β`` *omnium tardissimus fit ad* ``Γ``, *uti semper velocissimus ad* ``Λ``. *Ac propterea talibus existentibus angulis* ``Α`` *&* ``Γ``, *si capiantur arcus aequales utcunque in semicirculo* ``ΓΒΛ``; *ac ducantur ab eorum terminis ad basim arcus cum eadem angulos aequales angulo* ``Α`` *constituentes: manifestum est segmentum illud basis, ab iisdem interceptum, quod propius est angulo* ``Γ``, *majus esse segmento altero, remotiore scilicet ab eodem.*
+
+*Haec autem accidere nequeant, nisi angulus* ``Γ`` *haud major sit angulo cujus sinus aequatur trienti radii, hoc est angulo* 19\ :sup:`gr.` 28'. 16"; *in quo casu extremo angulus* ``Α`` *fit* μοναχὸς, *estque* 35\ :sup:`gr.` 15'. 52"; *cujus sinus potest trientem quadrati radii. Si vero angulus* ``Γ`` *minor fuerit praedicto, utrinque limitibus coercetur angulus* ``Α``; *ut si, exempli gratia,* ``Γ`` *sit* 19 *graduum, angulus* ``Α`` *major esse nequit quam* 41\ :sup:`gr.` 41'. 42", *nec minor quam* 29°. 18'. 18", *si puncti* ``Β`` *velocitas, respectu ejus quam habet punctum* ``Α``, *minima fuerit in puncto* ``Γ``. *Universim autem, positâ* t *aequali tangenti complementi anguli dati* ``Γ`` *ad rectum, &* r = *radio, duae radices sive* z *in hac aequatione* z\ :sup:`4` + tz\ :sup:`3` - rrtz + r\ :sup:`4` = 0 *erunt tangentes semisummae angulorum* ``Γ`` *&* ``Α`` *in utroque casu, unde & uterque an-*

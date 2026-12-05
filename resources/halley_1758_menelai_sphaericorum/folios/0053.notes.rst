@@ -1,0 +1,24 @@
+Folio 0053 Notes (p. 37)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``37`` (top right).
+- **Printed page number**: 37.
+- **Quire signature**: none.
+- **Catchword**: ``arcus`` (bottom right), continuing ``Adjiciatur utrinque`` onto p. 38 (folio 0054).
+- **Proposition / section boundaries**:
+  - Continuation of Book I, Prop. XXX:
+
+    - Completes Part 1 (angle bisector, ending ``Q. E. D.``).
+    - States and proves Part 2 (side bisector ``ΒΔ``, ending ``Q. E. D.``).
+    - Italicized *Coroll. 1.* and *Coroll. 2.* (for side sum exceeding a semicircle).
+    - Italicized third enunciation (*Iisdem positis, sive angulus...*; treated as a separate proposition in the Arabic manuscripts per Halley's scholium on p. 38, folio 0054), followed by its ecthesis/diorismos and opening of the median proof (continued onto p. 38).
+- **Diagrams**: None on this folio (Part 1–2 refer to the diagram on p. 36, folio 0052; Part 3 refers to the diagram printed on p. 38, folio 0054).
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *reſtabit*, *diviſerit*, *ipſo*, *ſimul*, *ſumpti*, *ſublato*, *biſectionem*, *ſemicirculo*, *iiſdem*, *poſitis*, *ſubtenſum*, *ſecetur*, *occurſum*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalis*, *aequales*).
+  - Grave accent preserved in *è* (``è contra``); circumflex preserved in *arcûs* (line 32, beside unaccented *arcus* on line 29); ampersands (`&`) preserved verbatim.
+  - Superscript citations normalized as ``(*per 20*\ :sup:`m` *hujus*)``, ``(*per 8*\ :sup:`m` *hujus*)``, and ``(*in 29*\ :sup:`ma` *huj.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-word from folio 0052 (p. 36): ``an-`` / ``gulus ΒΖΔ ...``.
+  - Ends mid-sentence at ``Adjiciatur utrinque``, continuing ``arcus ΒΓ, & erunt ...`` seamlessly onto folio 0054 (p. 38).

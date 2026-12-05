@@ -1,0 +1,20 @@
+:folio: 0108
+:page: 92
+:book: III
+:section: Prop. VI–VII
+:title: Sphaericorum Lib. III, Prop. VI–VII (p. 92)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+sumptos duobus rectis aequales, erit (*per 2*\ :sup:`m` III *hujus*) sinus arcus ``ΑΒ`` ad sinum arcus ``Αδ`` sicut sinus arcus ``ΒΓ`` ad sinum arcus ``Γδ``, & permutando. Conversa autem hujus manifesta est.
+
+PROP. VII. THEOR.
+=================
+
+*Si de puncto verticali trianguli Sphaerici ducantur ad basim duo arcus, continentes cum duobus lateribus trianguli angulos aequales: erunt rectangula sub sinubus segmentorum basis contenta inter se sicut quadrata sinuum laterum trianguli inter se.*
+
+Sit triangulum Sphaericum ``ΑΒΓ``, & à vertice ``Β`` prodeant ad basim ``ΑΓ`` arcus ``ΒΔ``, ``ΒΕ``, ita ut anguli ``ΑΒΔ``, ``ΓΒΕ`` sint aequales: dico fore quadratum è sinu arcus ``ΑΒ`` ad quadratum è sinu arcus ``ΒΓ`` sicut rectangulum sub sinubus arcuum ``ΕΑ``, ``ΑΔ`` ad rectangulum sub sinubus arcuum ``ΔΓ``, ``ΓΕ``.
+
+De puncto ``Γ`` ad arcus ``ΒΔ``, ``ΒΕ`` productos ducantur arcus ``ΓΗ``, ``ΓΖ``, ita ut angulus ``ΓΖΒ`` sit aequalis angulo ``ΑΒΕ``, utque angulus ``ΓΗΒ`` sit aequalis angulo ``ΑΒΔ``: erit igitur (*per 2*\ :sup:`dam` III *hujus*) sinus arcus ``ΑΒ`` ad sinum arcus ``ΓΖ`` ut sinus arcus ``ΑΕ`` ad sinum arcus ``ΕΓ``; erit etiam sinus arcus ``ΑΒ`` ad sinum arcus ``ΓΗ`` sicut sinus arcus ``ΑΔ`` ad sinum arcus ``ΔΓ``: quadratum igitur ex sinu arcus ``ΑΒ`` est ad rectangulum sub sinubus arcuum ``ΓΖ``, ``ΓΗ`` sicut rectangulum sub sinubus arcuum ``ΑΕ``, ``ΑΔ`` ad rectangulum sub sinubus arcuum ``ΕΓ``, ``ΓΔ``. Quoniam vero angulus ``ΒΗΓ`` aequalis est angulo ``ΓΒΖ``, atque angulus ``ΒΖΓ`` aequalis angulo ``ΗΒΓ``, erunt sinus arcuum aequalibus illis angulis subtensorum proportionales, hoc est, sinus arcus ``ΒΓ`` erit ad sinum arcus ``ΓΗ`` ut sinus arcus ``ΓΖ`` ad sinum arcus ``ΒΓ``, ac proinde rectangulum sub sinubus arcuum ``ΓΗ``, ``ΓΖ`` aequabitur quadrato ex sinu arcus ``ΒΓ``. Quadratum igitur ex sinu arcus ``ΑΒ`` erit ad quadratum ex sinu arcus ``ΒΓ``, sicut rectangulum contentum sub sinubus arcuum ``ΑΕ``, ``ΑΔ`` ad rectangulum sub sinubus arcuum ``ΔΓ``, ``ΓΕ``. Q. E. D.

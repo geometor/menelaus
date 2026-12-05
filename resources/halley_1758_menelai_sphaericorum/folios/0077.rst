@@ -1,0 +1,18 @@
+:folio: 0077
+:page: 61
+:book: II
+:section: Prop. VI–VII
+:title: Sphaericorum Lib. II, Prop. VI–VII (p. 61)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+arcus ``ΒΚ`` major quam ``ΝΓ``. Pari autem ac in praecedentibus argumento constabit angulum ``ΒΔΙ`` majorem esse angulo ``ΚΕΒ``, ob aequales angulos ``ΑΚΕ``, ``ΑΙΔ``. Fiat igitur angulus ``ΓΔΛ`` aequalis angulo ``ΚΕΒ``; & erit ``ΒΚ`` major quam ``ΓΛ``, quia major quam ``ΓΝ``: major quoque erit quam ``ΓΔ``, ob ``ΒΚ`` quam ``ΕΒ`` majorem, hoc est quam ``ΓΔ``. Hinc manifestum est arcum de ``Γ`` ductum ad circulum cujus est arcus ``ΔΛ``, ipsique ``ΒΚ`` aequalem, non casurum inter puncta ``Δ``, ``Λ``. Sit ille arcus ``ΓΠ``. Quoniam vero arcus ``ΓΒ`` major est quam ``ΒΑ``, & ``ΓΒ`` non est major quartâ circuli; erit quidem arcus ``ΒΚ`` major quam ``ΒΑ``, minor vero quartâ circuli: quapropter uterque arcus ``ΕΒ``, ``ΒΚ`` minor est quadrante, & angulus ``ΒΕΚ`` est obtusus, quia angulus ``ΑΒΓ`` non major est recto; angulus igitur ``ΒΚΕ`` (*per 22*\ :sup:`m` I. *huj.*) acutus est. Cum autem ``ΓΠ`` aequalis sit ipsi ``ΒΚ``, & ``ΓΔ`` ipsi ``ΕΒ``; erit uterque ``ΓΔ``, ``ΓΠ`` minor quadrante; & angulus ``ΓΔΠ`` est obtusus, quippe aequalis ipsi ``ΒΕΚ``; adeoque angulus ``ΔΠΓ`` etiam acutus est. Quocirca duo triangula ``ΒΕΚ``, ``ΔΓΠ`` duos habent angulos aequales, nempe angulos ``ΓΔΠ``, ``ΒΕΚ``; & duo latera alium in utroque angulum continentia inter se aequalia, nempe ``ΒΕ`` ipsi ``ΓΔ``, & ``ΓΠ`` ipsi ``ΒΚ``; reliqui vero duo anguli sunt minores recto: arcus igitur ``ΠΔ`` (*per 13*\ :sup:`m` I. *hujus*) erit aequalis arcui ``ΕΚ``. Sed ``ΠΔ`` major est quam ``ΝΔ``, adeoque, ``ΕΚ``, ``ΔΙ`` simul sumpti superant arcum ``ΝΔΙ``, quem fecimus aequalem ipsi ``ΑΒ``. Q. E. D.
+
+*Propositio haec apud Arabes in quinque diversas subdivisa est, earumque ultima XIII*\ :sup:`ma` *habetur.*
+
+PROP. VII. THEOR.
+=================
+
+*Si trianguli Sphaerici aliquis ex angulis non major fuerit recto, & latera ipsum continentia inaequalia, ita tamen ut majus eorum non excedat quadrantem circuli; & si ab eorum altero ad basim ducantur arcus continentes cum eâ angulos aequales angulo trianguli sub basi & reliquo latere contento; fuerit autem reliquum illud*

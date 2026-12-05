@@ -3,6 +3,7 @@
 :canonical_id: III.2
 :breadcrumb_title: Proposition III.2 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0102
+:folios: halley_1758_menelai_sphaericorum:0102, halley_1758_menelai_sphaericorum:0103
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-2-notes:
@@ -12,9 +13,6 @@ Scholarly & GEOMETOR Notes: Abū Naṣr Manṣūr & Halley's Corollaries
 ==================================================================
 
 .. rubric:: *Historical Emergence of the Sine Rule from Menelaus III.2*
-
-.. folio:: halley_1758_menelai_sphaericorum:0102
-   :page: 86
 
 1. Right-Angled Reductions (Halley p. 86, Prop. I Coroll. 2)
 ------------------------------------------------------------
@@ -31,3 +29,13 @@ In the late 10th century CE, :person:`Abū Naṣr Manṣūr <abu-nasr-mansur>` (
 
 * **Halley (1758)**: Book III Prop. II, pp. 86–87 (folios ``0102``–``0103``).
 * **Björnbo (1902)**: Analyzed in Chapter VI (*Der Inhalt von Menelaos' drittem Buch*, folio ``bjornbo_1902_studien_menelaos:0102``).
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0102``–``0103`` (pp. 86–87) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/prop_02>`_.
+
+.. END_FOLIO_PROVENANCE

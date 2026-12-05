@@ -1,0 +1,20 @@
+:folio: 0109
+:page: 93
+:book: III
+:section: Prop. VIII
+:title: Halley 1758 p. 93 — Liber III Prop. VIII
+:language: la
+:unit: sphaerica/liber_iii/prop_08
+:kind: body
+:status: verified
+
+Prop. VIII. Theor. (*Halley 1758, pp. 93–95*)
+---------------------------------------------
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 93*)
+
+   *Si ab angulo recto trianguli Sphaerici rectanguli, ducantur ad basim duo arcus continentes cum altero laterum ejus angulos aequales: erit sinus arcus compositi ex basi & arcu eidem adjuncto, ad sinum ipsius arcus adjuncti, ut sinus segmenti basis quod adjacet reliquo trianguli lateri, ad sinum alterius segmenti basis: & è contra.*
+
+**[§4.2 · Demonstratio & Conversae, pp. 93–95]** Sit ``ΑΒΓ`` :term:`triangulum Sphaericum <triangulum-sphaericum>` habens angulum ``Β`` rectum, & de puncto ``Β`` ducantur duo arcus ad basim, ut ``ΒΔ``, ``ΒΕ``, qui contineant cum arcu ``ΑΒ`` angulos aequales: dico sinum arcus ``ΓΕ`` esse ad sinum arcus ``ΑΕ`` sicut sinus arcus ``ΓΔ`` ad sinum arcus ``ΔΑ`` (:term:`sectio harmonica <sectio-harmonica>`).
+
+Quoniam enim angulus ``ΑΒΓ`` est rectus, angulus vero ``ΑΒΔ`` aequalis angulo ``ΑΒΕ``, dividet arcus ``ΒΓ`` angulum qui deinceps est angulo ``ΕΒΔ`` bifariam; quare (*per 6tam III hujus*) sinus arcus ``ΒΕ`` est ad sinum arcus ``ΒΔ`` ut sinus arcus ``ΕΓ`` ad sinum arcus ``ΓΔ``; & (*per eandem*) ut sinus arcus ``ΕΑ`` ad sinum arcus ``ΑΔ``: sinus igitur arcus ``ΕΓ`` est ad sinum arcus ``ΓΔ`` sicut sinus arcus ``ΕΑ`` ad sinum arcus ``ΑΔ``; & permutando, sinus arcus ``ΓΕ`` est ad sinum arcus ``ΕΑ`` ut sinus arcus ``ΓΔ`` ad sinum arcus ``ΔΑ``. **Q. E. D.**

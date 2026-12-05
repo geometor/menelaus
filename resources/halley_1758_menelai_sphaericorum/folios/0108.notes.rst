@@ -1,0 +1,13 @@
+Folio 0108 — Philological Notes
+===============================
+
+- **Printed page number:** ``92`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; catchword ``Quod`` at bottom right.
+- **Section / boundaries:** Concludes Book III, Prop. VI (final three lines, ending ``Conversa autem hujus manifesta est.``), and contains the entirety of ``PROP. VII. THEOR.`` (spherical isogonal cevians / Stewart-type theorem, ending with ``Q. E. D.``).
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 16–30), showing spherical triangle ``ΑΒΓ`` with isogonal cevians ``ΒΔ``, ``ΒΕ`` produced past base ``ΑΓ`` to ``Η`` and ``Ζ``, and auxiliary arcs ``ΓΗ``, ``ΓΖ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſumptos``, ``ſinus``, ``ſinum``, ``ſicut``, ``Converſa``, ``manifeſta``, ``eſt``, ``Si``, ``baſim``, ``ſub``, ``ſinubus``, ``ſegmentorum``, ``baſis``, ``ſe``, ``ſinuum``, ``ſint``, ``ſinu``, ``ſit``, ``ſubtenſorum``.
+  - Ligatures (``æ`` -> ``ae``): ``æquales``, ``Sphærici``, ``Sphæricum``, ``æqualis``, ``æqualibus``, ``æquabitur``.
+  - Preserved orthography: ``&``, ``à``, ``è``, lowercase Greek delta ``δ`` in ``Αδ``, ``Γδ`` (lines 2–3), omitted period after ``III`` in ``(per 2m III hujus)`` (line 1) and ``(per 2dam III hujus)`` (line 19), ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence (``sumptos duobus rectis...``) continuing from folio ``0107`` (p. 91); completes Prop. VII with ``Q. E. D.``, followed by a corollary/continuation opening with ``Quod`` on folio ``0109`` (p. 93).

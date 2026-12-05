@@ -1,0 +1,33 @@
+Folio 0083 — Philological Decision Log
+======================================
+
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica* (*Almagest*), ed. J. L. Heiberg, Vol. I, Pars I (Leipzig: Teubner, 1898), p. 73.
+- **Running header**: ``ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ Α΄.`` (centered) | ``73`` (top right); omitted from ``0083.rst``.
+- **Quire signature / catchword**: None present.
+- **Line numbering**: Marginal line numbers ``5``, ``10``, ``15`` printed in the right margin (16 lines total).
+- **Section boundaries**:
+  - Lines 1–10 state and prove the second circular (exterior) chord-ratio lemma, ending ``ὅπερ ἔδει δεῖξαι.``
+  - Lines 11–16 open its converse corollary (given arc ``ΓΒ`` and the ratio ``crd(2·ΓΑ) : crd(2·ΑΒ)``, arc ``ΑΒ`` is given).
+- **Diagrams**:
+  - One centered geometric diagram appears on the page between lines 13 and 14: circle ``ΑΒΓ`` with center ``Δ``, diameter extended leftwards through ``Α`` to ``Ε``, secant ``ΓΒ`` extended to ``Ε``, radius ``ΔΒ``, and perpendicular ``ΔΖ`` dropped from center ``Δ`` onto chord ``ΒΓ``. No calibrated SVG crop has yet been extracted for this folio (``graphics: []`` in ``0083.json``).
+- **Orthographic & typographic notes**:
+  - Preserved Heiberg's exact letter orderings (``ΒΕ`` in line 3; ``ΕΒ`` in lines 7, 10) and bracketed citation ``[Eucl. VI, 4]`` (line 8).
+  - Preserved iota subscripts in ``τῷ προτέρῳ λημματίῳ`` (line 4) and ``δοθῇ`` (lines 12, 14).
+- **Cross-folio continuity**:
+  - Opens at a fresh paragraph continuing the setup from p. 72 (``0082``).
+  - Ends mid-sentence at line 16 (``... ἡ μὲν``), continuing directly on p. 74 (``0084``) line 1 (``ὑπὸ ΒΔΖ γωνία...``).
+
+Heiberg Critical Apparatus (p. 73)
+----------------------------------
+
+- **1.** ``ΓΑ] ΑΓ D.``
+- **2.** ``οὕτως] corr. ex οὕτω A¹.``
+- **4.** ``γάρ] om. BC.``
+- **6.** ``ἔσται] om. D.``
+- **7.** ``ὡς] γίνεται ὡς D.`` | ``ἡ (pr.)] ins. D³.`` | ``ΒΖ] ΖΒ D.`` | ``πρὸς τήν] πρός corr. ex πρό D³.``
+- **8.** ``ὡς] supra scr. D³.``
+- **10.** ``ὅπερ ἔδει δεῖξαι] ο >: AC, περιφέρειαν comp. B, om. D.``
+- **11.** ``ϛ΄ mg. A.`` | ``δέ] δ’ D.``
+- **12.** ``ἡ] ἥ τε D.`` | ``δοθῇ] δοθείη D.`` | ``ὁ (pr.)] om. D.``
+- **13.** ``τῆς (pr.) — διπλῆν] ins. B³.`` | ``ΓΑ] -Α in ras. A.`` | ``ΓΑ — 14. ΑΒ (pr.)] supra scr. C².`` | ``πρὸς τήν] corr. ex πρὸς [comp.] D³.``
+- **14.** ``ΑΒ (pr.)] etiam in textu C.`` | ``δοθῇ] del. B³, δοθήσεται D.`` | ``δοθήσεται] om. D.``

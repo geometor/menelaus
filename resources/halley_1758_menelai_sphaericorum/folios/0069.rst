@@ -1,0 +1,17 @@
+:folio: 0069
+:page: 53
+:book: II
+:section: Prop. III–IV
+:title: Prop. III (continued) and Prop. IV. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΙΒΔ`` unius major est angulo alterius ``ΒΔΘ``; prioris autem trianguli angulus reliquus apud latus commune, nempe angulus ``ΒΔΙ``, minor est reliquo alterius angulo ``ΘΒΔ``; tertii autem anguli in utroque, nempe anguli ``Θ`` & ``Ι``, majores sunt recto: latera igitur, quae angulis majoribus subtenduntur, erunt (*per* 19\ :sup:`m` I. *hujus*) majora, quaeque angulis minoribus minora: ac proinde arcus ``ΔΙ`` major erit quam ``ΒΘ``, & ``ΘΔ`` major arcu ``ΒΙ``. Q. E. D.
+
+PROP. IV. THEOR.
+
+*In triangulo Sphaerico, si fuerint duo crura aequalia, & angulus ab iisdem contentus non major recto; & uterque reliquorum angulorum acutus; & si capiantur in uno crurum duo arcus aequales, sive continui sive disjuncti; ac ducantur ab extremitatibus arcuum sumptorum ad basim arcus circulorum magnorum, continentes cum eadem basi angulos aequales angulis trianguli qui ad basim: tum segmenta basis erunt arcus inaequales, quorum ille qui adjacet lateri trianguli indiviso major erit altero ab eodem remotiore: erunt quoque duo arcus extremi (quorum alter adjacet lateri indiviso, alter angulo eidem opposito) simul sumpti aequales duobus reliquis arcubus intermediis. Quod si capiantur ex basi arcus aequales, sive continui sive disjuncti, ac ab eorum extremitatibus ducantur arcus ad alterum crurum, qui contineat cum basi angulos aequales angulo ad basim trianguli: abscindent hi arcus è crure illo segmenta inaequalia, quorum quod propius est cruri indiviso minus erit remotiore: & erit crus indivisum, una cum illo arcu qui adjacet angulo eidem cruri opposito simul sumpto, minus duobus reliquis arcubus intermediis simul sumptis.*
+
+In triangulo Sphaerico aequicruri ``ΑΒΓ`` sint crura aequalia ``ΑΒ``, ``ΒΓ``; angulus vero non major recto sit ``Β``; uterque vero reliquorum angulorum ``Α``, ``Γ`` sit minor recto; & abscindantur ex arcu ``ΒΓ`` duo arcus aequales ``ΒΔ``, ``ΕΖ``; & per puncta ``Δ``, ``Ε``, ``Ζ`` ducantur ad basim ``ΑΓ`` arcus circulorum magnorum ``ΔΙ``, ``ΕΘ``, ``ΖΚ``,

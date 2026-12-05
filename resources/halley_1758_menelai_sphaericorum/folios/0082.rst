@@ -1,0 +1,20 @@
+:folio: 0082
+:page: 66
+:book: II
+:section: Prop. VIII–IX
+:title: Sphaericorum Lib. II, Prop. VIII–IX (p. 66)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+gulo ``ΓΖΚ``, ``ΛΜΙ``, etiam aequales; erit ``ΖΓ`` ipsi ``ΛΜ`` aequalis. Major autem est ``ΜΝ`` quam ``ΒΔ``: fiat igitur ``ΜΧ`` aequalis ipsi ``ΒΔ``, & erit ``ΛΧ`` aequalis ipsi ``ΓΕ``. Quoniam igitur ``ΓΚ``, ``ΛΙ`` sunt aequales, uti & ``ΚΘ``, ``ΙΑ`` aequales; erunt toti ``ΓΘ``, ``ΛΑ`` aequales. Et ``ΧΛ``, ``ΓΕ`` sunt aequales; adeoque ``ΕΓ``, ``ΓΘ`` sunt aequales ipsis ``ΧΛ``, ``ΛΑ``, respective. Et angulus ``ΕΓΘ`` aequalis est angulo ``ΧΛΑ``; quare basis ``ΕΘ`` aequalis est basi ``ΧΑ``, & angulus ``ΧΑΛ`` aequalis est angulo ``ΓΘΕ``. Angulus autem ``ΧΑΛ`` minor est quam ``ΒΑΛ``: angulus igitur ``ΓΘΕ`` minor est angulo ``ΒΑΓ``. Q. E. D.
+
+PROP. IX. THEOR.
+================
+
+*Si trianguli Sphaerici uterque angulorum ad basim fuerit acutus, & uterque arcuum eosdem subtendentium minor quartâ circuli; & in eorundem non majore capiantur arcus aequales, à quorum extremitatibus ducantur arcus ad basim, continentes cum ea angulos aequales contento sub basi & arcu indiviso: abscindent hi arcus è basi portiones inaequales, quarum quae propior est arcui indiviso trianguli major erit remotiore ab eodem.*
+
+In triangulo Sphaerico ``ΑΒΓ``, sit uterque angulorum ``ΓΑΒ``, ``ΑΓΒ`` acutus, & utrumque crus ``ΑΒ``, ``ΒΓ`` minus quadrante; & in crure ``ΒΓ``, quod non sit majus altero, capiantur duo arcus aequales ``ΒΔ``, ``ΕΖ``, & ducantur arcus circulorum magnorum ``ΔΙ``, ``ΕΘ``, ``ΖΚ``, occurrentes arcui ``ΓΑ`` sub angulis aequalibus angulo ``Α``: dico quod ``ΑΙ`` major est quam ``ΘΚ``.
+
+Sit primo ``ΑΒ`` aequalis ipsi ``ΒΓ``, & de punctis ``Β``, ``Δ``, ``Ε``, ``Ζ`` demittantur ad angulos rectos super basim ``ΑΓ`` arcus ``ΒΛ``, ``ΔΜ``, ``ΕΝ`` & ``ΖΞ``; cumque ``ΑΒ`` aequalis sit ipsi ``ΒΓ``, & ``ΒΛ`` normalis super ``ΑΓ``, erunt ``ΑΛ``, ``ΛΓ`` aequales; quare ``ΑΓ`` duplus est ipsius ``ΑΛ``: pariter ``ΓΙ`` duplus ipsius ``ΓΜ``. Et quoniam excessus arcus ``ΑΓ`` supra ``ΓΙ`` duplus est excessûs dimidii ipsius ``ΑΓ`` supra dimidium

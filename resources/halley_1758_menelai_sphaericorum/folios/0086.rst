@@ -1,0 +1,15 @@
+:folio: 0086
+:page: 70
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 70)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*ad* ``ΘΒ`` *erit sicut sinus anguli* ``Β`` *ad sinum complementi arcus* ``ΑΒ``. *Sed arcus momentaneus* ``ΑΗ`` *est ad* ``ΑΚ`` *sicut radius ad sinum anguli* ``Α``; *ratio igitur arcus* ``ΑΗ`` *ad* ``ΘΒ`` *componitur ex ratione quam habet sinus anguli* ``Β`` *ad sinum arcus* ``ΜΒ``, *& ex eâ quam habet radius ad sinum anguli* ``Α``. *Manente autem angulo* ``Α``, *ratio radii ad sinum anguli* ``Α`` *data est: proinde ubicunque ducatur arcus* ``ΑΒ`` *inter semicirculos* ``ΔΕΓ``, ``ΔΑΓ``; *si fiat ut sinus anguli* ``Β`` *ad sinum arcus* ``ΜΒ`` *ita* ``ΑΗ`` *ad quartam proportionalem, erit ea quarta semper in data ratione ad* ``ΒΘ``, *nempe in ratione radii ad sinum anguli* ``Α``; *atque adeo ubi maxima fuerit ratio sinus anguli* ``Β`` *ad sinum ipsius* ``ΜΒ``, *ibi quoque maxima erit ratio arcuum momentaneorum* ``ΑΗ`` *ad* ``ΘΒ``.
+
+*Concipe jam arcum* ``ΑΒ`` *motu aequabili ferri de* ``Γ`` *ad* ``Δ`` *inter arcus* ``ΓΕΔ``, ``ΓΑΔ``, *manentibus angulis* ``Α`` *&* ``Γ``; *ac manifestum est continue augeri arcum* ``ΑΒ``, *usque dum* ``Β`` *ad* ``Ε`` *feratur, &* ``Α`` *ad* ``Ζ``; *atque adeo sinum arcus* ``ΜΒ`` *eousque minui, minimumque fieri coëuntibus punctis* ``Β``, ``Ε``: *ultra vero* ``Ε`` *augeri. Angulus autem* ``Β`` *continue augetur, & apud* ``Ε`` *in omni casu fit recto major: ubique etiam recto major est, si anguli* ``Α``, ``Γ`` *simul minores fuerint recto. Si vero simul majores fuerint recto, angulus* ``Β`` *de* ``Γ`` *prodiens fit primo acutus, dein rectus, ac denique obtusus, priusquam* ``Β`` *ad* ``Ε`` *pervenit. Anguli autem acuti sinus aucto angulo augetur, obtusi vero sinus eo aucto minuitur, uti manifestum est.*
+
+*Ut igitur habeatur ratio maxima sinus anguli* ``Β`` *ad sinum arcus* ``ΜΒ``, *simul augeri vel simul minui debent sinus isti in eadem ratione quam habent inter se. In quadrante autem* ``ΕΔ`` *minuitur sinus anguli obtusi* ``Β``, *interea dum augetur sinus arcus* ``ΒΜ``; *atque adeo in toto illo quadrante ratio arcuum momentaneorum* ``ΑΗ`` *ad* ``ΘΒ`` *minuitur, minimaque fit in puncto* ``Δ``. *In quadrante vero* ``ΕΓ``, *si anguli* ``Α``, ``Γ`` *simul minores fuerint recto,*

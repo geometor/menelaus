@@ -1,0 +1,24 @@
+:folio: 0065
+:page: 49
+:book: II
+:section: Prop. I–II
+:title: Conclusion of Prop. II.1 and Opening of Prop. II.2
+:language: la
+:unit: sphaerica/liber_ii/prop_01
+:kind: body
+:status: transcribed
+
+angulus ``ΕΑΒ`` major angulo ``Γ``. Fiat angulus ``ΕΑΚ`` (*per* 1\ :sup:`m` I. *hujus*) aequalis angulo ``Γ``; cumque anguli apud aequales arcus duorum triangulorum ``ΓΔΙ``, ``ΑΚΕ`` sint respective aequales; erit arcus ``ΕΚ`` aequalis arcui ``ΙΔ``: & arcus ``ΕΜ`` aequalis est arcui ``ΜΙ``; quare arcus ``ΜΚ`` aequalis est arcui ``ΜΔ``. Polo igitur ``Μ``, intervallo ``ΜΔ``, describatur arcus circuli ``ΚΛΔ``, qui arcui ``ΑΒ`` occurrat in puncto ``Λ``; & ducatur arcus circuli magni ``ΜΛΖ``. Quoniam autem angulus ``Α`` est obtusus, erit ``ΒΓ`` major quam ``ΑΒ``; adeoque ``ΓΙ`` major quam ``ΑΖ``. Ponatur itaque in arcu ``ΓΙ`` arcus ``ΙΘ`` ipsi ``ΑΖ`` aequalis, & per ``Δ``, ``Θ`` transeat arcus circuli magni ``ΔΘ``: dico angulum ``ΔΘΓ`` aequalem esse angulo ``ΒΑΓ``.
+
+Quoniam enim arcus ``ΜΛΖ`` aequalis est arcui ``ΜΔΙ``, & ``ΜΛ`` ipsi ``ΜΔ`` aequalis; erit arcus ``ΛΖ`` arcui ``ΙΔ`` aequalis. Fecimus autem arcus ``ΑΖ``, ``ΙΘ`` aequales, & anguli ``ΔΙΘ``, ``ΛΖΑ`` sunt etiam aequales, quippe recti: erit igitur angulus ``ΔΘΙ`` (*per* 4\ :sup:`m` I. *hujus*) aequalis angulo ``ΒΑΖ``: quapropter angulus deinceps ``ΔΘΓ`` aequalis erit angulo ``ΒΑΓ``. Q. E. D.
+
+.. unit-break:: sphaerica/halley_uncompiled
+
+PROP. II. PROBL.
+----------------
+
+*In omni triangulo Sphaerico, duos angulos acutos habente, si capiatur punctum vel intra triangulum, vel in aliquo è lateribus angulos illos acutos subtendentibus: possumus ducere è puncto sumpto ad latus trianguli, apud quod sunt duo anguli illi acuti, arcum circuli magni, qui contineat cum eo angulum aequalem angulo contento sub eodem & reliquo latere trianguli.*
+
+In triangulo Sphaerico ``ΑΒΓ`` sit uterque angulus ``Α``, ``Γ`` acutus, & capiatur primo in altero è lateribus ``ΒΓ`` punctum aliquod ``Δ``: dico possibile esse ducere de ``Δ`` arcum circuli magni, qui contineat cum arcu ``ΑΓ``, a parte puncti ``Γ``, angulum aequalem angulo ``Α``.
+
+Quoniam enim uterque angulus ``Α``, ``Γ`` minor est recto; ex utroque termino ``Α``, ``Γ`` erigantur arcus ``ΓΖ``, ``ΖΑ`` ad rectos angulos super ``ΑΓ``; & manifestum est eos concursuros ultra punctum ``Β``. Conveniant in ``Ζ``, quod polus erit arcus ``ΑΓ``, & ducatur ``ΖΔΙ`` arcus circuli magni: dein polo ``Ζ``, intervallo ``ΖΔ``, describatur arcus ``ΔΘ``, & per ``Θ`` ducatur arcus circuli magni ``ΖΘΚ``. Jam

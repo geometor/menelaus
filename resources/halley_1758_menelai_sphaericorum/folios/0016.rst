@@ -1,0 +1,19 @@
+:folio: 0016
+:page: [viii]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [viii])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+magis optandum esset, ut Exemplar suum quam fideliter expressisset, nullis Adjectionibus auctum. Hoc enim modo, quid *Menelai* esset melius constaret, a quo, saltem prout nunc damus, tam Propositionum Numero, quam enunciandi Forma, longissime abit: An omnes Libros tres *Menelai* contineret *Mersenni* Exemplar quoque constaret; de quo saltem Suspicio sit, quum Librum secundum, *ex Traditione* Maurolyci, inscribat, duorum reliquorum Traductoris nulla habita Mentione.
+
+Quod vero *Mersennus* ait *Menelaum* aliter *Mileum* appellari, "(& sic vocatur a Luca Gaurico in Calendario Ecclesiastico novo) metuo, inquit Vossius, [27]_ ne Error sit, ac Meleus, vel Mileus, Compendio Literarum, sive, ut vulgo loquuntur, Abbreviatura, fuerit exaratum, pro eo quod integre foret *Menelaus*." Ut ut vero id sit, utrisque Exemplaribus *Hebraicis* praedictis, מילאוס [28]_ *Mileus*, & מיליאוס [29]_ *Milieus* dicitur, sive compendio Literarum, in Codicibus Graecis, quibus usi sunt Traductores, id tribuendum sit, sive Orientalium Pronunciationi, & quod ita eorum Aures melius ferrent.
+
+Haec fere sunt, quae ut scires, Tua interesse credidimus. Vale, & Conatibus nostris fave.
+
+.. [27] De Mathes. cap. 34. §. 12.
+.. [28] Hunting. N\ :sup:`o.` 16.
+.. [29] Hunting. N\ :sup:`o.` 96. Sed duobus illis Codicibus Arabicis Seld. Nomen plenius effertur مانالاوس *Manalaus*.

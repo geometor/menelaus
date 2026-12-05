@@ -1,0 +1,22 @@
+:folio: 0105
+:page: 89
+:book: III
+:section: Prop. IV–V
+:title: Sphaericorum Lib. III, Prop. IV–V (p. 89)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+dico sinum arcus ``ΑΗ`` esse ad sinum arcus ``ΗΓ`` sicut sinus arcus ``ΔΘ`` ad sinum arcus ``ΘΖ``.
+
+Ponamus enim polos duorum arcuum ``ΑΓ``, ``ΖΔ`` esse ad puncta ``Κ``, ``Λ``: itaque quoniam anguli ad puncta ``Η``, ``Θ`` sunt recti, atque anguli ad puncta ``Α``, ``Δ`` sunt aequales, ac puncta ``Κ``, ``Λ`` poli sunt arcuum ``ΑΓ``, ``ΔΖ``: erit (*per praecedens*) sinus arcus ``ΑΗ`` ad sinum arcus ``ΔΘ`` in ratione composita ex ea quam habet sinus arcus ``ΒΗ`` ad sinum arcus ``ΕΘ``, & ratione sinus arcus ``ΕΛ`` ad sinum arcus ``ΒΚ``. Rursus, quoniam anguli apud ``Η``, ``Θ`` sunt recti, & anguli apud ``Γ``, ``Ζ`` sunt aequales & non recti; erit (*per eandem*) sinus arcus ``ΓΗ`` ad sinum arcus ``ΖΘ`` in ratione composita ex iisdem rationibus, nempe ex ratione sinus arcus ``ΒΗ`` ad sinum arcus ``ΕΘ``, & ex ea quam habet sinus arcus ``ΕΛ`` ad sinum arcus ``ΒΚ``. Est igitur sinus arcus ``ΑΗ`` ad sinum arcus ``ΔΘ`` sicut sinus arcus ``ΓΗ`` ad sinum arcus ``ΖΘ``; & permutando erunt etiam proportionales. Q. E. D.
+
+PROP. V. THEOR.
+===============
+
+*Si duo triangula Sphaerica habeant duos angulos ad utriusque basim aequales acutos, alios vero duos rectos; reliquis autem angulis subtendantur latera quadrante circuli minora: erit sinus summae duorum arcuum angulum acutum comprehendentium in altero triangulorum, ad sinum differentiae eorundem arcuum, sicut sinus summae arcuum in altero angulum acutum continentium, ad sinum differentiae eorundem.*
+
+Sint duo triangula ``ΑΒΓ``, ``ΔΕΖ``, quorum duo anguli ad puncta ``Α``, ``Δ`` sint recti, duo vero alii ad ``Γ``, ``Ζ`` aequales acuti; ac sit utrumque latus ``ΓΑ``, ``ΖΔ`` minus quadrante circuli: dico quod sinus arcuum ``ΒΓ``, ``ΓΑ`` simul sumptorum est ad sinum differentiae ipsorum ``ΒΓ``, ``ΓΑ``, sicut sinus summae arcuum ``ΕΖ``, ``ΖΔ``, ad sinum differentiae eorundem arcuum.
+
+Centro ``Γ``, intervallo ``ΓΒ`` describatur semicirculus ``ΗΒΙ``, ut

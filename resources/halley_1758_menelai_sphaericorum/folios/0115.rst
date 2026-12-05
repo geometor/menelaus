@@ -1,0 +1,28 @@
+:folio: 0115
+:page: 99
+:book: III
+:section: Prop. XI / Prop. XII
+:title: Halley 1758 p. 99 — Liber III Prop. XI / Prop. XII
+:language: la
+:unit: sphaerica/liber_iii/prop_11
+:kind: body
+:status: verified
+
+.. picture:: 0115.g1.svg
+   :alt: Calibrated vector diagram for folio 0115.g1
+
+Ducatur recta ``ΑΓ``, quae producatur ad occursum diametri ``ΒΘ`` etiam productae ad punctum ``Ν``, ac erit ``ΑΝ`` ad ``ΝΓ`` sicut ``ΑΘ`` ad ``ΓΚ``, ac dividendo ``ΓΝ`` erit ad ``ΑΓ`` sicut ``ΓΚ`` ad ``ΑΙ`` sive ad differentiam ipsarum ``ΑΘ``, ``ΓΚ``. Sed ``ΝΓ`` major est arcu ``ΒΓ``, utpote Tangente major, & subtensa ``ΑΓ`` minor est arcu ``ΑΓ``: ratio igitur arcus ``ΑΓ`` ad arcum ``ΓΒ`` major est ratione rectae ``ΓΑ`` ad rectam ``ΝΓ``. Componendo itaque ratio arcus ``ΑΒ`` ad ``ΒΓ`` major erit ratione ``ΑΝ`` ad ``ΝΓ``, hoc est ratione ``ΑΘ`` ad ``ΚΓ``. **Q. E. D.**
+
+*Coroll. 1.* Permutando igitur, ratio arcus majoris ad sinum suum major est ratione arcus minoris ad sinum suum; atque adeo quo minor est arcus eo minor erit ratio ejus ad sinum eidem adjacentem.
+
+*Coroll. 2.* Unde manifestum fiet, quod si sinus quatuor arcuum proportionales fuerint, sive si ``ΑΘ`` sit ad ``ΓΚ`` sicut ``ΔΛ`` ad ``ΕΜ``, major erit ratio arcus ``ΑΒ`` ad ``ΒΓ`` ratione arcus ``ΒΔ`` ad ``ΒΕ``.
+
+*Coroll. 3.* Manente autem dicta ratione sinuum, dividendo, ratio arcus ``ΑΓ`` ad arcum ``ΔΕ`` eo major erit quo majores sunt sinus isti.
+
+.. unit-break:: sphaerica/liber_iii/prop_12
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 99*)
+
+   *Si trianguli Sphaerici alter angulorum ad basim fuerit acutus, alter vero rectus; neque fuerit latus angulo recto subtensum majus quadrante circuli; & in hoc latere capiantur duo arcus, à quorum terminis ducantur arcus ad basim normales, atque hi arcus in latere sumpti fuerint aequales: erunt arcus, qui inter normales illos intercipiuntur, inaequales; eorumque major adjacebit angulo recto. Evenient autem in hoc casu caetera omnia quae in praecedentibus descripsimus.*
+
+Sit triangulum Sphaericum ``ΑΒΓ``, cujus angulus ``Β`` acutus, angulus vero ``Α`` rectus; nec sit latus ``ΒΓ`` majus quadrante circuli; & in latere ``ΒΓ`` sumantur duo arcus ``ΓΔ``, ``ΖΘ``, per quorum terminos,

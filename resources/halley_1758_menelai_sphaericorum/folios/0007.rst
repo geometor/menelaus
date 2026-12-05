@@ -1,0 +1,26 @@
+:folio: 0007
+:page: [title]
+:book: Title
+:section: Title Page
+:title: Menelai Sphaericorum Libri III (Oxonii, 1758)
+:language: la
+:unit: sphaerica/title
+:kind: frontmatter
+:status: transcribed
+
+| *MENELAI*
+| SPHAERICORUM
+| LIBRI III.
+
+| Quos olim, collatis MSS. *Hebraeis* &
+| *Arabicis*, Typis exprimendos curavit
+| Vir Cl. Ed. HALLEIUS L. L. D.
+| R. S. S. & Geometriae Professor Savil.
+| *Oxoniensis*.
+
+| Praefationem addidit
+| G. COSTARD, A. M.
+
+| *OXONII,*
+| SUMPTIBUS ACADEMICIS,
+| M DCC LVIII.

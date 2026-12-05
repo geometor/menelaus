@@ -1,0 +1,23 @@
+:folio: 0119
+:page: 103
+:book: III
+:section: Prop. XIII
+:title: Halley 1758 p. 103 — Liber III Prop. XIII
+:language: la
+:unit: sphaerica/liber_iii/prop_13
+:kind: body
+:status: verified
+
+.. picture:: 0119.g1.svg
+   :alt: Calibrated vector diagram for folio 0119.g1
+
+.. picture:: 0119.g2.svg
+   :alt: Calibrated vector diagram for folio 0119.g2
+
+arcuum ``ΑΕ``, ``ΘΚ`` major differentia arcuum ``ΕΚ``, ``ΗΛ`` sive arcuum ``ΕΗ``, ``ΛΚ``, in figura prima: in figura secunda, summa arcuum ``ΑΕ``, ``ΘΚ`` major erit summa ipsorum ``ΕΗ``, ``ΚΛ``. In utraque itaque figura arcus ``ΑΕ`` major est quam ``ΕΗ``.
+
+Quod si ``ΑΕ`` aequalis fuerit ipsi ``ΕΗ``; quoniam, in figura prima, arcuum ``ΑΘ``, ``ΕΚ``, sive arcuum ``ΑΕ``, ``ΘΚ``, differentia minor est differentia arcuum ``ΕΚ``, ``ΗΛ``; hoc est, arcuum ``ΕΗ``, ``ΚΛ``; & in figura secunda, summa arcuum ``ΑΕ``, ``ΘΚ`` minor est summa arcuum ``ΕΗ``, ``ΚΛ``. In utraque igitur figura arcus ``ΚΘ`` minor erit quam ``ΚΛ``. Atque universim ratio arcus ``ΑΕ`` ad ``ΕΗ`` major erit ratione quam habet arcus ``ΘΚ`` ad ``ΚΛ``. Unde & ex praecedente constabit rationem arcus ``ΑΕ`` ad ``ΕΗ`` majorem esse ratione arcus ``ΓΔ`` ad ``ΔΖ``. **Q. E. D.**
+
+Pari modo ostendi potest quod, si angulus ``Α`` trianguli ``ΑΒΓ`` fuerit obtusus, qui vero ad ``Β`` acutus, & arcus ``ΒΓ`` non excesserit quadrantem; ac capiantur in arcu ``ΒΓ`` duo arcus ut ``ΓΔ``, ``ΔΖ``, & ducantur ad basim ``ΑΒ`` duo arcus ``ΔΕ``, ``ΖΗ``, continentes cum ea angulos aequales angulo ``Α`` iisdem relativo; ducantur etiam perpendiculares ``ΓΘ``, ``ΔΚ``, ``ΖΛ``: tum eadem quoque evenient quae modo diximus. Et universim ratio arcus ``ΑΕ`` ad ``ΕΗ`` major erit ratione arcus ``ΘΚ`` ad ``ΚΛ``. Unde etiam constabit rationem ``ΑΕ`` ad ``ΕΗ`` majorem esse ratione arcus ``ΓΔ`` ad ``ΔΖ``. **Q. E. D.**
+
+**SCHOLION.** *Ut autem haec melius intelligantur, Scholium hoc subjungere visum est. Quoniam sinus arcus* ``ΑΘ`` *est ad sinum arcus* ``ΘΒ`` *sicut sinus arcus* ``ΕΚ`` *ad sinum arcus* ``ΚΒ``, *&c. contineant arcus* ``ΑΘ``, ``ΘΒ`` *angulum aliquem* ``ΑΘΒ``, *& in* ``ΑΘ`` *capiantur*

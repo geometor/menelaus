@@ -1,0 +1,19 @@
+:folio: 0045
+:page: 29
+:book: I
+:section: Prop. XXIV
+:title: Prop. XXIV (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*angulis ipsius trianguli; nempe unusquisque relativo suo ad idem latus constituto minor.*
+
+Trianguli Sphaerici ``ΑΒΓ`` sit angulus ``Β`` non minor recto, & dividantur arcus ``ΑΒ``, ``ΒΓ`` bifariam in punctis ``Δ``, ``Ε``; & ducatur arcus circuli magni ``ΔΕ``: dico angulum ``ΒΔΕ`` minorem esse angulo ``ΒΑΓ``, & angulum ``ΒΕΔ`` minorem angulo ``ΒΓΑ``.
+
+Quoniam arcus ``ΑΒ``, ``ΒΓ`` sunt latera trianguli Sphaerici, minores erunt semicirculo (*per def. 2*\ :sup:`m.`) Est autem ``ΒΔ`` dimidium ipsius ``ΑΒ``, & ``ΒΕ`` dimidium ipsius ``ΒΓ``: quare uterque ``ΒΔ``, ``ΒΕ`` minor est quartâ circuli; & angulus ``Β`` non minor est recto; quare (*per 22*\ :sup:`m` *huj.*) erit uterque angulorum ``ΒΔΕ``, ``ΒΕΔ`` minor recto. Jam si neuter angulorum ``Α``, ``Γ`` minor fuerit recto, manifestum est angulum ``ΒΔΕ`` acutum minorem esse angulo ``Α`` obtuso, & angulum ``ΒΕΔ`` minorem angulo ``Γ``.
+
+Quod si fuerit uterque angulus ``Α``, ``Γ`` minor recto: dico etiam angulum ``ΒΕΔ`` minorem esse angulo ``Γ``, & ``ΒΔΕ`` minorem angulo ``Α``.
+
+Dividatur enim arcus ``ΑΓ`` bifariam in ``Ζ``, ac ducantur arcus circulorum magnorum ``ΔΖ``, ``ΓΔ``. Jam quoniam ``ΒΕ`` aequalis est ipsi ``ΕΓ``, ac ``ΔΕ`` communis est, atque angulus ``ΔΕΒ`` minor est recto, atque adeo minor angulo ``ΔΕΓ``; erit (*per 8*\ :sup:`m` *hujus*) arcus ``ΒΔ``, hoc est ``ΔΑ``, minor arcu ``ΔΓ``. Angulus autem ``ΑΖΔ`` minor est angulo ``ΔΖΓ``; quare angulus ``ΔΖΑ`` est minor recto, atque angulus ``Α`` est etiam minor recto; quare duo anguli ``Ζ``, ``Α`` super arcum ``ΑΖ`` constituti sunt singuli minores recto: quapropter arcus circuli magni, de puncto ``Δ`` ad angulos rectos super arcum ``ΑΓ`` demissus, occurret arcui ``ΑΖ``. Sit ille arcus ``ΔΙ``. Cumque angulus ``ΑΙΔ`` rectus est, atque angulus ``Α`` acutus, erit arcus ``ΑΔ`` major arcu ``ΔΙ``. Sed arcus ``ΑΔ`` minor est quadrante, quare arcus ``ΔΙ`` est etiam minor quadrante. Quoniam vero ``ΔΙ`` est ad angulos rectos super arcum ``ΑΓ``, & minor est quadrante, erit (*per 1*\ :sup:`mam` *III. Theod.*) recta jungens puncta ``Δ``, ``Ι`` minor quavis alia de ``Δ`` ad arcum ``ΑΓ`` prodeunte, eidemque propior minor erit remotiore. Sed

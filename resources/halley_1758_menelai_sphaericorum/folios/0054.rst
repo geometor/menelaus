@@ -1,0 +1,17 @@
+:folio: 0054
+:page: 38
+:book: I
+:section: Prop. XXX
+:title: Prop. XXX (continued), Corollarium, and Editorial Note
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+arcus ``ΒΓ``, & erunt ``ΒΓ``, ``ΓΙ`` simul sumpti aequales arcubus ``ΑΒ``, ``ΒΓ`` simul sumptis. Sed ``ΙΓ``, ``ΓΒ`` simul (*per 5*\ :sup:`m` *hujus*) majores sunt arcubus ``ΒΔ``, ``ΔΙ`` simul; quare ``ΑΒ``, ``ΒΓ`` majores sunt ipsis ``ΒΔ``, ``ΔΙ``. Arcus autem ``ΒΔ``, ``ΔΙ`` simul sumpti dupli sunt arcûs ``ΒΔ``; quare arcus ``ΑΒ``, ``ΒΓ`` simul majores sunt duplo ipsius ``ΒΔ``. Q.E.D.
+
+Quod si arcus ``ΒΔ`` dividat angulum ``Β`` bifariam: dico quoque quod ``ΑΒ``, ``ΒΓ`` simul sunt majores duplo arcus ``ΒΔ``. Quoniam enim ``ΒΔ`` dividit angulum ``Β`` bifariam; erit, per jam demonstrata, arcus ``ΓΔ`` major quam ``ΔΑ``. Fiat ``ΔΖ`` ipsi ``ΔΑ`` aequalis, & ducatur ``ΒΖ`` arcus circuli magni, & per puncta ``Ι``, ``Ζ`` arcus ``ΙΖΗ``. Quoniam autem ``ΖΔ`` aequalis est ipsi ``ΔΑ``, & posuimus ``ΔΙ`` ipsi ``ΒΔ`` aequalem, angulique ``ΑΔΒ``, ``ΙΔΖ`` sunt aequales: erit arcus ``ΑΒ`` aequalis arcui ``ΙΖ``, & angulus ``ΒΑΔ`` aequalis angulo ``ΔΖΙ``. Angulus autem ``ΒΑΔ`` (*per 9*\ :sup:`m` *hujus*) major est angulo ``ΒΓΔ``; quare angulus ``ΔΖΙ`` major est angulo ``ΒΓΔ``. Sed angulus ``ΔΖΙ`` aequalis est angulo ``ΓΖΗ``, quare angulus ``ΓΖΗ`` major est angulo ``ΒΓΔ``; & angulus ``ΓΖΒ`` major est angulo ``ΓΖΗ``, adeoque multo major angulo ``ΒΓΖ``: proinde (*per 7*\ :sup:`m` *huj.*) arcus ``ΓΒ`` major est arcu ``ΖΒ``. Verum arcus ``ΙΖ``, ``ΖΒ`` simul (*per 5*\ :sup:`m` *hujus*) majores sunt quam ``ΒΔ``, ``ΔΙ``; adeoque ``ΙΖ``, ``ΓΒ`` multo majores sunt arcubus ``ΒΔ``, ``ΔΙ``. Est autem ``ΙΖ`` ipsi ``ΑΒ`` aequalis; quare ``ΑΒ``, ``ΒΓ`` simul majores sunt ipsis ``ΒΔ``, ``ΔΙ`` simul. Sed ``ΒΔ``, ``ΔΙ`` sunt dupli ipsius ``ΒΔ``; quare ``ΑΒ``, ``ΒΓ`` simul majores sunt duplo ipsius ``ΒΔ``. Q.E.D.
+
+*Coroll. E contra vero, si latera trianguli simul sumpta majora sint semicirculo; erit arcus, bifariam dividens vel angulum contentum, vel latus tertium, major dimidio laterum continentium simul sumptorum.*
+
+*Tricesima haec Propositio in duas dividitur in Codd.* Arabicis, *apud quos facit Prop.* XXXIII & XXXIV.

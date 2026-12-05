@@ -1,0 +1,16 @@
+Folio 0031 — Philological Notes
+===============================
+
+- **Printed page number:** ``15`` (top right).
+- **Running header:** ``Sphæricorum Lib. I.`` (``Sphæricorum`` in italics, ``Lib. I.`` in roman).
+- **Quire signature / catchword:** No signature; catchword ``liquorum`` (italic) at bottom right.
+- **Section / boundaries:**
+  - Concludes **Prop. XIV** (finishing the right-angle case with ``Q. E. D.``, followed by the non-right case keyed to footnote ``a`` and ending with ``Q. E. D.``).
+  - Halley's editorial footnote ``a`` noting that in the Arabic manuscripts Prop. XIV is divided into two propositions (making the second case Prop. XV), while Halley retains the Hebrew codex numbering here and throughout (this is the exact page 15 cited by Costard in *Praefatio* footnote 21).
+  - Opens **PROP. XV. THEOR.** (beginning of enunciation, breaking mid-word ``re-`` / ``liquorum`` onto folio ``0032``, p. 16).
+- **Diagrams / non-text elements:** One woodcut geometric diagram inset at right center (not yet calibrated as ``.g*.svg``): two spherical triangles ``ΑΒΓ`` and ``ΔΕΖ`` augmented with the poles ``Ι`` (of ``ΑΒ``) and ``Η`` (of ``ΔΕ``) and arcs ``ΙΑ``, ``ΙΒ``, ``ΙΓ`` and ``ΗΔ``, ``ΗΕ``, ``ΗΖ``; labels ``Ι``, ``Β``, ``Α``, ``Γ`` and ``Η``, ``Ε``, ``Δ``, ``Ζ``.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſicut``, ``ſi``, ``manifeſtum``, ``tranſire``, ``eſſe``, ``tranſeant``, ``ſunt``, ``baſis``, ``baſi``, ``ipſis``, ``reſpective``, ``obtuſi``, ``poſteriorem``, ``ſequentibus``, ``Si``, ``ſuo``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``præcedentem``, ``æquales``, ``Hebræi``, ``Sphærica``, ``æqualia``.
+  - Preserved orthography: ``(*per* 12\ :sup:`m` *hujus*)``, ``(*per* 15\ :sup:`m` I. *Theod.*)``, ``(*per* 4\ :sup:`m` *hujus*)``, ``XV\ :sup:`tam```. Uppercase Greek point letters (including Greek Capital Letter Iota ``Ι``, U+0399) wrapped in double backticks.
+- **Cross-folio continuity:** Opens mid-sentence with ``erit arcui ΗΖ`` continuing ``ideo reliquus arcus ΘΓ aequalis`` from folio ``0030`` (p. 14). Ends mid-word inside the italic enunciation of Prop. XV with ``Poli re-``, completed by ``liquorum`` on folio ``0032`` (p. 16).

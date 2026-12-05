@@ -1,0 +1,13 @@
+Folio 0087 — Philological Notes
+===============================
+
+- **Printed page number:** ``71`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``arcum`` at bottom right.
+- **Section / boundaries:** Continuation of Halley's ``SCHOLION.`` justifying Menelaus's restrictions on ``ΒΓ`` and ``∠ΑΒΓ`` and presenting Halley's plane-geometric construction (via three mean proportionals) to determine the exact critical point ``Β`` maximizing the ratio ``ΑΗ : ΒΘ``.
+- **Diagrams / non-text elements:** One uncropped geometric diagram set in the right column (beside lines 21–36), showing circle ``ΑΓΗΚ`` centered at ``Δ``, chord ``ΓΚ`` bisected by ``ΑΔ`` at ``Ε``, parallel chord ``ΒΖΗ`` perpendicular to ``ΓΚ`` at ``Ζ`` and extended to ``Θ`` on semicircle ``ΓΘΜΚ`` (centered at ``Ε``), point ``Λ`` on ``ΕΚ``, circular arc ``ΛΜ`` centered at ``Ζ``, and segment ``ΖΜ``. Heavy ink / slight verso bleed-through across lines 1–16 and 25–39, fully verified optically and geometrically.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``ſemper``, ``obtuſus``, ``ſi``, ``ſaltem``, ``verſus``, ``ſinus``, ``decreſcit``, ``poteſt``, ``ſitus``, ``ſit``, ``arcuſque``, ``ſimul``, ``poſſumus``, ``ſupra``, ``Propoſitionibus``, ``ſine``, ``cauſa``, ``diviſum``, ``eſſe``, ``caſu``, ``cognoſcatur``, ``ſcilicet``, ``compoſitione``, ``ſatis``, ``univerſim``, ``deſcribatur``, ``biſecta``, ``eſt``, ``ipſi``, ``ſemicirculus``, ``ſive``, ``ſummam``, ``ſinuum``, ``ſemicirculo``.
+  - Ligatures (``æ`` -> ``ae``): ``quæ``, ``præcedentibus``, ``æqualis``, ``ductæ``.
+  - Preserved orthography: ``&``, ``è``, upright Roman ``Menelaus`` inside italic Scholion prose.
+- **Cross-folio continuity:** Opens mid-sentence (``erit angulus Β semper obtusus...``) continuing from folio ``0086`` (p. 70); ends mid-sentence (``dico``), continued by ``arcum`` on folio ``0088`` (p. 72).

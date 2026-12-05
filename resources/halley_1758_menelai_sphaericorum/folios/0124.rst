@@ -1,0 +1,18 @@
+:folio: 0124
+:page: 108
+:book: III
+:section: Prop. XV
+:title: Halley 1758 p. 108 — Liber III Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_15
+:kind: body
+:status: verified
+
+.. picture:: 0124.g1.svg
+   :alt: Calibrated vector diagram for folio 0124.g1
+
+Sint duo circuli magni ``ΑΒ``, ``ΒΓ`` inclinati inter se, & sumantur in ``ΑΒ`` duo puncta ``Δ``, ``Ε``, per quae ducantur ad arcum ``ΒΓ`` normales ``ΔΓ``, ``ΕΗ``: dico quod sinus arcus ``ΓΗ`` est ad sinum arcus ``ΕΔ``, sicut rectangulum sub semidiametro sphaerae & semidiametro circuli ipsi ``ΒΓ`` aequidistantis circulumque ``ΒΑ`` contingentis, ad rectangulum sub semidiametris circulorum per puncta ``Δ``, ``Ε`` transeuntium circuloque ``ΒΓ`` aequidistantium.
+
+Producantur arcus ``ΓΔ``, ``ΗΕ`` ad polum circuli ``ΒΓ``, qui sit ``Ζ``; & ad ``ΒΑ`` normalis sit arcus ``ΑΖ``. Jam quoniam uterque angulus ``ΖΑΕ``, ``ΖΗΒ`` est rectus, & angulus ``ΑΕΖ`` est angulo ``ΒΕΗ`` aequalis, erit sinus arcus ``ΑΖ`` ad sinum arcus ``ΖΕ`` (*per 2am III. hujus*) sicut sinus arcus ``ΒΗ`` ad sinum arcus ``ΒΕ``. Est autem Figura ``ΒΓΖΑΕ`` ad modum figurae propositionis primae hujus; componetur igitur ratio sinus arcus ``ΓΗ`` ad sinum arcus ``ΔΕ`` ex ratione sinus arcus ``ΓΖ`` ad sinum ``ΖΔ``, & ratione sinus arcus ``ΒΗ`` ad sinum arcus ``ΒΕ``. Verum haec ratio eadem ostensa est ac ratio sinus arcus ``ΑΖ`` ad sinum arcus ``ΖΕ``; quare sinus arcus ``ΓΗ`` est ad sinum arcus ``ΔΕ`` ut rectangulum sub sinibus arcuum ``ΓΖ``, ``ΑΖ`` ad rectangulum sub sinibus arcuum ``ΔΖ``, ``ΖΕ``. Sinus autem arcus ``ΓΖ`` semidiameter est sphaerae, & sinus arcus ``ΑΖ`` semidiameter est circuli transeuntis per ``Α`` & circulo ``ΒΓ`` aequidistantis, qui etiam contingit circulum ``ΑΒ`` in puncto ``Α``; & sinus arcuum ``ΔΖ``, ``ΖΕ`` sunt semidiametri circulorum per puncta ``Δ``, ``Ε`` transeuntium, eidemque circulo ``ΒΓ`` aequidistantium. Constat ergo propositum.
+
+Hinc demonstrari potest, uti diximus, Propositio principalis libri tertii Sphaericorum *Theodosii*, diverso tamen modo. Ostendit enim ille rationem arcus ``ΓΘ`` ad arcum ``ΑΔ`` minorem esse ratione diametri Sphaerae ad diametrum circuli aequidistantis ipsi ``ΒΓΘ``, & circulum ``ΑΒ`` in puncto ``Α`` contingentis. Haec autem propositio est ipsius *Apollonii*, in libro cui titulus *Liber* ``הכללי`` (*forte De Principiis universalibus*.) Nos vero in sequentibus ostendemus quomodo se res habeat universim, quodque

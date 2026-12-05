@@ -1,0 +1,19 @@
+:folio: 0123
+:page: 107
+:book: III
+:section: Prop. XIV / Prop. XV
+:title: Halley 1758 p. 107 — Liber III Prop. XIV / Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_14
+:kind: body
+:status: verified
+
+esse ratione arcus ``ΑΚ`` ad ``ΚΗ``, atque rationem ``ΑΚ`` ad ``ΚΗ`` majorem esse ratione ``ΑΛ`` ad ``ΛΘ``.
+
+*Plurima autem ad perfectam demonstrationem in his desiderari quis non videt, sive ab Authore subintellecta, sive à Traductoribus brevitati studentibus praetermissa, vel forsan remotiorum seculorum injuria in libris antiquioribus obliterata? Sed & ex diversissimo fundamento, quod in Scholio ad IXnam secundi Libri posuimus, eadem ipsa paulo ut videtur apertius derivari possunt. Ostendimus enim ibidem, pag. 70. rationem arcus momentanei* ``ΓΕ`` *ad momentaneum* ``ΑΗ`` *(in fig. prima) componi ex data & manente ratione sinus anguli* ``Α`` *ad semidiametrum Sphaerae, & ex ratione sinus complementi arcus* ``ΑΓ`` *vel* ``ΕΗ`` *ad quadrantem, ad sinum anguli* ``ΑΓΒ`` *vel* ``ΒΕΗ``. *Simulque rationem momentanei arcus* ``ΓΕ`` *ad momentaneum arcum* ``ΔΚ`` *componi ex ratione data quam habet sinus anguli* ``Δ`` *ad semidiametrum Sphaerae, & ratione sinus complementi arcus* ``ΔΓ`` *vel* ``ΕΚ`` *ad sinum anguli* ``ΔΓΒ`` *vel* ``ΚΕΒ``. *Eodemque modo componetur ratio quam habet arcus momentaneus* ``ΕΖ`` *ad arcus quam minimos* ``ΗΘ`` *ac* ``ΚΛ``. *Aequabilius autem crescunt momenta arcuum* ``ΔΚ``, ``ΚΛ``, *quam momenta arcuum* ``ΘΗ``, ``ΗΑ``, *posito quod arcus* ``ΒΓ`` *motu aequabili augeatur; ac proinde quo minor est angulus* ``Α`` *respectu anguli* ``Δ``, *eo major erit ratio arcus* ``ΑΗ`` *ad arcum* ``ΗΘ``, *respectu ejus quam habet arcus* ``ΔΚ`` *ad* ``ΚΛ``.
+
+.. unit-break:: sphaerica/liber_iii/prop_15
+
+.. admonition:: Enuntiatio (*Halley 1758, p. 107*)
+
+   *Si in superficie Sphaerae duo circuli magni inclinati sint ad invicem, & capiantur in eorum uno duo puncta, per quae ducantur ad alterum duo arcus eidem ad angulos rectos: tum sinus arcus, intercepti inter casus duorum perpendicularium, erit ad sinum arcus inter sumpta duo puncta, ut rectangulum contentum sub semidiametro Sphaerae & semidiametro circuli qui contingit unum è circulis & alteri aequidistans est, ad rectangulum sub semidiametris duorum circulorum per sumpta duo puncta transeuntium, alterique dictorum circulorum magnorum aequidistantium.*

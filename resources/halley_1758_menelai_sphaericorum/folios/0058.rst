@@ -1,0 +1,19 @@
+:folio: 0058
+:page: 42
+:book: I
+:section: Prop. XXXII
+:title: Prop. XXXII (continued) and Corollarium
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+10\ :sup:`m` *hujus*) major est angulo ``ΕΓΧ``. Angulus autem ``ΒΑΕ`` major est angulo ``ΖΧΕ``, adeoque multo major angulo ``ΒΓΕ``. Q.E.D.
+
+Quod si arcus de puncto ``Ε`` normaliter demissus ad arcum ``ΑΒ`` non occurrat ei inter puncta ``Α``, ``Β``; sed cadat extra à parte anguli ``Β``, ut in figura secunda: producto arcu minore ``ΑΒ``, in eum demittatur normalis ``ΕΙ``; & fiat, ut supra, arcus ``ΙΚ`` ipsi ``ΕΖ`` aequalis, & ponatur arcus ``ΕΧ`` arcui ``ΑΚ`` aequalis: & eodem omnino argumento, quo in praecedente casu usi sumus, demonstrabitur angulum ``ΒΑΕ`` majorem esse angulo ``ΒΓΕ``.
+
+Si vero arcus, normaliter ab ``Ε`` demissus ad arcum ``ΑΒ``, cadat extra à parte anguli ``Α``, res manifesta est. Etenim angulus ``ΕΑΒ`` major est recto, adeoque & totus angulus ``ΒΑΓ`` multo major erit recto. Sed, per demonstrata in 10\ :sup:`ma` hujus, anguli ``ΒΑΓ``, ``ΒΓΑ`` simul sumpti minores sunt duobus rectis; quare angulus ``ΒΓΑ``, & multo magis angulus ``ΒΓΕ``, minor est recto. Quapropter angulus ``ΕΑΒ`` major est angulo ``ΒΓΕ``, obtusus acuto. Q. E. D.
+
+*Coroll. Quod si latera* ``ΑΒ``, ``ΒΓ`` *simul sumpta majora fuerint semicirculo, diviso latere tertio bifariam in puncto* ``Δ``, *producantur arcus* ``ΒΑ``, ``ΒΓ``, ``ΒΔ`` *ad occursum in puncto* ``Η``; *& in* ``ΒΔ`` *capiatur* ``ΔΖ`` *ipsi* ``ΗΔ`` *aequalis: & ducantur arcus circulorum magnorum* ``ΓΖ``, ``ΖΑ``. *Jam* (per 4\ :sup:`m` hujus) *arcus* ``ΓΖ``, ``ΗΑ``; ``ΑΖ``, ``ΗΓ`` *sunt respective aequales, angulusque* ``ΓΑΖ`` *angulo* ``ΗΓΑ``, *uti angulus* ``ΑΓΖ`` *angulo* ``ΗΑΓ`` *aequalis: duo igitur anguli* ``ΗΓΑ``, ``ΑΓΖ`` *simul sunt aequales duobus* ``ΗΑΓ``, ``ΓΑΖ`` *simul sumptis, hoc est angulus* ``ΗΓΖ`` *angulo* ``ΗΑΖ``; *ac proinde angulus* ``ΖΓΒ`` *aequalis erit angulo* ``ΖΑΒ``. *Jam si capiatur punctum* ``Ε`` *inter* ``Δ`` *&* ``Ζ``, *& ducantur arcus* ``ΑΕ``, ``ΕΓ``; *per praecedentia, angulus* ``ΖΓΕ`` *major erit angulo* ``ΖΑΕ``; *& adjectis utrinque aequalibus* ``ΖΓΒ``, ``ΖΑΒ``, *erit angulus* ``ΕΓΒ``, *minori lateri* ``ΓΒ`` *adjacens, major angulo* ``ΕΑΒ`` *majori* ``ΑΒ`` *adjacente, ut antea.*
+
+*E contra vero, si capiatur punctum inter* ``Ζ`` *&* ``Β``, *ut* ``Θ``: *dico*

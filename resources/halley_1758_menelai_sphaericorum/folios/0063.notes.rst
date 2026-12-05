@@ -1,0 +1,21 @@
+Folio 0063 Notes (p. 47 [misprinted 67])
+========================================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``67`` (top right — 1758 printer's mispagination for ``47``; follows p. 46 on folio 0062 and precedes p. 48 on folio 0064).
+- **Printed page number**: ``67`` (recte ``47``).
+- **Quire signature**: none.
+- **Catchword**: ``MENE-`` (large roman capitals, bottom right), anticipating the Book II opening title ``MENELAI ALEXANDRINI ...`` on p. 48 (folio 0064).
+- **Proposition / section boundaries**:
+  - Completes Book I, Prop. XXXV (ending ``Q. E. D.``) and its italicized *Coroll.*
+  - Contains ``SCHOLION.`` concluding Book I (noting that Props. XXX–XXXV also hold for plane rectilinear triangles as the infinitesimal limit of spherical triangles).
+- **Diagrams**: none on this page.
+- **Orthographic normalizations & textual observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *eſſe*, *ſunt*, *ipſius*, *poſſibile*, *Reſtabit*, *manifeſtum*, *conſtabit*, *reſpective*, *ſemicirculo*, *abſciſſus*, *ſubſequentes*, *eſſet*, *demonſtrationibus*, *ſingulis*, *praeſentiarum*, *ſufficiat*, *indicaſſe*, *demonſtrata*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequales*, *aequalis*, *Quae*, *praesentiarum*, *Sphaerica*, *quae*, *Sphaericis*).
+  - Grave accent preserved in *à puncto*.
+  - Inverse emphasis inside the italicized *Scholion* preserved verbatim: ``XXX.`` and ``Menelaus,`` are set in upright roman type.
+  - Superscript ordinals normalized as ``(*per 4*\ :sup:`m` *huj.*)`` and ``(*per 32*\ :sup:`m` *huj.*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0062 (p. 46): ``... ΒΔ simul majores ...``.
+  - Ends Book I cleanly with ``SCHOLION.``; Book II begins on folio 0064 (p. 48, outside this assignment).

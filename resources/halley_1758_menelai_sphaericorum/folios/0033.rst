@@ -1,0 +1,25 @@
+:folio: 0033
+:page: 17
+:book: I
+:section: Prop. XV (cont.), Scholion, Prop. XVI
+:title: Sphaericorum Lib. I, Prop. XV (cont.), Scholion & Prop. XVI (p. 17)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΚΛ``, reliquus arcus ``ΛΤ`` aequalis erit arcui ``ΛΙ``; quare angulus ``ΛΤΙ`` aequalis est angulo ``ΛΙΤ``, hoc est angulus ``Τ`` angulo ``Β``: anguli igitur trianguli ``ΑΒΓ`` aequales sunt angulis trianguli ``ΑΚΤ``, quisque relativo suo; & arcus ``ΑΒ`` aequalis est arcui ``ΑΤ``, uti arcus ``ΒΓ`` arcui ``ΚΤ``: reliquus igitur arcus ``ΑΓ`` (*per* 4\ :sup:`m.` *hujus*) aequalis est arcui ``ΑΚ``. Sed arcus ``ΑΚ`` aequalis factus est arcui ``ΔΖ``: quare arcus ``ΑΓ`` aequalis est arcui ``ΔΖ``. Q. E. D.
+
+SCHOLION.
+=========
+
+*In hac Propositione merito cavetur ne angulus* ``Β`` *sit in polo arcus* ``ΑΓ``: *sic enim uterque angulus* ``Α``, ``Γ`` *foret rectus, & arcus* ``ΑΒ``, ``ΒΓ`` *quadrantes; quibus positis arcus tertius* ``ΑΓ`` *indefinitus manet. Porro propositio haec Corollarium est manifestum* 13\ :sup:`mae` *hujus, ubi demonstrantur triangula esse per omnia aequalia, si, existentibus angulis* ``Α``, ``Δ`` *aequalibus, anguli* ``Γ``, ``Ζ`` *fuerint vel simul obtusi vel simul acuti, absque conditione aequalitatis.*
+
+PROP. XVI. THEOR.
+=================
+
+*Si duo triangula Sphaerica duos habeant angulos unius duobus alterius angulis, singulos singulis aequales; latus vero alteri aequalium oppositum in uno aequale sit lateri relativo in altero; arcus vero, in utroque triangulo, alteri angulorum aequalium oppositi simul sumpti non conficiant semicirculum erunt: tum latera illa in utroque aequalia, tum & reliqua latera, reliquique duo anguli aequales.*
+
+Sint ``ΑΒΓ``, ``ΔΕΖ`` duo triangula Sphaerica, sitque angulus ``Α`` aequalis angulo ``Δ``, & angulus ``Γ`` angulo ``Ζ``, arcus vero ``ΒΓ`` arcui ``ΕΖ`` aequalis; arcus autem ``ΑΒ``, ``ΔΕ`` simul sumpti non sint semicirculo aequales: dico arcum ``ΑΒ`` aequalem esse arcui ``ΔΕ``, & arcum ``ΑΓ`` arcui ``ΔΖ``, angulumque ``Β`` angulo ``Ε``.
+
+Producantur duo arcus ``ΑΒ``, ``ΑΓ`` ad occursum in puncto ``Ι``. Cumque duo arcus ``ΑΒ``, ``ΔΕ`` non sint semicirculo aequales, atque arcus ``ΑΙ`` est semicirculus; igitur arcus ``ΒΙ`` non erit aequalis arcui ``ΔΕ``: pariterque arcus ``ΓΙ`` non erit arcui ``ΔΖ`` aequalis. Fiat arcus ``ΙΘ`` arcui ``ΔΕ`` aequalis, & arcus ``ΙΚ`` arcui ``ΔΖ``; & producatur arcus circuli magni per ``Κ``, ``Θ`` ad occursum arcus ``ΒΓ`` in ``Λ``.

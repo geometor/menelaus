@@ -1,0 +1,15 @@
+:folio: 0088
+:page: 72
+:book: II
+:section: Scholion
+:title: Sphaericorum Lib. II, Scholion (p. 72)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*arcum* ``ΜΛ`` *similem esse arcui* ``ΒΓ`` *in praecedente figura; hoc est, angulum* ``ΚΖΜ``, *quem subtendit arcus* ``ΜΚ``, *aequalem esse angulo ad centrum Sphaerae, quem subtendit dictus arcus* ``ΒΓ``; *quoties ita divisus sit quadrans* ``ΓΕ`` *in* ``Β``, *ut ratio arcus* ``ΑΗ`` *ad* ``ΘΒ`` *maxima fiat.*
+
+*Invento autem hoc Diorismo, jam paulo audentius hujus Libri Secundi Theoremata aliqua proponere, pleniusque exsequi licebit. Manentibus enim angulis acutis* ``Α``, ``Γ``, *quorum* ``Α`` *major sit, productisque lateribus* ``ΓΑ``, ``ΓΒ`` *ad occursum in* ``Λ``; *inveniatur punctum* ``Β`` *in semicirculo* ``ΓΒΛ``, *juxta praescriptum Regulae praecedentis; ita ut arcus* ``ΑΒ`` *situs sit, ubi maxima sit ratio momentorum. Jam si ab utraque parte ipsius* ``Α`` *capiantur duo arcus aequales, ut* ``ΑΔ``, ``ΕΖ``, *vel in basi* ``ΑΓ`` *vel in* ``ΑΛ``; *ac ducantur ad latera* ``ΒΓ`` *vel* ``ΒΛ`` *arcus* ``ΔΙ``, ``ΕΘ``, ``ΖΚ``: *manifestum est arcum* ``ΒΙ``, *in utroque casu, minorem esse arcu* ``ΘΚ``; *tametsi arcus* ``ΒΛ`` *major sit quadrante, atque angulus* ``ΑΒΓ`` *major recto; contra quod cautum est in* Prop. V\ :sup:`ta` *hujus. Puncto enim* ``Α`` *motu aequabili lato, velocitas puncti* ``Β``, *usque dum limitem quem diximus attigerit, gradatim minuitur; atque adeo arcus, ea velocitate in eodem tempore descripti, continue decrescunt: ultra vero dictum limitem versus* ``Λ`` *denuo crescunt, interea dum punctum* ``Α`` *ad* ``Λ`` *transfertur. Ad* ``Λ`` *autem maxima fit velocitas puncti* ``Β``, *respectu ejus quam habet punctum* ``Α`` *juxta basim* ``ΑΛ`` *latum. Nec refert an alter arcuum aequalium in ipso* ``ΑΓ`` *vel* ``ΑΛ`` *sumptorum fuerit punctis* ``Γ``, ``Α`` *vel* ``Λ``, ``Α`` *conterminus, necne; neve an fuerint arcus aequales continui aut disjuncti, aut ex parte intercepti ab invicem; modo arcus* ``ΔΙ`` *remotior fuerit à communibus intersectionibus* ``Γ`` *aut* ``Λ`` *quam est arcus* ``ΖΚ``.
+
+*Eodemque modo, si ponatur punctum* ``Β`` *motu aequabili ferri per arcum* ``ΓΒΔ``, *manifestum est ex praemissis spatia descripta motu puncti* ``Α`` *inaequalia fieri; eoque motu gradatim aucto,*

@@ -1,0 +1,17 @@
+:folio: 0073
+:page: 57
+:book: II
+:section: Prop. VI
+:title: Prop. VI. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. VI. THEOR.
+
+*Si in triangulo Sphaerico angulus aliquis non major fuerit recto, arcusque ipsum continentes fuerint inaequales, nec eorum major excesserit quadrantem circuli; ac si abscindantur ex uno horum arcuum duo arcus aequales, à quorum terminis educantur ad basim arcus circulorum magnorum, constituentes cum basi angulos aequales angulo quem continet basis cum arcu reliquo: abscindent hi arcus è basi segmenta inaequalia, quorum quod adjacet lateri indiviso majus erit reliquo. Quod si arcus divisus major fuerit reliquo; erit arcus indivisus, una cum arcu educto, qui adjacet angulo eidem arcui indiviso opposito, minor duobus arcubus intermediis simul sumptis. “Si vero arcus divisus minor fuerit indiviso; erit arcus indivisus, una cum arcu qui adjacet angulo arcui indiviso opposito, major duobus reliquis arcubus intermediis.*
+
+In triangulo Sphaerico ``ΑΒΓ``, cujus angulus ``Β`` non major sit recto, sint crura ``ΑΒ``, ``ΒΓ`` inaequalia, nec eorum majus excedat quartam circuli; & capiantur in arcu ``ΒΓ`` duo arcus aequales ``ΒΔ``, ``ΕΖ``, ducanturque arcus circulorum magnorum ``ΔΙ``, ``ΕΘ``, ``ΖΚ``, continentes cum basi ``ΑΓ`` angulos aequales angulo ``Α``: dico quod ``ΑΙ`` major erit quam ``ΘΚ``; quodque si arcus ``ΒΓ``, in quo capiantur duo arcus aequales, major fuerit quam ``ΑΒ``, erunt ``ΑΒ``, ``ΚΖ`` simul minores arcubus ``ΙΔ``, ``ΘΕ`` simul sumptis. “Si vero ``ΒΓ`` minor fuerit quam ``ΑΒ``, erunt è contra ``ΑΒ``, ``ΖΚ`` simul majores ipsis ``ΙΔ``, ``ΘΕ`` simul sumptis.
+
+Ponatur ``ΙΛ`` ipsi ``ΚΓ`` aequalis, & ducatur arcus circuli magni ``ΛΜΝ``, continens cum ``ΑΛ`` angulum aequalem angulo ``Γ``. Quoniam vero ``ΛΙ`` aequalis est ipsi ``ΓΚ``, & angulus ``Γ`` aequalis angulo ``ΜΛΙ``, angulus vero ``Κ`` angulo ``ΜΙΛ``; erit (*per* 14\ :sup:`m` I. *hujus*) ar-

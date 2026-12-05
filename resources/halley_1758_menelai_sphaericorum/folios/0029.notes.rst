@@ -1,0 +1,18 @@
+Folio 0029 — Philological Notes
+===============================
+
+- **Printed page number:** ``13`` (top right).
+- **Running header:** ``Sphæricorum Lib. I.`` (``Sphæricorum`` in italics, ``Lib. I.`` in roman).
+- **Quire signature / catchword:** No signature; catchword ``inſiſtunt`` (``insistunt``) at bottom right.
+- **Section / boundaries:** Opens **PROP. XIII. THEOR.** (enunciation, ekthesis, first case where angles ``Α``, ``Δ`` are non-right concluding with ``Q. E. D.``, and opening of the second case where ``Α``, ``Δ`` are right; concludes on folio ``0030``, p. 14).
+- **Diagrams / non-text elements:** One woodcut geometric diagram inset at right center (not yet calibrated as ``.g*.svg``): two spherical triangles ``ΑΒΓ`` and ``ΔΕΖ`` with perpendicular altitudes ``ΓΘ`` (onto ``ΑΒ``) and ``ΖΗ`` (onto ``ΔΕ``); labels ``Α``, ``Θ``, ``Β``, ``Γ`` and ``Δ``, ``Η``, ``Ε``, ``Ζ`` (lower strokes of ``Ζ`` at bottom right are faint/partially cropped in print).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``Si``, ``unuſquiſque``, ``ſuo``, ``ſed``, ``obtuſus``, ``ſit``, ``eſſe``, ``tranſibit``, ``Tranſeat``, ``tranſit``, ``ſicut``, ``Inſiſtunt``, ``ſuper``, ``ſegmenta``, ``ſumuntur``, ``ſi``).
+  - Ligatures (``æ`` -> ``ae``, ``œ`` -> ``oe``): ``Sphæricis``, ``æquales``, ``æqualis``, ``æqualem``, ``junctæ``, ``æqualium``, ``æqualia``, ``incœpta`` -> ``incoepta``.
+  - Preserved orthography & editorial details:
+
+    - Enunciation contains Halley's editorial condition enclosed in upright square brackets: ``[*sed uterque vel acutus vel obtusus:*]``.
+    - Ekthesis prints ``qui contineant angulos Γ, Ζ aequales;`` verbatim (notwithstanding that equality of ``Γ``, ``Ζ`` is part of the conclusion rather than hypothesis) and uses the enclitic abbreviation ``angulumq;``.
+    - References ``(*per* 12\ :sup:`m` *hujus*)`` and ``(*per* 11\ :sup:`m` II. *Theod*)`` (printed without period after ``Theod`` at line end).
+    - Preserved ``à punctis``.
+- **Cross-folio continuity:** Opens with ``PROP. XIII. THEOR.`` matching catchword ``PROP.`` from folio ``0028`` (p. 12). Ends mid-sentence with ``per polos circuli ΕΔ:``, continued by ``insistunt`` on folio ``0030`` (p. 14).

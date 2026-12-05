@@ -1,0 +1,6 @@
+Folio 0047 Notes
+================
+
+- **Classification**: bound_with (almagest_i_1_to_12)
+- **Witness**: Claudius Ptolemy, *Syntaxis Mathematica*, Vol. I, Pars I (ed. J. L. Heiberg, Leipzig: Teubner, 1898).
+- **Editorial Note**: Claudii Ptolemaei Syntaxis Mathematica (Heiberg 1898, p. 37), Book I Chs. 1–12, outside Menelaus witness Almagest I.13 (pp. 68–76).

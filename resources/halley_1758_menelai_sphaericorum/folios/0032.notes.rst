@@ -1,0 +1,15 @@
+Folio 0032 — Philological Notes
+===============================
+
+- **Printed page number:** ``16`` (top left).
+- **Running header:** ``Menelai Alexandrini`` (italic, centered at head).
+- **Quire signature / catchword:** No signature; catchword ``ΚΛ, re-`` at bottom right.
+- **Section / boundaries:** Continuation of **Prop. XV** (completes enunciation, ekthesis, construction for both subcases ``ΑΒ < 90°`` and ``ΑΒ > 90°``, and main body of proof; concludes on folio ``0033``, p. 17).
+- **Diagrams / non-text elements:** Two paired woodcut diagrams inset at right center (not yet calibrated as ``.g*.svg``):
+  1. Left (*figura prima*, ``ΑΒ`` less than a quadrant): lune ``ΒΓΙ`` / ``ΒΑΤΙ`` intersected by ``ΓΑΚ`` and ``ΚΛΤ`` (labels ``Ι``, ``Λ``, ``Τ``, ``Α``, ``Γ``, ``Β``, ``Κ``) with companion spherical triangle ``ΔΕΖ`` (``Δ``, ``Ζ``, ``Ε``).
+  2. Right (*figura secunda*, ``ΑΒ`` greater than a quadrant): twisted lune with ``Τ``, ``Λ``, ``Κ``, ``Ι``, ``Α``, ``Γ``, ``Β`` and companion spherical triangle ``ΔΕΖ`` (``Δ``, ``Ζ``, ``Ε``).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſint``, ``ſintque``, ``eſſe``, ``occurſum``, ``hypotheſi``, ``ſit``, ``ſecundâ``, ``ipſi``, ``manifeſtum``, ``tranſeat``, ``ſunt``, ``oppoſito``, ``ſuo``, ``ſimul``, ``ſumpti``, ``ſemicirculo``, ``ſemicirculus``, ``poſito``, ``ſublato``, ``utriſque``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualia``, ``Sphærica``, ``æquales``, ``æqualem``, ``æqualis``.
+  - Preserved orthography: circumflex ablatives ``primâ``, ``secundâ``, ``figurâ primâ`` (vs. unmarked ``figura II\ :sup:`da```); references ``(*per* 4\ :sup:`m` *hujus*)`` and ``(*per* 10\ :sup:`m` *huj.*)``; uppercase Greek point letters (including Greek Capital Letters Iota ``Ι`` and Tau ``Τ``) in double backticks.
+- **Cross-folio continuity:** Opens mid-word with italic ``*liquorum*`` completing ``*Poli re-*`` from folio ``0031`` (p. 15). Ends mid-sentence with ``& sublato communi arcu``, continued by ``ΚΛ, re-`` on folio ``0033`` (p. 17).

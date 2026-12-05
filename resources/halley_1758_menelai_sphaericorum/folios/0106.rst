@@ -1,0 +1,11 @@
+:folio: 0106
+:page: 90
+:book: III
+:section: Prop. V
+:title: Sphaericorum Lib. III, Prop. V (p. 90)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+fiat ``ΑΙ`` summa arcuum ``ΑΓ``, ``ΓΒ``; & ``ΑΗ`` differentia eorundem. Sit ``Θ`` centrum Sphaerae, & ducantur ``ΓΘ``, ``ΘΑ``, ``ΗΙ`` communes sectiones planorum ``ΓΒΘ``, ``ΑΒΘ``, ``ΗΒΙ`` cum plano circuli ``ΙΓΑΗ``. Cum autem ``Γ`` polus est circuli ``ΗΒΙ``, erit punctum ``Κ`` centrum ejus; ac juncta recta ``ΒΚ`` aequalis erit ipsi ``ΗΚ``, & utraque ``ΒΚ``, ``ΚΗ`` erit ad angulos rectos ipsi ``ΓΘ``; atque adeo angulus rectilineus ``ΗΚΒ``, quo inclinantur plana ``ΑΓΘ``, ``ΒΓΘ`` inter se, aequalis erit angulo Sphaerico ``ΑΓΒ``, per ostensa in prima I. hujus. Quoniam vero planum utriusque circuli ``ΑΒΘ``, ``ΗΒΙ`` ad angulos rectos insistit plano circuli ``ΓΑΗ``; erit recta ``ΒΛ``, communis nempe dictorum planorum sectio, etiam normaliter erecta super utramque rectam ``ΗΛΚ``, ``ΛΑΘ`` (*per 19*\ :sup:`m` XI. *Eucl.*) ac proinde angulus ``ΒΛΚ`` rectus est. Radio itaque existente ``ΒΚ`` sive ``ΗΚ``, ``ΒΛ`` sinus est arcus ``ΗΒ`` sive anguli ``ΗΚΒ``, hoc est anguli Sphaerici ``ΑΓΒ``; ejusdemque sinus versus est ``ΗΛ``, sinus versus vero complementi ejus ad semicirculum est recta ``ΛΙ``. Sed (*per Lemma 2*\ :sup:`m` *ad primam* III. *hujus*) ``ΛΙ`` est ad ``ΗΛ`` ut sinus arcus ``ΑΙ`` ad sinum arcus ``ΑΗ``; hoc est, ut sinus versus anguli ``ΙΓΒ`` ad sinum versum anguli ``ΑΓΒ``, ita sinus summae arcuum ``ΑΓ``, ``ΓΒ`` ad sinum differentiae eorundem. Completâ autem alterâ Figurâ, ut ``ΔΞ`` sit summa arcuum ``ΔΖ``, ``ΖΕ``, & ``ΔΜ`` eorundem differentia, eodem argumento probabitur angulum ``ΕΠΟ`` rectum esse, angulumque ``ΠΟΕ`` aequalem angulo Sphaerico ``ΕΖΔ``, atque adeo ``ΜΠ`` sinum esse versum anguli ``ΕΖΔ``, ``ΠΞ`` vero sinum versum anguli ``ΕΖΞ``, radio existente ``ΜΟ`` vel ``ΟΕ``. Anguli autem ``ΕΖΔ``, ``ΕΖΞ`` sunt aequales angulis ``ΑΓΒ``, ``ΙΓΒ``, ac propterea eorum sinus versi sunt proportionales; hoc est, ``ΠΞ`` erit ad ``ΜΠ`` sicut ``ΙΛ`` ad ``ΛΗ``. Sed ut ``ΠΞ`` ad ``ΜΠ`` ita sinus arcus ``ΔΞ`` ad sinum arcus ``ΔΜ``; & ostensum est ``ΙΛ`` esse ad ``ΛΗ`` sicut sinus arcus ``ΑΙ`` ad sinum arcus ``ΑΗ``: sinus igitur summae arcuum ``ΒΓ``, ``ΓΑ`` est ad sinum differentiae eorundem, sicut sinus summae arcuum ``ΕΖ``, ``ΖΔ``, sive

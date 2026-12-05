@@ -1,0 +1,19 @@
+:folio: 0076
+:page: 60
+:book: II
+:section: Prop. VI
+:title: Sphaericorum Lib. II, Prop. VI (p. 60)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+``ΧΒΓ`` non est major recto, & ``ΓΒ`` major est quam ``ΧΒ``, & ``ΒΓ`` non major est quadrante; angulus autem ``ΒΧΓ`` est obtusus, & arcus ``ΒΔ`` arcui ``ΕΖ`` aequalis est: erunt duo arcus ``ΒΧ``, ``ΖΝ`` simul minores duobus arcubus ``ΔΛ``, ``ΕΜ``; ut ostensum est in proxime praecedentibus. Cum igitur ``ΒΧ`` aequalis sit ipsi ``ΒΑ``, & ``ΔΛ`` ipsi ``ΔΙ``, & ``ΕΜ`` ipsi ``ΕΘ``, & ``ΖΝ`` ipsi ``ΖΚ``; erunt duo arcus ``ΑΒ``, ``ΖΚ`` simul sumpti minores duobus ``ΔΙ``, ``ΕΘ`` simul sumptis. Q. E. D.
+
+Sed in triangulo ``ΑΒΓ``, si capiatur ``ΒΔ`` aequalis ipsi ``ΕΓ``, & ducantur arcus ``ΔΙ``, ``ΕΚ`` modo superius exposito: dico quod ``ΑΙ`` major est quam ``ΓΚ``.
+
+Ad punctum ``Ι`` super arcum ``ΑΙ`` constituatur angulus ``ΑΙΖ`` aequalis angulo ``Γ``: ac manifestum est arcum ``ΙΖ`` occurrere arcui ``ΑΒ``, quodque ``ΙΖ`` (*per 3*\ :sup:`m` II. *hujus*) major est quam ``ΔΒ``. Fiat ``ΙΧ`` ipsi ``ΔΒ`` aequalis, & de puncto ``Χ`` ducatur arcus ``ΧΜ`` ad basim ``ΑΓ``, ita ut angulus ``ΧΜΓ`` sit aequalis angulo ``Α``. Quoniam itaque duo anguli ``ΕΓΚ``, ``ΕΚΓ`` trianguli ``ΕΓΚ`` sunt aequales duobus ``ΧΙΜ``, ``ΧΜΙ`` trianguli ``ΧΜΙ`` respective; & arcus ``ΕΓ``, ``ΙΧ`` sunt etiam aequales, ob arcus aequales ``ΧΙ``, ``ΔΒ``; arcus autem ``ΓΚ``, ``ΙΜ`` simul sumpti non sunt aequales semicirculo, neque arcus ``ΕΚ``, ``ΧΜ``: erit (*per 16*\ :sup:`m` I. *hujus*) arcus ``ΓΚ`` aequalis arcui ``ΙΜ``, quo major est arcus ``ΑΙ``; adeoque arcus ``ΑΙ`` major est arcu ``ΓΚ``. Q. E. D.
+
+Dico quoque quod ``ΑΒ`` minor est utrisque ``ΔΙ``, ``ΕΚ`` simul sumptis.
+
+Ponatur arcus ``ΙΔΝ`` ipsi ``ΑΒ`` aequalis; & jam ostensum est quod ``ΑΚ`` major est quam ``ΙΓ``. Fiat igitur ``ΑΜ`` aequalis ipsi ``ΙΓ``, & ducantur ``ΒΜ``, ``ΒΚ``, ``ΓΝ``. Jam quoniam ``ΒΑ`` aequalis est ipsi ``ΙΝ``, & ``ΑΜ`` ipsi ``ΙΓ``, & angulus ``ΒΑΜ`` aequalis angulo ``ΝΙΓ``; erit basis ``ΒΜ`` aequalis basi ``ΝΓ``. Est autem angulus ``Α`` non minor recto, quare arcus ``ΒΚ`` major est arcu ``ΒΜ``; & ob ``ΒΜ`` aequalem ipsi ``ΝΓ``, erit

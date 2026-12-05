@@ -1,0 +1,22 @@
+:folio: 0080
+:page: 64
+:book: II
+:section: Prop. VII–VIII
+:title: Sphaericorum Lib. II, Prop. VII–VIII (p. 64)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+duos habeant angulos unius aequales duobus angulis alterius; arcus vero alteri aequalium angulorum oppositus in uno aequalis sit relativo suo in altero, nempe arcus ``ΛΓ`` arcui ``ΔΙ``; reliqua autem duo latera in utroque non sint aequalia semicirculo: erit (*per 16*\ :sup:`m` I. *huj.*) arcus ``ΛΧ`` aequalis ipsi ``ΔΑ``. Pariterque ``ΜΠ``, ``ΕΑ``; ``ΝΞ``, ``ΖΑ`` erunt aequales; quare ``ΑΒ``, ``ΝΞ`` sunt aequales ipsis ``ΛΧ``, ``ΜΠ`` simul. Hinc (*per jam demonstrata*) ``ΒΛ`` major erit quam ``ΜΝ``, atque adeo ``ΒΓ``, ``ΓΝ`` excedent ipsos ``ΛΓ``, ``ΓΜ``. Sed ``ΛΓ`` aequalis est ipsi ``ΔΙ``, & ``ΜΓ`` ipsi ``ΕΘ``, uti ``ΝΓ`` ipsi ``ΖΚ``; quare ipsi ``ΒΓ``, ``ΖΚ`` simul sumpti superant arcus ``ΔΙ``, ``ΕΘ`` simul sumptos.
+
+Sint autem in hâc figurâ ``ΒΓ``, ``ΖΚ`` simul aequales ipsis ``ΕΘ``, ``ΔΙ``: dico quod ``ΒΔ`` minor est quam ``ΖΕ``.
+
+Consimili enim modo capiantur ``ΓΛ``, ``ΓΜ``, ``ΓΝ`` aequales ipsis ``ΔΙ``, ``ΕΘ``, ``ΖΚ``; & ducantur ``ΛΧ``, ``ΜΠ``, ``ΝΞ``, ut fecimus in priore. Quoniam autem ``ΒΓ``, ``ΓΝ`` aequales sunt ipsis ``ΛΓ``, ``ΓΜ``; erit ``ΒΛ`` ipsi ``ΜΝ`` aequalis: unde (*per 6*\ :sup:`m` II. *hujus*) ``ΑΒ``, ``ΝΞ`` simul minores erunt ipsis ``ΛΧ``, ``ΜΠ`` simul sumptis. Demonstravimus autem ``ΔΑ``, ``ΕΑ``, ``ΖΑ`` aequales esse ipsis ``ΛΧ``, ``ΜΠ``, ``ΝΞ``; adeoque ``ΑΒ``, ``ΑΖ`` simul minores fient ipsis ``ΔΑ``, ``ΑΕ``: unde patet ``ΒΔ`` minorem esse quam ``ΕΖ``. Nam si utrinque auferatur ``ΑΖ``, restabit ``ΒΑ`` minor quam ``ΔΑ``, ``ΕΖ`` simul: dein utrinque etiam tollatur arcus ``ΕΑ``, & remanebit ``ΕΒ`` minor quam ``ΔΖ``. Denique sublato communi ``ΔΕ``, erit ``ΒΔ`` minor quam ``ΕΖ``. Q. E. D.
+
+*Subdividitur etiam haec Arabibus in tres diversas, quarum ultima & XVI*\ :sup:`ma` *alia Propositio merito censenda est.*
+
+PROP. VIII. THEOR.
+==================
+
+*Si trianguli Sphaerici angulus aliquis non major sit recto, arcus vero continentes illum sint inaequales, neque major eorum excedat circuli quadrantem; & si ducantur à majori eorum ad basim tres arcus circulorum magnorum, quorum duo contineant cum eâ angulos aequales contento sub basi & latere minore; abscindantur autem tam è*

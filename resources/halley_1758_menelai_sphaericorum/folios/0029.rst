@@ -1,0 +1,20 @@
+:folio: 0029
+:page: 13
+:book: I
+:section: Prop. XIII
+:title: Sphaericorum Lib. I, Prop. XIII (p. 13)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. XIII. THEOR.
+==================
+
+*Si in duobus triangulis Sphaericis, duo anguli aequales fuerint; itemque duo arcus, non continentes angulos illos aequales, unusquisque relativo suo, fuerint aequales; reliqui autem duo anguli non recti* [*sed uterque vel acutus vel obtusus:*] *erit arcus reliquus unius aequalis arcui reliquo alterius; & reliqui duo anguli unius reliquis duobus angulis alterius, unusquisque relativo suo, aequales.*
+
+In duobus triangulis Sphaericis ``ΑΒΓ``, ``ΔΕΖ``, sit angulus ``Α`` aequalis angulo ``Δ``, & arcus ``ΒΓ`` arcui ``ΕΖ``, uti arcus ``ΑΓ`` arcui ``ΔΖ``, qui contineant angulos ``Γ``, ``Ζ`` aequales; uterque autem reliquus angulus ``Β``, ``Ε`` sit recto major vel minor: dico arcum ``ΑΒ`` aequalem esse arcui ``ΔΕ``, angulumq; ``Γ`` angulo ``Ζ``, & ``Β`` angulo ``Ε`` aequalem.
+
+Quoniam angulus ``Β`` non est rectus, arcus ``ΒΓ`` non transibit per polos circuli ``ΑΒ``. Transeat igitur per punctum ``Γ``, perque polum circuli ``ΑΒ`` arcus circuli magni ``ΓΘ``. Pariterque cum arcus ``ΖΕ`` non transit per polos arcus ``ΕΔ``, transeat per polos ejus punctumque ``Ζ`` arcus ``ΖΗ``: erunt igitur anguli ``Η``, ``Θ`` recti. Angulus autem ``Δ`` non rectus aequalis est angulo ``Α``, sicut arcus ``ΔΖ`` arcui ``ΑΓ``: quare (*per* 12\ :sup:`m` *hujus*) arcus ``ΓΘ`` aequalis erit arcui ``ΖΗ``, uti arcus ``ΔΗ`` arcui ``ΑΘ``. Sed & arcus ``ΓΒ`` aequalis est arcui ``ΖΕ``, adeoque juncta recta ``ΖΕ`` aequalis est junctae ``ΓΒ``. Insistunt autem super duas diametros circulorum aequalium segmenta aequalia à punctis ``Θ``, ``Η`` incoepta, nempe arcus ``ΘΓ``, ``ΗΖ`` continuati, in quibus sumuntur portiones aequales minores dimidiis eorundem, nempe arcus ``ΘΓ``, ``ΖΗ``; ac recta jungens puncta ``Β``, ``Γ`` aequalis est junctae ``ΖΕ``: erit igitur (*per* 11\ :sup:`m` II. *Theod*) arcus ``ΒΘ`` aequalis arcui ``ΗΕ``. Est autem arcus ``ΔΗ`` aequalis arcui ``ΑΘ``; quapropter arcus ``ΑΒ`` arcui ``ΔΕ`` aequalis est. Q. E. D.
+
+Quod si fuerit uterque angulus ``Α``, ``Δ`` rectus, transibit arcus ``ΑΓ`` per polos circuli ``ΑΒ``, sicut arcus ``ΔΖ`` per polos circuli ``ΕΔ``:

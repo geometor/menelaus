@@ -1,0 +1,17 @@
+:folio: 0032
+:page: 16
+:book: I
+:section: Prop. XV (cont.)
+:title: Sphaericorum Lib. I, Prop. XV (cont.) (p. 16)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*liquorum arcuum apud angulos illos reliquos: erunt quoque latera reliqua aequalia.*
+
+Sint ``ΑΒΓ``, ``ΔΕΖ`` duo triangula Sphaerica, & aequales sint duo anguli unius, nempe anguli ``Α``, ``Γ`` in triangulo ``ΑΒΓ``, angulis ``Δ``, ``Ζ`` trianguli ``ΔΕΖ``; sintque latera angulos ``Β``, ``Ε`` continentia etiam aequalia, nempe arcus ``ΕΖ`` arcui ``ΒΓ``, & arcus ``ΔΕ`` arcui ``ΑΒ``; nec sint puncta ``Β``, ``Ε`` poli arcuum ``ΑΓ``, ``ΔΖ``: dico arcum ``ΔΖ`` aequalem esse arcui ``ΑΓ``.
+
+Producantur arcus ``ΑΒ``, ``ΒΓ`` ad occursum in puncto ``Ι``. Cumque ex hypothesi punctum ``Β`` non sit in polo arcus ``ΑΓ``, sit ``ΑΒ`` in primâ figura minor, in secundâ major quadrante circuli. In producto arcu ``ΑΒ`` fiat arcus ``ΑΤ`` arcui ``ΔΕ`` aequalis, hoc est ipsi ``ΑΒ``, ac manifestum erit arcum ``ΑΤ`` non esse aequalem arcui ``ΑΙ``. Producatur etiam ``ΑΓ`` ad ``Κ``, & fiat ``ΑΚ`` arcui ``ΔΖ`` aequalis; & per puncta ``Κ``, ``Τ`` transeat arcus circuli magni ``ΚΤ``, occurrens arcui ``ΒΓΙ`` in ``Λ``.
+
+Jam quoniam duo arcus ``ΚΑ``, ``ΑΤ`` sunt aequales duobus ``ΔΖ``, ``ΔΕ``; & angulus ``ΤΑΚ`` aequalis est angulo ``ΕΔΖ``, quippe angulo ``ΒΑΓ`` ad verticem: erit (*per* 4\ :sup:`m` *hujus*) arcus ``ΚΤ`` aequalis arcui ``ΖΕ``, hoc est arcui ``ΒΓ``; & angulus ``ΑΚΤ`` angulo ``ΔΖΕ``, hoc est angulo ``ΑΓΒ``. Quoniam vero angulus ``ΑΓΒ``, exterior trianguli ``ΚΛΓ`` aequalis est opposito suo angulo ``Κ``; erunt arcus ``ΚΛ``, ``ΛΓ`` simul sumpti (*per* 10\ :sup:`m` *huj.*) aequales semicirculo. Sed arcus ``ΒΓΙ`` est semicirculus: quare arcus ``ΒΓΙ`` aequalis est duobus arcubus ``ΓΛ``, ``ΛΚ``. Jam posito, in figurâ primâ, arcu ``ΓΛ`` communi; erunt reliqui arcus ``ΒΓ``, ``ΛΙ`` aequales arcui ``ΚΛ``. Arcus autem ``ΚΤ`` aequalis est arcui ``ΒΓ``, relinquetur igitur arcus ``ΤΛ`` aequalis arcui ``ΛΙ``. At in figura II\ :sup:`da`, sublato arcu ``ΙΓ`` communi, relinquetur arcus ``ΒΓ`` aequalis utrisque ``ΚΛ``, ``ΛΙ`` simul; & arcus ``ΒΓ`` aequalis est arcui ``ΚΤ``: quare arcus ``ΚΤ`` aequalis est arcubus ``ΚΛ``, ``ΛΙ``; & sublato communi arcu

@@ -1,0 +1,16 @@
+Folio 0081 — Philological Notes
+===============================
+
+- **Printed page number:** ``65`` (upper right).
+- **Running header:** ``Sphæricorum Lib. II.`` (centered).
+- **Quire signature / catchword:** Signature ``I`` centered at foot; catchword ``gulo`` at bottom right (completing ``trian-gulo``).
+- **Section / boundaries:** Continuation of Book II, Prop. VIII (concluding the italicized enunciation, setting out and proving the first part ``∠ΖΚΓ > ∠Α`` with ``Q. E. D.``, and introducing and beginning the proof of the converse/second part ``Quod si angulus ΖΚΓ & alteruter è duobus angulis ΔΙΓ, ΕΘΓ fuerint aequales angulo Α...``).
+- **Diagrams / non-text elements:** Two uncropped geometric diagrams set in the right column:
+  1. Upper diagram (beside lines 14–23): spherical triangle ``ΓΒΑ`` with ``Γ, Ζ, Ε, Δ, Β`` on ``ΓΒ``, ``Γ, Κ, Λ, Θ, Ι, Α`` on base ``ΓΑ``, ``Ν`` on ``ΒΑ``, arcs ``ΖΚ, ΕΘ, ΔΙ``, oblique arc ``ΛΜΧΝ``, and arc ``ΙΧ``.
+  2. Lower diagram (beside lines 30–39): spherical triangle ``ΓΒΑ`` with ``Γ, Ζ, Ε, Δ, Β`` on ``ΓΒ``, ``Γ, Λ, Κ, Θ, Ι, Α`` on base ``ΓΑ``, ``Ν`` on ``ΒΑ``, oblique arc ``ΛΜΧΝ``, and arc ``ΑΧ``.
+  Light verso ink bleed-through is visible across lines 14–22.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``baſi``, ``ſegmenta``, ``diviſionum``, ``ſub``, ``ſit``, ``ſint``, ``ipſi``, ``eſſe``, ``ſuper``, ``conſtituatur``, ``eſt``, ``ſunt``, ``reſpective``, ``ſi``, ``ſicut``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualia``, ``quæ``, ``Sphærico``, ``æquales``, ``æqualis``, ``æquali``, ``cæteris``.
+  - Preserved orthography: ``&``, ``è``, ``I. huj.``, ``caeteris``, ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence inside the enunciation of Prop. VIII (``latere majore...``) continuing from folio ``0080`` (p. 64); ends mid-word (``in utroque trian-``), completed by ``gulo`` on folio ``0082`` (p. 66).

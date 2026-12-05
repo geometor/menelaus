@@ -1,0 +1,22 @@
+:folio: 0019
+:page: 3
+:book: I
+:section: Prop. I (cont.), Coroll., Prop. II
+:title: Sphaericorum Lib. I, Prop. I (cont.) & Prop. II (p. 3)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+muni sectione planorum ``ΓΔ``, ``ΔΕ`` in planis ``ΓΔ``, ``ΔΕ`` continent angulum aequalem angulo quem subtendit arcus ``ΓΕ`` ad centrum ejus; pariterque normales duae, prodeuntes ab eodem puncto in communi sectione planorum ``ΑΒ``, ``ΒΖ`` in planis ``ΑΒ``, ``ΒΖ``, continent angulum aequalem angulo quem subtendit arcus ``ΑΖ`` ad centrum ejus: igitur normales duae, prodeuntes ab eodem puncto in communi sectione planorum ``ΓΔ``, ``ΔΕ``, in planis ``ΓΔ``, ``ΔΕ``, continent angulum aequalem angulo contento sub duabus normalibus ab eodem puncto in communi sectione planorum ``ΑΒ``, ``ΒΖ`` in ipsis planis prodeuntibus: ac proinde inclinatio plani circuli ``ΑΒ`` ad planum circuli ``ΒΖ`` aequalis est inclinationi plani circuli ``ΓΔ`` ad planum circuli ``ΔΕ``. Anguli autem sub arcubus circulorum magnorum in superficie sphaerae contenti (*per def.* 4.) sunt inter se aequales, quum planorum eorundem inclinationes sunt inter se aequales: angulus igitur ``ΑΒΖ`` aequalis est angulo ``ΓΔΕ``. Quod erat probandum.
+
+*Coroll.* Et hinc manifestum est, si constituantur ad duo puncta quivis duo anguli contenti sub duobus circulis in sphaera magnis, & quolibet dato intervallo descripti duo arcus aequales iisdem subtendantur, erunt anguli illi aequales: ac è contra si anguli fuerint aequales, aequales erunt quoque arcus.
+
+PROP. II. THEOR.
+================
+
+*In omni triangulo Sphaerica duo crura aequalia habente, erunt duo anguli apud latus tertium aequales.*
+
+Sit ``ΑΒΓ`` triangulum sphaericum aequicrure, cujus crura aequalia ``ΑΒ``, ``ΒΓ``: dico duos angulos apud latus ``ΑΓ``, nempe angulos ``ΒΑΓ``, ``ΑΓΒ``, esse inter se aequales.
+
+Polo ``Α`` & intervallo ``ΑΓ`` describatur arcus ``ΓΔ``, & polo ``Γ`` eodem intervallo ``ΓΑ`` arcus ``ΑΕ``; & producantur arcus ``ΑΒΔ``, ``ΓΒΕ``. Jam quoniam uterque arcus ``ΓΒΕ``, ``ΑΒΔ`` aequalis est arcui ``ΑΓ``, & arcus ``ΑΒ`` aequalis arcui ``ΓΒ``: erit igitur reliquus arcus ``ΒΔ`` aequalis reliquo ``ΒΕ``. Descriptus autem est arcus ``ΓΔ`` polo ``Α``, ad intervallum aequale intervallo quo arcus ``ΑΕ`` polo ``Γ``: erit igitur circulus cujus arcus ``ΓΔ`` aequalis circulo cujus arcus ``ΑΕ``. Cumque arcus ``ΑΒΔ`` transit per polos circuli ``ΓΔ``, erit rectus

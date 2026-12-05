@@ -1,0 +1,19 @@
+:folio: 0048
+:page: 32
+:book: I
+:section: Prop. XXVI
+:title: Prop. XXVI. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+PROP. XXVI. THEOR.
+
+*Si trianguli Sphaerici duo quaevis latera simul sumpta fuerint semicirculo aequalia, ac ab angulo sub iisdem contento ad latus reliquum ducatur arcus circuli magni dividens angulum illum bifariam: dividet ille arcus latus reliquum bifariam. Ac si dividat latus reliquum bifariam; erit quoque angulus bisectus, & erit arcus eductus circuli quadrans.*
+
+Sit ``ΑΒΓ`` triangulum Sphaericum, cujus duo latera ``ΑΒ``, ``ΒΓ`` simul sumpta sint aequalia semicirculo; & ex angulo ``Β`` prodeat ad arcum ``ΑΓ`` arcus circuli magni ``ΒΔ``: dico quod, si fuerit angulus ``ΑΒΔ`` aequalis angulo ``ΓΒΔ``, arcus quoque ``ΑΔ`` aequalis erit arcui ``ΔΓ``. Ac si fuerit ``ΑΔ`` aequalis arcui ``ΔΓ``, erit angulus ``ΑΒΔ`` aequalis angulo ``ΔΒΓ``, atque insuper arcus ``ΒΔ`` erit circuli quadrans.
+
+Producantur arcus ``ΑΒ``, ``ΒΔ``, ``ΒΓ``; ac manifestum est eos concursuros in eodem puncto, quod sit ``Ε``. Quoniam vero ``ΑΒ``, ``ΒΓ`` sunt aequales semicirculo, erit (*per 10*\ :sup:`m` *hujus*) angulus ``ΔΓΕ`` aequalis angulo ``ΒΑΔ``. Patet quoque ``ΒΓ`` aequalem esse ipsi ``ΑΕ``, uti ``ΑΒ`` ipsi ``ΕΓ``; & angulus ``ΑΒΔ`` aequalis est angulo ``ΔΕΓ``, & latera apud quos sunt aequales illi anguli, nempe ``ΑΒ``, ``ΕΓ``, sunt aequalia: quare (*per 14*\ :sup:`m` *hujus*) duo arcus reliqui sunt aequales duobus reliquis respective. Arcus igitur ``ΑΔ`` aequalis est arcui ``ΔΓ``, & ``ΒΔ`` arcui ``ΔΕ``. Sed ``ΒΕ`` est semicirculus; adeoque ``ΒΔ`` est quadrans circuli.
+
+Quod si ponatur ``ΑΔ`` ipsi ``ΔΓ`` aequalis; dico angulum ``ΑΒΔ`` aequalem esse angulo ``ΔΒΓ``, & ``ΒΔ`` esse circuli quadrantem. Est enim angulus ``ΔΓΕ`` aequalis angulo ``ΒΑΔ``, & ``ΑΔ`` aequalis est ipsi ``ΔΓ``, uti ``ΑΒ`` ipsi ``ΓΕ``; quare (*per 4*\ :sup:`m` *huj.*) arcus ``ΒΔ`` aequalis est arcui ``ΔΕ``, & angulus ``ΑΒΔ`` angulo ``ΔΕΓ``, hoc est angulo ``ΔΒΓ``. Arcus autem ``ΒΕ`` est semicirculus, & ``ΒΔ`` dimidium est ipsius ``ΒΕ``; quare ``ΒΔ`` est circuli quadrans. Q. E. D.

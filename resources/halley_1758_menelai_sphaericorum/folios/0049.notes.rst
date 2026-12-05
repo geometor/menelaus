@@ -1,0 +1,19 @@
+Folio 0049 Notes (p. 33)
+========================
+
+- **Running header**: *Sphaericorum* Lib. I. (centered), ``33`` (top right).
+- **Printed page number**: 33.
+- **Quire signature**: ``E`` (bottom center).
+- **Catchword**: ``PROP.`` (bottom right), anticipating ``PROP. XXVIII. THEOR.`` on p. 34 (folio 0050).
+- **Proposition / section boundaries**:
+  - Complete ``PROP. XXVII. THEOR.`` contained entirely on p. 33: italicized enunciation, ecthesis/diorismos, direct proof (ending ``Q. E. D.``), and brief concluding paragraph noting the converse.
+- **Diagrams**: One woodcut/engraved geometric diagram set into the right half of the page beside paragraph 3, showing a horizontal spherical lune between antipodes ``Ι`` and ``Β`` with four semicircular arcs ``ΙΑΒ``, ``ΙΔΒ``, ``ΙΕΒ``, ``ΙΓΒ`` cut by transversal ``ΑΔΕΓ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſimul*, *ſumpta*, *ſemicirculo*, *abſcindent*, *caſu*, *occurſum*, *occurſuros*, *conſtabit*, *converſo*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *Sphaerici*, *aequalia*, *aequales*).
+  - Grave accents preserved in *è* (``è reliquo``, ``Et è contra``); ampersands (`&`) preserved verbatim.
+  - Superscript citation normalized as ``(*per 14*\ :sup:`m` *hujus*)``.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens cleanly at ``PROP. XXVII. THEOR.`` (Prop. XXVI ended on folio 0048, p. 32).
+  - Ends cleanly at the close of Prop. XXVII; Prop. XXVIII begins on folio 0050 (p. 34).

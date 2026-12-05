@@ -1,0 +1,21 @@
+Folio 0067 Notes (p. 51)
+========================
+
+- **Running header**: *Sphaericorum* Lib. II. (centered), ``51`` (top right).
+- **Printed page number**: 51.
+- **Quire signature**: ``G 2`` (centered at bottom).
+- **Catchword**: *intra* (italic, bottom right), continuing onto p. 52 (folio 0068).
+- **Proposition / section boundaries**:
+  - Completes Book II, Prop. II (ending ``Q. E. D.``).
+  - Contains Halley's ``SCHOLION.`` giving a direct simplified construction using the pole ``Ζ`` of ``ΑΓ`` and a small circle parallel to ``ΑΓ``.
+  - Begins Book II, ``PROP. III. THEOR.`` (heading and first three lines of the italicized enunciation; continues onto folio 0068).
+- **Diagrams**: One geometric diagram set into the right margin beside the *Scholion*, showing pole ``Ζ``, meridians ``ΖΕΘ`` and ``ΖΔΚ``, triangle ``ΑΒΓ``, parallel small-circle arc ``ΕΔ``, and great-circle arc ``ΔΗ``. Points labeled ``Ζ``, ``Β``, ``Ε``, ``Δ``, ``Α``, ``Θ``, ``Η``, ``Γ``, ``Κ``. No calibrated vector crop exists yet.
+- **Orthographic normalizations & archival observations**:
+  - Historical long-s normalized (`ſ` -> `s`, e.g., *ſaltem*, *manifeſtum*, *ſimul*, *eſſe*, *ſemicirculo*, *Etiamſi*, *ſupponitur*, *ſumpti*, *ſunt*, *ſit*, *ſumatur*, *ſpatio*, *ipſi*, *poſſumus*, *deſcribatur*, *neceſſario*, *Demiſſis*, *conſtabit*).
+  - Latin ligatures expanded (`æ` -> `ae`, e.g., *aequalem*, *aequalis*, *aequalia*, *Sphaerici*).
+  - Citation ``ex 12\ :sup:`ma` I. hujus`` retains upright roman ``12ma I.`` within the italicized *Scholion*.
+  - Faint reader's pencil underline beneath *nens circuli quadrante minus;* in the Prop. III enunciation on the archival copy is ignored in the transcription.
+  - Uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Opens mid-sentence from folio 0066 (p. 50): ``... medio inter eos ...``.
+  - Ends mid-sentence (``*ac si capiatur punctum*``) with catchword *intra* continuing onto folio 0068 (p. 52).

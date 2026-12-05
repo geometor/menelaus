@@ -1,0 +1,16 @@
+Folio 0050 Notes (p. 26 — duplicate scan for missing p. 34)
+===========================================================
+
+- **Archival defect**: Folio ``0050.png`` is a re-scanned duplicate of **printed page 26** (the same physical leaf/opening already imaged on folio ``0042.png``, with minor scan-registration shift), inserted in place of **printed page 34** (which should follow p. 33 on folio 0049 and open Book I, Prop. XXVIII). Together with folio ``0051.png`` (duplicate of p. 27 in place of p. 35), printed pages 34–35 (Book I, Prop. XXVIII and the first part of Prop. XXIX) are absent from this archival PDF scan.
+- **Running header**: ``26`` (top left), *Menelai Alexandrini* (centered).
+- **Printed page number**: 26 (appearing in sequence where p. 34 is expected).
+- **Quire signature**: none.
+- **Catchword**: *rit* (bottom right, italic), continuing ``non fue-`` / ``rit`` onto p. 27 (folio 0051, duplicate of folio 0043).
+- **Proposition / section boundaries**:
+  - Verbatim duplicate of Book I, Prop. XXI (complete proof) and opening line of ``PROP. XXII. THEOR.`` (identical in text to folio 0042).
+- **Diagrams**: Two woodcut/engraved geometric diagrams set into the right margin (identical to folio 0042: Case 1 triangle ``ΒΔΕ`` with ``ΑΓ``, ``ΔΓ``, ``ΑΕ``; Case 2 obtuse triangle ``ΒΔΕ`` with ``ΑΓ``, ``ΑΖ``, ``ΓΙ``). No calibrated vector crops exist yet.
+- **Orthographic normalizations & paleographic notes**:
+  - Identical to folio 0042: historical long-s normalized (`ſ` -> `s`), `æ` -> `ae`, circumflex preserved in *quartâ* (line 2), ampersands (`&`) preserved verbatim, missing period after ``angulo recto`` (line 3) preserved verbatim, uppercase Greek point letters wrapped in double backticks.
+- **Cross-folio continuity**:
+  - Discontinuous with folio 0049 (p. 33, end of Prop. XXVII, catchword ``PROP.``) because pp. 34–35 are replaced by a duplicate scan of the opening pp. 26–27.
+  - Continuous with folio 0051 (duplicate scan of p. 27): ``*... non fue-*`` / ``*rit minor recto ...*``.

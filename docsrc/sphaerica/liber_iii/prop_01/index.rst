@@ -3,7 +3,9 @@
 :canonical_id: III.1
 :breadcrumb_title: Proposition III.1
 :folio: halley_1758_menelai_sphaericorum:0096
+:folios: halley_1758_menelai_sphaericorum:0096, halley_1758_menelai_sphaericorum:0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: The Spherical Menelaus Transversal Theorem (Figura Catha / Rule of Six Quantities), relating six great-circle sine ratios by central gnomonic projection.
 
 .. _liber-iii-prop-01:
 .. _sphaerica-iii-1:
@@ -13,14 +15,8 @@ Proposition III.1 — The Spherical Menelaus Transversal Theorem
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. I. Theor. (Halley 1758, pp. 80–82)*
 
-.. folio:: halley_1758_menelai_sphaericorum:0096
-   :page: 80
-
 .. picture:: 0096.g1.svg
    :alt: Calibrated vector diagram for folio 0096.g1
-
-.. picture:: 0096.g1.png
-   :alt: Archival scan of folio 0096.g1
 
 Proposition III.1 — Theorem: *Theorema Menelai* / *Figura Catha* (pp. 80–82)
 ----------------------------------------------------------------------------
@@ -48,14 +44,8 @@ On the unit sphere :g:`S² <( S2 )>`, great-circle :term:`transversal <transvers
 
 **[§3.2 · Limiting Parallel Case & Alternation, pp. 81–82]**
 
-.. folio:: halley_1758_menelai_sphaericorum:0097
-   :page: 81
-
 .. picture:: 0097.g1.svg
    :alt: Calibrated vector diagram for folio 0097.g1
-
-.. picture:: 0097.g1.png
-   :alt: Archival scan of folio 0097.g1
 
 Now if straight line :math:`\mathrm{\Delta\Sigma}` be **parallel** to straight line :math:`\mathrm{MN}`: then the common diameter :math:`\mathrm{EB}` will be parallel to both straight lines :math:`\mathrm{\Delta\Sigma}, \mathrm{MN}` (by Euclid *Elements* XI.9); hence the perpendiculars from :math:`\mathrm{N}` and :math:`\mathrm{M}` onto diameter :math:`\mathrm{EB}` are equal (:math:`\sin \widehat{\mathrm{NE}} = \sin \widehat{\mathrm{EM}}`, since :math:`\widehat{\mathrm{EM}} + \widehat{\mathrm{NE}}` equals a semicircle), and :math:`\sin \widehat{\mathrm{NA}} : \sin \widehat{\mathrm{A\Lambda}} = \sin \widehat{\mathrm{M\Theta}} : \sin \widehat{\mathrm{\Theta\Lambda}}`. Inverting the compounded ratio yields the companion *katà diaíresin* identity:
 
@@ -66,10 +56,3 @@ Now if straight line :math:`\mathrm{\Delta\Sigma}` be **parallel** to straight l
    \frac{\sin \widehat{\mathrm{\Lambda\Theta}}}{\sin \widehat{\mathrm{\Theta M}}}
    \cdot
    \frac{\sin \widehat{\mathrm{ME}}}{\sin \widehat{\mathrm{EN}}}.
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

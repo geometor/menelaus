@@ -1,0 +1,19 @@
+:folio: 0046
+:page: 30
+:book: I
+:section: Prop. XXIV–XXV
+:title: Prop. XXIV (end) and Prop. XXV. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+arcus ``ΔΕ`` major est dimidio ipsius ``ΑΓ``, ut demonstratum est in praecedente 23\ :sup:`ia`; quare ``ΔΕ`` major est quam ``ΑΖ``: ac si fiat ``ΑΘ`` ipsi ``ΔΕ`` aequalis, & ducatur ``ΔΘ`` arcus circuli magni; erit ``ΔΘ`` major quam ``ΔΖ``. Verum ``ΔΖ`` (*per 23*\ :sup:`m` *hujus*) est major dimidio ipsius ``ΒΓ``, hoc est arcu ``ΒΕ``; quare ``ΔΘ`` major est quam ``ΒΕ``. Est autem ``ΑΔ`` aequalis ipsi ``ΔΒ``, uti & ``ΑΘ`` ipsi ``ΔΕ``; basis vero ``ΔΘ`` major est basi ``ΕΒ``: quare angulus ``ΔΑΘ`` major est angulo ``ΒΔΕ``. Pari argumento probabitur angulum ``ΕΓΑ`` majorem esse angulo ``ΒΕΔ``. Ostendimus itaque angulum ``ΒΔΕ`` minorem esse angulo ``Α``, angulumque ``ΔΕΒ`` minorem angulo ``Γ``. Q. E. D.
+
+PROP. XXV. THEOR.
+
+*Si trianguli Sphaerici aliquis angulus non minor fuerit recto, ac dividatur latus eidem oppositum bifariam; ducantur autem à puncto bisectionis duo arcus circulorum magnorum ad puncta quibus bisecantur reliqua duo latera: erunt anguli, quos continent arcus sic ducti cum lateribus trianguli angulum non recto minorem continentibus, minores quam angulus ille non minor recto.*
+
+Sit trianguli Sphaerici ``ΑΒΓ`` angulus ``Α`` non recto minor, ac dividatur arcus ``ΒΓ`` bifariam in ``Ε``, & ad puncta media arcuum ``ΑΒ``, ``ΑΓ`` ducantur arcus circulorum magnorum ``ΕΔ``, ``ΕΖ``. Dico utrumque angulum ``ΒΔΕ``, ``ΕΖΓ`` minorem esse angulo ``Α``.
+
+Quoniam angulus ``Α`` non minor est recto, vel erit rectus, vel recto major. Si vero fuerit rectus, ostendimus (*Prop. 11*\ :sup:`ma` *huj.*) tres angulos omnis Sphaerici trianguli majores esse duobus rectis; quare duo anguli ``Β``, ``Γ`` sunt angulo ``Α``: ac ducto ``ΑΕ`` arcu circuli magni, constat, (ex demonstratis in Prop. 20.) arcum ``ΑΕ`` majorem esse dimidio ipsius ``ΒΓ``, hoc est, quam ``ΒΕ`` vel ``ΕΓ``. Sed ``ΑΔ`` aequalis est ipsi ``ΔΒ``, & ``ΔΕ`` est communis, basis autem ``ΑΕ`` major est base ``ΕΒ``: quare (*per 8*\ :sup:`m` *huj.*) angulus

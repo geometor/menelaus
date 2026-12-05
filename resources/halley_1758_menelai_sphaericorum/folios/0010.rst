@@ -1,0 +1,21 @@
+:folio: 0010
+:page: [ii]
+:book: Praefatio
+:section: Praefatio
+:title: Praefatio Georgii Costard (p. [ii])
+:language: la
+:unit: sphaerica/liber_i/praefatio
+:kind: frontmatter
+:status: transcribed
+
+se in Causa fuisse dicitur, quod alium similis Argumenti Auctorem Comitem adjungere in Animo habuisset Editor celeberrimus, qui tamen interea Fatis concessit, nec satis pro comperto habemus quemnam ex Antiquis Mathematicis cum Eo una edendum decreverat.
+
+Optandum foret ut Halleius ipse (qui solus potuit) Erudito Orbi praefando exposuisset quo Consilio, & quibus Auxiliis Codicum MSS, in Auctore nostro restituendo usus fuerit, sed cum hoc Ei per Fata (heu nobis quam luctuosa!) non licuerit, nos *indignum* rati Geometram adeo insignem diutius Claustris conclusum delitescere, atque Orbi Literario *iniquum*, Thesaurum hunc Scriniis nostris reconditum tamdiu invidisse, statuimus *Menelaum*, licet nullo Satellitio stipatum, e Claustris & Tenebris in Lucem tandem proferendum, omnibus bonarum Artium (praesertim Antiquarum) Cultoribus rem gratam, uti speramus, futuram.
+
+Quod ad Auctoris Nostri Aevum, constat eum Anno Trajani Imperatoris primo, sive a *Christo* nato 97, Romae Sideribus observandis vacâsse. Unde Ptolemaeo priorem fuisse patet, qui Observationes [1]_ ejus quoque memorat, & cum suis confert, & a quo denique, quicquid de Sphaerieis Triangulis tradit, hausisse contendit Mersennus. [2]_
+
+Praeter Libros hos tres, sex alios *de Subtensis* scripsisse fertur, [3]_ vel Bibliothecis latitantes, Versionibus saltem *Arabicis*, aut *Hebraicis*, vel Temporum Injuria omnino deperditos.
+
+.. [1] Syntax. pag. 170. 171. Edit Basil. 1538.
+.. [2] Praefat. in Menelaum.
+.. [3] Ricciol. Almagest. Nov. in Script. Catalog.

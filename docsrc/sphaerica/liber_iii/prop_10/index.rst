@@ -3,7 +3,9 @@
 :canonical_id: III.10
 :breadcrumb_title: Proposition III.10
 :folio: halley_1758_menelai_sphaericorum:0111
+:folios: halley_1758_menelai_sphaericorum:0111, halley_1758_menelai_sphaericorum:0112
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Concurrency of the three altitudes of a spherical triangle at the spherical orthocenter, proved via three transversal applications and the orthic axis.
 
 .. _liber-iii-prop-10:
 .. _sphaerica-iii-10:
@@ -12,9 +14,6 @@ Proposition III.10 — Concurrency of Spherical Altitudes
 =======================================================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. X. Theor. (Halley 1758, pp. 95–97)*
-
-.. folio:: halley_1758_menelai_sphaericorum:0111
-   :page: 95
 
 Proposition III.10 — Theorem: Spherical Orthocenter Concurrency (pp. 95–97)
 ---------------------------------------------------------------------------
@@ -56,13 +55,3 @@ Proposition III.10 — Theorem: Spherical Orthocenter Concurrency (pp. 95–97)
 
 .. picture:: 0112.g1.svg
    :alt: Calibrated vector diagram for folio 0112.g1
-
-.. picture:: 0112.g1.png
-   :alt: Archival scan of folio 0112.g1
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes

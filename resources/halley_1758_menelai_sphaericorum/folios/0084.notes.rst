@@ -1,0 +1,13 @@
+Folio 0084 — Philological Notes
+===============================
+
+- **Printed page number:** ``68`` (upper left).
+- **Running header:** ``Menelai Alexandrini`` (centered).
+- **Quire signature / catchword:** No quire signature; italic catchword ``rismum`` at bottom right (completing ``Dio-rismum``).
+- **Section / boundaries:** Concludes Book II, Prop. IX (ending with ``Q. E. D.``), followed by Halley's two-paragraph ``NB.`` editorial note on the Hebrew manuscript numbering (Prop. II.9 also numbered I.44, followed by four duplicated propositions), and opens Halley's ``SCHOLION.`` (printed in italic, continuing onto folios ``0085``–``0089``).
+- **Diagrams / non-text elements:** None on this page.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``): ``eſt``, ``ipſius``, ``exceſſus``, ``ſupra``, ``ſimul``, ``exceſſûs``, ``ſive``, ``manifeſtum``, ``eſſe``, ``ipſi``, ``demiſſus``, ``ſub``, ``ſuper``, ``demonſtravimus``, ``ipſorum``, ``ſublato``, ``reſtabit``, ``Oſtenſum``, ``ſunt``, ``Propoſitiones``, ``ſecundi``, ``ſignata``, ``quaſi``, ``ſecundus``, ``ſerie``, ``ſubjiciuntur``, ``ipſa``, ``oſtenſa``, ``demonſtrata``, ``ſit``, ``uſus``, ``ſane``, ``viſum``, ``inſerere``, ``ſummam``, ``Propoſitionibus``, ``ſumuntur``, ``baſi``, ``conſtituentes``, ``incidiſſet``.
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``æquales``, ``æqualibus``, ``æqualem``, ``Hebræo``, ``hæc``, ``quæ``, ``præcedentibus``.
+  - Preserved orthography: ``&``, ``è``, ``à``, 4th-declension genitive circumflexes ``arcûs`` (line 1) and ``excessûs`` (line 3), ``II. huj.``, ``quatuor``, ``inserere`` (line 33, long-s ``ſ``, not ``f``), ``NB.``, ``Q. E. D.``.
+- **Cross-folio continuity:** Opens mid-sentence (``modo quia ΟΘ...``) continuing ``Pari`` from folio ``0083`` (p. 67); ends mid-word inside the Scholion (``ob Dio-``), completed by ``rismum`` on folio ``0085`` (p. 69).

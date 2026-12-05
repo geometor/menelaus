@@ -1,0 +1,20 @@
+Folio 0033 — Philological Notes
+===============================
+
+- **Printed page number:** ``17`` (top right).
+- **Running header:** ``Sphæricorum Lib. I.`` (``Sphæricorum`` in italics, ``Lib. I.`` in roman).
+- **Quire signature / catchword:** Signature ``C`` at bottom center; catchword ``Quoniam`` at bottom right.
+- **Section / boundaries:**
+  - Concludes **Prop. XV**, ending with ``Q. E. D.``
+  - Complete **SCHOLION.** to Prop. XV (explaining why ``Β`` must not be the pole of ``ΑΓ`` and noting Prop. XV as an immediate corollary of Prop. XIII).
+  - Opens **PROP. XVI. THEOR.** (enunciation, ekthesis, and opening of construction; continues on folio ``0034``, p. 18).
+- **Diagrams / non-text elements:** None on this page (heavy show-through from verso on the lower half of the scan, carefully disambiguated at high zoom).
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``ſunt``, ``quiſque``, ``ſuo``, ``ſit``, ``ſic``, ``poſitis``, ``manifeſtum``, ``eſſe``, ``ſi``, ``exiſtentibus``, ``ſimul``, ``obtuſi``, ``abſque``, ``Si``, ``ſingulos``, ``ſingulis``, ``oppoſitum``, ``oppoſiti``, ``ſumpti``, ``ſemicirculum``, ``ſitque``, ``ſint``, ``ſemicirculo``, ``occurſum``, ``ſemicirculus``).
+  - Ligatures (``æ`` -> ``ae``): ``æqualis``, ``æquales``, ``hæc``, ``13mæ`` -> ``13\ :sup:`mae```, ``æqualia``, ``æqualibus``, ``æqualitatis``, ``Sphærica``, ``æqualium``, ``æquale``, ``æqualem``.
+  - Preserved orthography & printer details:
+
+    - Line 5: ``(*per* 4\ :sup:`m.` *hujus*)`` (with period after superscript ``m.``).
+    - Prop. XVI enunciation prints the colon after ``erunt`` (``semicirculum erunt: tum latera illa...``) rather than before ``erunt``; preserved verbatim.
+    - Uppercase Greek point letters (including Greek Capital Letters Iota ``Ι``, Lambda ``Λ``, Tau ``Τ``) wrapped in double backticks.
+- **Cross-folio continuity:** Opens mid-sentence with ``ΚΛ, reliquus`` completing ``& sublato communi arcu`` from folio ``0032`` (p. 16). Ends with complete sentence ``...ad occursum arcus ΒΓ in Λ.``; catchword ``Quoniam`` leads into folio ``0034`` (p. 18).

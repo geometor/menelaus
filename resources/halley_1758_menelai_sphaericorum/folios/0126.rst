@@ -1,0 +1,20 @@
+:folio: 0126
+:page: 110
+:book: III
+:section: Prop. XV
+:title: Halley 1758 p. 110 — Liber III Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_15
+:kind: body
+:status: verified
+
+.. picture:: 0126.g1.svg
+   :alt: Calibrated vector diagram for folio 0126.g1
+
+``ΖΚΜ``, ``ΖΕΗ``, & erit sinus arcus ``ΓΜ`` ad sinum arcus ``ΚΔ`` ut rectangulum sub semidiametro sphaerae & sinu arcus ``ΑΖ`` contentum, ad rectangulum sub sinibus arcuum ``ΔΖ``, ``ΖΚ``. Sed rectangulum sub semidiametro sphaerae & sinu arcus ``ΑΖ`` aequale est quadrato ex sinu arcus ``ΚΖ``; quod quidem quadratum majus est rectangulo sub sinubus ``ΔΖ``, ``ΖΚ``: quare arcus ``ΓΜ`` major est arcu ``ΔΚ``. Pari modo demonstrabitur arcum ``ΜΗ`` minorem esse arcu ``ΚΕ``. Quae cum ita se habeant, erit excessus arcus ``ΒΚ`` supra arcum ``ΜΒ`` major excessu arcus ``ΕΒ`` supra arcum ``ΒΗ``, ac major excessu arcus ``ΔΒ`` supra arcum ``ΒΓ``. Unde manifestum est arcum ``ΖΚΜ`` abscindere è duobus circulis ``ΑΒ``, ``ΒΘ`` duos arcus, quorum differentia major sit ea quae est inter quoslibet alios duos arcus eodem modo abscissos.
+
+Sit jam punctum ``Ζ`` polus circuli ``ΒΗΓ``, ac sit arcus ``ΒΔ`` non major quadrante; transeant autem arcus ``ΓΔΖ``, ``ΗΕΖ`` per polum ``Ζ``, ut sit arcus ``ΓΗ`` major arcu ``ΔΕ``: dico rationem ``ΓΗ`` ad ``ΔΕ`` minorem esse ratione diametri sphaerae ad diametrum circuli circulo ``ΒΓ`` aequidistantis & per punctum ``Δ`` transeuntis.
+
+Quoniam enim arcus ``ΑΒ`` non est major quadrante, & arcus ``ΔΕ`` minor est quam ``ΓΗ``; ratio autem sinus arcus ``ΓΗ`` ad sinum arcus ``ΔΕ`` (*per jam ostensa*) composita est è ratione sinus arcus ``ΓΖ`` ad sinum arcus ``ΖΔ``, & ratione sinus arcus ``ΗΒ`` ad sinum arcus ``ΒΕ``; & ``ΗΒ`` minor est quam ``ΒΕ``: erit igitur ratio sinus arcus ``ΓΗ`` ad sinum arcus ``ΔΕ`` minor ratione sinus arcus ``ΓΖ`` ad sinum arcus ``ΖΔ``, sive ratione quam habet semidiameter sphaerae ad semidiametrum circuli per ``Δ`` transeuntis circuloque ``ΒΓ`` aequidistantis. Cum autem ``ΓΖ`` quadrans est, & ``ΓΗ`` quadrante minor, erit quoque ratio arcus ``ΓΗ`` ad ``ΔΕ`` dicta ratione diametrorum minor.
+
+Cum vero sinus arcus ``ΓΗ`` ad sinum arcus ``ΔΕ`` sit sicut rectangulum sub semidiametro sphaerae & semidiametro circuli qui contingit circulum ``ΒΕΔ``, ipsiusque ``ΒΓ`` plano aequidistat, ad rectangulum sub semidiametris circulorum per puncta ``Δ``, ``Ε`` transeuntium, eidemque plano aequidistantium; si arcus ``ΓΗ`` major sit quam ``ΔΕ``: dico rationem quam habet arcus ``ΓΗ`` ad arcum ``ΔΕ`` majorem esse dicta ratione rectangulorum.

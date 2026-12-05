@@ -1,0 +1,17 @@
+:folio: 0059
+:page: 43
+:book: I
+:section: Prop. XXXII–XXXIII
+:title: Prop. XXXII Corollarium (continued) and Prop. XXXIII. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+*angulum* ``ΘΑΒ`` *majori lateri adjacentem majorem esse angulo* ``ΘΓΒ``. *Ductis enim arcubus* ``ΘΓ``, ``ΘΑ`` *qui simul sint minores semicirculo, manifestum est ex praemissis angulum* ``ΖΑΘ`` *minorem esse angulo* ``ΖΓΘ``: *his autem ex aequalibus* ``ΖΑΒ``, ``ΖΓΒ`` *sublatis, residuus angulus* ``ΘΑΒ`` *major erit residuo* ``ΘΓΒ``. *Si vero arcus* ``ΘΑ``, ``ΘΓ`` *simul excesserint semicirculum; productis arcubus* ``ΑΒ``, ``ΑΘ`` *ad occursum in puncto* ``Κ``, *arcubusque* ``ΓΒ``, ``ΓΘ`` *ad punctum* ``Ι``: *erit* ``ΒΙ`` *aequalis arcui* ``ΓΗ``, *&* ``ΒΚ`` *ipsi* ``ΑΗ``; *triangulumque* ``ΙΒΚ`` *per omnia aequale erit triangulo* ``ΑΗΓ``; *ac basis ejus bisecabitur in puncto* ``Λ`` *ab arcu* ``ΒΔ`` *producto. Arcus autem* ``ΓΙ``, ``ΑΚ`` *sunt semicirculi; &* ``ΑΘ``, ``ΘΓ`` *simul excedunt semicirculum; quare reliqui arcus* ``ΙΘ``, ``ΘΚ`` *simul minores sunt semicirculo; ac proinde angulus* ``ΒΙΘ`` *adjacens majori lateri* ``ΙΒ``, *juxta jam demonstrata, minor erit angulo* ``ΒΚΘ``: *angulus igitur* ``ΘΑΒ``, *qui quidem aequalis est angulo* ``ΒΚΘ``, *major erit angulo* ``ΘΓΒ`` *ipsi* ``ΘΙΒ`` *aequale & minori lateri* ``ΒΓ`` *adjacente. Quod si arcus* ``ΑΘ``, ``ΘΓ`` *simul conficiant semicirculum, demittantur ad arcus* ``ΑΒ``, ``ΒΓ`` *normales de puncto* ``Θ``. *Cumque angulus* ``ΑΒΘ`` (per 30\ :sup:`m` hujus) *major sit angulo* ``ΓΒΘ``; *major erit arcus normaliter ad* ``ΑΒ`` *demissus quam qui ad* ``ΒΓ`` *demittitur. Sunt autem arcus* ``ΓΘ``, ``ΘΚ``, *qui angulis rectis subtenduntur, aequales; quare angulus* ``Κ``, *hoc est angulus* ``ΒΑΘ``, *major erit angulo* ``ΒΓΘ``.*
+
+*Quocirca si sumatur punctum* ``Θ`` *inter verticem* ``Β`` *& punctum* ``Ζ``, *erit angulus qui adjacet majori trianguli lateri major eo qui adjacet minori. E contra vero, si capiatur punctum, ut* ``Ε``, *inter* ``Ζ`` *&* ``Δ``, *major angulus adjacebit lateri minori, minor majori.*
+
+PROP. XXXIII. THEOR:
+
+*Si triangulum Sphaericum duo habeat latera inaequalia &*

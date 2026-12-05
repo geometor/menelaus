@@ -1,0 +1,21 @@
+Folio 0011 — Philological Notes
+===============================
+
+- **Printed page number:** ``[ III ]`` (small capitals inside brackets, centered at head; normalized in metadata as ``[iii]``).
+- **Running header:** None.
+- **Quire signature / catchword:** No signature; catchword ``Quod`` at bottom right.
+- **Section / boundaries:** Continuation of Costard's *Praefatio*: other works attributed to Menelaus (rising times of zodiacal signs per Pappus; treatise on mixed bodies per Abulfaragius/Bar Hebraeus; possible mention in Plutarch's *De Facie in Orbe Lunae*), loss of the Greek text, and beginning of the description of the Bodleian Hebrew manuscripts (first MS: *Hunting. 6303. 557*, containing Euclid, Theodosius, and Menelaus Book I up to Prop. 33).
+- **Footnotes / citations:** Four numbered footnotes (continuing from folio ``0010``):
+  4. ``Collect. Mathemat. Lib. 6. Prop. 56.`` (Pappus of Alexandria).
+  5. ``Hist. Dyn. p. 42.`` (Abulfaragius / Bar Hebraeus, *Historia Compendiosa Dynastiarum*).
+  6. ``Vid. Schol. Prop. 12. L. 3. hujus, & Gesner. Bibliothec. p. 510.`` (Cross-reference to this edition's Scholium to III.12 and Conrad Gesner's *Bibliotheca Universalis*).
+  7. ``Vid. Pag. 68. hujus.`` (Cross-reference to p. 68 of Halley's edition).
+- **Arabic & Hebrew citations:**
+  - Arabic (paragraph 2): ``تمييز الاجرام المختلطة`` (*Tamyīz al-ajrām al-mukhtaliṭa*, glossed by Costard as *De Distinctione (Resolutione) Corporum mixtorum*).
+  - Hebrew (paragraph 5): ``ספר מילאוס בתמונות הכדוריות העתקת ר׳ אסחק בן חנין`` (*Sefer Mīlā'ūs bi-temunot ha-kadduriyot ha'ataqat R. Isḥāq ben Ḥunayn*, glossed as *Codex Menelai de Figuris Sphaericis ex Versione R. Isaaci Filii Honaini*). In the original print, the Hebrew wraps across lines 10–11 right-to-left following ``fert`` and preceding ``i. e.``.
+- **Diagrams / non-text elements:** None.
+- **Orthographic normalizations:**
+  - Long-s (``ſ`` -> ``s``) normalized throughout (``Scripſit``, ``teſtatur``, ``ſed``, ``periiſſe``, ``inſuper``, ``Diſtinctione``, ``Reſolutione``, ``ſana``, ``ſit``, ``ſatis``, ``Noſter``, ``ſane``, ``adverſatur``, ``ſaltem``, ``Subſidiis``, ``inſtructus``, ``ſe``, ``reſtat``, ``inſtructiſſima``, ``ſervari``, ``Manuſcriptos``, ``Theodoſium``, ``Deſinit``, ``deſcriptas``, ``iiſdem``, ``inſerendis``, ``Verſione``, ``Iſaaci``, ``Hiſt.``, ``Geſner.``).
+  - Ligatures (``æ`` -> ``ae``): ``Sæculi``, ``Lunæ``, ``Græcus``, ``hæc``, ``Hebræo``, ``Sphæricorum``, ``præ``, ``Sphæricis``.
+  - Typography: ``11mo.`` and ``12o.`` set with superscript ordinals (``11\ :sup:`mo.` & 12\ :sup:`o.```); ``Menelai`` set in upright roman inside the italic Latin title translation.
+- **Cross-folio continuity:** Opens with complete sentence matching catchword ``Scripsit`` from folio ``0010``. Ends with complete sentence ``...Filii Honaini.``; catchword ``Quod`` leads into folio ``0012``.

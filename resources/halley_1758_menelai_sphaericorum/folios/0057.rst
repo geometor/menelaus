@@ -1,0 +1,13 @@
+:folio: 0057
+:page: 41
+:book: I
+:section: Prop. XXXII
+:title: Prop. XXXII (continued)
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+extremitates arcus ``ΑΓ`` duo arcus circulorum magnorum ``ΑΕ``, ``ΕΓ``: dico angulum ``ΒΑΕ``, qui adjacet arcui ``ΑΒ``, majorem esse angulo ``ΒΓΕ`` arcui majori ``ΒΓ`` adjacente.
+
+Quoniam enim arcus ``ΒΔ`` dividit ``ΑΓ`` bifariam, erit (*per 30*\ :sup:`m` *hujus*) angulus ``ΑΒΔ`` major angulo ``ΓΒΔ``; quare angulus ``ΓΒΔ`` est minor recto: atque angulus ``ΑΓΒ`` minor est angulo ``ΒΑΓ``, ac proinde minor recto. Angulo igitur ``ΒΓΔ`` existente semper acuto, cadet arcus à puncto ``Ε`` ad arcum ``ΒΓ`` normaliter demissus, inter puncta ``Β``, ``Γ``. Sit ille arcus ``ΕΖ``. Arcus autem de puncto ``Ε`` super arcum ``ΑΒ`` perpendicularis, vel occurret ipsi ``ΑΒ``, vel non. Occurrat primo inter ``Α``, ``Β`` ad modum arcus ``ΕΙ``: anguli igitur ``ΒΙΕ`` ``ΒΖΕ`` sunt recti, & angulus ``ΙΒΕ`` major est angulo ``ΕΒΖ``, & arcus ``ΒΕ`` communis est utrique triangulo; quare (*per 19*\ :sup:`m` *hujus*) arcus ``ΕΙ`` major est arcu ``ΕΖ``. Fiat arcus ``ΙΚ`` aequalis arcui ``ΕΖ``. Quoniam vero arcus circuli ``ΑΙ`` occurrit arcui ``ΕΙ`` ad angulos rectos, erit (*per 1*\ :sup:`mam` *III. Theod.*) juncta recta ``ΑΙ`` minima omnium rectarum linearum de puncto ``Α`` ad arcum ``ΕΙ`` prodeuntium, eidemque propior minor remotiore; quare recta de puncto ``Α`` ad ``Κ`` ducta minor est rectâ de puncto ``Α`` ad ``Ε``; adeoque arcus ``ΑΚ`` minor erit arcu ``ΑΕ``. Arcus autem ``ΑΕ`` minor est arcu ``ΓΕ``, quare arcus ``ΓΕ`` major est arcu ``ΑΚ``. Arcus ``ΑΚ`` autem major est arcu ``ΚΙ``, quia angulus ``Ι`` rectus est; & arcus ``ΙΚ`` aequalis est arcui ``ΕΖ``: quare arcus ``ΑΚ`` major est arcu ``ΖΕ``. Fieri igitur potest ut ducatur ab ``Ε`` ad arcum ``ΖΓ`` arcus aequalis arcui ``ΑΚ``, qui cadat inter puncta, ``Ζ``, ``Γ``. Sit ille arcus ``ΕΧ``. Cum itaque arcus ``ΖΕ`` aequalis sit ipsi ``ΙΚ``, & angulus ``ΕΖΧ`` rectus aequalis sit recto ``Ι``, uti & arcus ``ΕΧ`` ipsi ``ΑΚ`` aequalis; erit (*per 13*\ :sup:`m` *hujus*) angulus ``ΙΑΚ`` aequalis angulo ``ΖΧΕ``, ac propterea angulus ``ΙΑΕ`` major erit angulo ``ΖΧΕ``. Sunt autem arcus ``ΑΒ``, ``ΒΓ`` simul sumpti minores semicirculo; quare (*per 6*\ :sup:`m` *hujus*) arcus ``ΑΕ``, ``ΕΓ`` simul sunt minores semicirculo: & arcus ``ΑΚ`` minor est quam ``ΑΕ``; quapropter arcus ``ΓΕ``, ``ΑΚ`` simul, hoc est arcus ``ΓΕ``, ``ΕΧ`` simul, multo minores sunt semicirculo. Angulus igitur ``ΖΧΕ`` (*per*

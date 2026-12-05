@@ -1,0 +1,22 @@
+:folio: 0127
+:page: 111
+:book: III
+:section: Prop. XV
+:title: Halley 1758 p. 111 — Liber III Prop. XV
+:language: la
+:unit: sphaerica/liber_iii/prop_15
+:kind: body
+:status: verified
+
+.. picture:: 0127.g1.svg
+   :alt: Calibrated vector diagram for folio 0127.g1
+
+Quoniam enim arcus ``ΓΗ`` major est arcu ``ΔΕ``, erit eorundem arcuum ratio major ratione sinus arcus ``ΓΗ`` ad sinum arcus ``ΔΕ``. Haec autem ratio ea est quam habet rectangulum sub semidiametro sphaerae & semidiametro circuli qui tangit circulum ``ΒΔ`` circuloque ``ΒΓ`` aequidistat, ad rectangulum sub semidiametris circulorum eidem ``ΒΓ`` aequidistantium perque puncta ``Δ``, ``Ε``, transeuntium: ratio igitur arcus ``ΓΗ`` ad arcum ``ΔΕ`` major est ratione praedicta.
+
+Eodem modo constabit, quod si arcus ``ΓΗ`` minor fuerit quam ``ΔΕ``, erunt hi arcus in ratione minore quam habent rectangula illa inter se.
+
+Ponamus enim arcum ``ΓΗ`` minorem esse arcu ``ΔΕ``, & erit rectangulum sub semidiametro sphaerae & semidiametro circuli contingentis circulum ``ΒΔ`` ipsique ``ΒΓ`` aequidistantis, minus rectangulo sub semidiametris circulorum per puncta ``Δ``, ``Ε`` transeuntium eidemque plano aequidistantium; horum autem rectangulorum rationem habent sinus arcuum ``ΓΗ``, ``ΔΕ`` inter se: minor itaque est ratio arcuum ipsorum ratione dictorum rectangulorum.
+
+Sit autem arcus ``ΓΗ`` minor arcu ``ΔΕ``, sive rectangulum sub diametro Sphaerae & diametro circuli contingentis circulum ``ΒΔ``, planoque circuli ``ΒΓ`` aequidistantis, minus rectangulo sub diametris circulorum per puncta ``Δ``, ``Ε`` transeuntium: dico rationem arcus ``ΓΗ`` ad arcum ``ΔΕ`` majorem esse ratione diametri circuli qui contingit circulum ``ΒΔ``, ad diametrum circuli per punctum ``Ε`` transeuntis.
+
+Quoniam enim rectangulum sub sinibus arcuum ``ΕΖ``, ``ΖΔ`` majus est rectangulo sub semidiametro Sphaerae & semidiametro circuli contingentis ``ΒΔ`` ipsique ``ΒΓ`` aequidistantis; ducantur per ``Ζ`` polum circuli ``ΒΓ`` arcus circulorum magnorum ``ΖΚΜ``, ``ΖΛΝ``, ita ut rectangula sub sinibus arcuum ``ΔΖ``, ``ΖΛ``; ``ΕΖ``, ``ΖΚ`` contenta, sint singula aequalia contento sub semidiametro Sphaerae & semidiametro circuli contingentis circulum ``ΒΔ``. Cadat autem imprimis punctum ``Λ`` inter puncta ``Δ``, ``Ε``. Et ob aequalia illa rectangula, erit (*per jam ostensa*) arcus ``ΓΝ`` aequalis arcui ``ΔΛ``; ut & ``ΛΕ`` arcui ``ΓΜ``, & arcus ``ΗΝ`` arcui ``ΔΚ``: quocirca arcus ``ΓΝ``, ``ΝΗ`` simul sumpti aequales sunt arcubus ``ΛΔ``, ``ΔΚ`` simul, hoc est arcus ``ΓΗ`` arcui ``ΚΛ``. Pari modo arcus ``ΜΓ``, ``ΓΝ`` (hoc est arcus ``ΜΝ``)

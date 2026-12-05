@@ -3,6 +3,7 @@
 :canonical_id: III.8
 :breadcrumb_title: Proposition III.8 (Notes)
 :folio: halley_1758_menelai_sphaericorum:0109
+:folios: halley_1758_menelai_sphaericorum:0109, halley_1758_menelai_sphaericorum:0110
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-8-notes:
@@ -11,9 +12,6 @@ Scholarly & GEOMETOR Notes: Pappus's Cross-Ratio Invariance & Modern Projective 
 ========================================================================================
 
 .. rubric:: *From Menelaus III.8 to Pappus Synagoge VII and Modern S² Cross-Ratios*
-
-.. folio:: halley_1758_menelai_sphaericorum:0109
-   :page: 93
 
 1. Pappus of Alexandria's Generalization
 ----------------------------------------
@@ -40,3 +38,13 @@ In :func:`~geometor.menelaus.spherical.verify_spherical_cross_ratio_invariance`:
      \;=\; -2,
 
   confirming exact invariance across arbitrary oblique transversals on :math:`S^2`.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0109``–``0110`` (pp. 93–94) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/menelaus/tree/main/resources/halley_1758_menelai_sphaericorum/folios>`_ · `Edit this unit <https://github.com/geometor/menelaus/tree/main/docsrc/sphaerica/liber_iii/prop_08>`_.
+
+.. END_FOLIO_PROVENANCE

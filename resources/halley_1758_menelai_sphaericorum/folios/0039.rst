@@ -1,0 +1,21 @@
+:folio: 0039
+:page: 23
+:book: I
+:section: Prop. XVIII–XIX
+:title: Prop. XVIII (end) and Prop. XIX. Theor.
+:language: la
+:unit: sphaerica/halley_uncompiled
+:kind: body
+:status: transcribed
+
+liquis, quisque relativo suo: arcus itaque ``ΙΝ`` aequalis est arcui ``ΒΝ``; adeoque arcus ``ΙΓ``, cui aequalis est arcus ``ΔΖ``, major erit arcu ``ΒΓ``. Q. E. D.
+
+*Hanc etiam Propositionem in tres dividunt Arabes, ita ut sequens XIX*\ :sup:`na` *apud eos sit Prop. XXII. Unica vero est tam in Codd. Hebraeis quam Maurolyco.*
+
+PROP. XIX. THEOR.
+
+*Si duo triangula Sphaerica habeant unum ex arcubus unius aequalem arcui alterius; anguli autem aequalibus arcubus adjacentes ita se habeant, ut alter major sit, alter minor relativo suo; reliqui vero anguli, quibus subtenduntur arcus aequales, non minores sint recto: erunt arcus angulis majoribus subtensi majores arcubus qui minoribus angulis subtenduntur.*
+
+Sint ``ΑΒΓ``, ``ΔΕΖ`` duo triangula Sphaerica, sitque arcus ``ΑΓ`` aequalis arcui ``ΔΖ``, & angulus ``Α`` major angulo ``Δ``, angulus vero ``Γ`` minor angulo ``Ζ``, nec sit aliquis ex angulis ``Β``, ``Ε`` minor recto: dico arcum ``ΒΓ`` majorem esse arcu ``ΕΖ``, & arcum ``ΔΕ`` majorem arcu ``ΑΒ``.
+
+Quoniam angulus ``Γ`` minor est angulo ``Ζ``, constituatur ad punctum ``Γ`` super arcum ``ΑΓ`` angulus ``ΑΓΙ``, aequalis angulo ``Ζ``; & fiat arcus ``ΓΙ`` aequalis arcui ``ΖΕ``, & transeat per duo puncta ``Α``, ``Ι`` arcus circuli magni ``ΑΙ``. Jam quia duo anguli duorum triangulorum ``ΔΖΕ``, ``ΑΓΙ`` sunt aequales, nempe anguli ``ΑΓΙ``, ``ΔΖΕ``; arcusque eosdem continentes, nempe arcus ``ΑΓ`` ipsi ``ΔΖ``, & ``ΓΙ`` ipsi ``ΖΕ`` aequales: erit (*per 4*\ :sup:`tam` *hujus*) arcus quoque ``ΑΙ`` aequalis arcui ``ΔΕ``, & angulus ``ΑΙΓ`` angulo ``ΔΕΖ``. Quoniam autem anguli ``ΔΕΖ``, ``ΑΒΓ`` non sunt minores recto, si ducatur arcus circuli magni ``ΒΙ``, necesse est angulos ``ΓΒΙ``, ``ΑΙΒ`` minores esse recto; ac propterea angulus ``ΑΒΙ`` major erit angulo ``ΑΙΒ``: unde (*per 7*\ :sup:`m` *hujus*) arcus ``ΑΙ`` major erit arcu ``ΑΒ``. Pariter angulus ``ΓΙΒ`` major est angulo ``ΓΒΙ``, adeoque & arcus ``ΓΒ`` major erit arcu ``ΓΙ``. Sed arcus ``ΑΙ`` aequalis est arcui
