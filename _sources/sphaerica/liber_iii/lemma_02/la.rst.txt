@@ -1,7 +1,7 @@
 :layout: book
 :order: 4
 :canonical_id: III.Lemma.2
-:breadcrumb_title: Lemma II (Latin)
+:breadcrumb_title: Lemma II.
 :folio: halley_1758_menelai_sphaericorum:0099
 :folios: halley_1758_menelai_sphaericorum:0099, halley_1758_menelai_sphaericorum:0100
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-iii-lemma-2-la:
 .. _liber-iii-lemma-02-la:
 
-Lemma II. (*Halley 1758, pp. 83–84*)
-====================================
+Lemma II.
+=========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma II (Halley 1758, pp. 83–84)*
 

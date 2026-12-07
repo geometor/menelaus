@@ -1,15 +1,15 @@
 :layout: book
 :order: 1
 :canonical_id: Praefatio
-:breadcrumb_title: Praefatio (Latin)
+:breadcrumb_title: Benevolo Lectori
 :folio: halley_1758_menelai_sphaericorum:0009
 :folios: halley_1758_menelai_sphaericorum:0009, halley_1758_menelai_sphaericorum:0010, halley_1758_menelai_sphaericorum:0011, halley_1758_menelai_sphaericorum:0012, halley_1758_menelai_sphaericorum:0013, halley_1758_menelai_sphaericorum:0014, halley_1758_menelai_sphaericorum:0015, halley_1758_menelai_sphaericorum:0016
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _praefatio-costardi-la:
 
-Benevolo Lectori (*Praefatio Costardi*, Halley 1758)
-====================================================
+Benevolo Lectori
+================
 
 .. rubric:: *Ex Praefatione Georgii Costardi, A.M. (Oxonii: Sumptibus Academicis, 1758, pp. [i]–[viii])*
 

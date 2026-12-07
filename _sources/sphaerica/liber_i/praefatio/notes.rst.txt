@@ -1,17 +1,17 @@
 :layout: book
 :order: 1
 :canonical_id: Praefatio
-:breadcrumb_title: Praefatio (Notes)
+:breadcrumb_title: Preface (Notes)
 :folio: halley_1758_menelai_sphaericorum:0009
 :folios: halley_1758_menelai_sphaericorum:0009, halley_1758_menelai_sphaericorum:0010, halley_1758_menelai_sphaericorum:0011, halley_1758_menelai_sphaericorum:0012, halley_1758_menelai_sphaericorum:0013, halley_1758_menelai_sphaericorum:0014, halley_1758_menelai_sphaericorum:0015, halley_1758_menelai_sphaericorum:0016
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _praefatio-costardi-notes:
 
-Scholarly Notes: Manuscript Stemma & Philological Witnesses
-===========================================================
+Preface — Notes
+===============
 
-.. rubric:: *Textual Witnesses, Chronological Witnesses & Apparatus*
+.. rubric:: *Manuscript Stemma & Philological Witnesses — Chronological Witnesses & Apparatus*
 
 1. Historical Witness to Menelaus's Life & Observations
 -------------------------------------------------------

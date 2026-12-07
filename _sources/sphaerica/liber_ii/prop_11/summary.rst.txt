@@ -9,10 +9,10 @@
 .. _sphaerica-ii-11-summary:
 .. _liber-ii-prop-11-summary:
 
-Analytical Summary: Polar Interception Symmetry
-===============================================
+Proposition II.11 — Summary
+===========================
 
-.. rubric:: *Deductive Decomposition of Proposition II.11 (Halley 1758, pp. 76–77)*
+.. rubric:: *Symmetry of Polar Interceptions — Deductive Decomposition (Halley 1758, pp. 76–77)*
 
 1. **Core Principle**:
    Great circles passing through the pole of either of two intersecting great circles project congruent intervals from equal arcs symmetrically situated about their common node :math:`\Gamma`.

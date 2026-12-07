@@ -1,30 +1,27 @@
 :layout: book
 :order: 2
 :canonical_id: II.10
-:breadcrumb_title: Proposition II.10 (Latin)
+:breadcrumb_title: Prop. X.
 :folio: halley_1758_menelai_sphaericorum:0091
 :folios: halley_1758_menelai_sphaericorum:0091, halley_1758_menelai_sphaericorum:0092
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-ii-10-la:
 
-Proposition II.10 — Censura Theodosii & Theorema Universale (Latin)
-===================================================================
+Prop. X.
+========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. X & Censura Theodosii (Halley 1758, pp. 75–76)*
 
 .. picture:: 0091.g1.svg
    :alt: Calibrated vector diagram for folio 0091.g1
 
-Censura Methodi Theodosianae (p. 75)
-------------------------------------
-
 **[§2.2 · Halley 1758, p. 75]** His igitur praemonstratis, sequentia subjunximus ad verificanda ea quae habentur in libro :person:`Theodosii <theodosius>` de Sphaera (:cite:`ed. Hunt, 1707 <theodosius-hunt-1707>`), cum eorundem conversis: sed modo magis universali & qui assensum extorqueat, tam ad stabilienda principia, quam ad demonstranda ea quae prius scripta sunt; quorum quidem nonnulla vix satis firma videntur.
 
 ----
 
-Prop. X. (*Halley 1758, pp. 75–76*)
------------------------------------
+Prop. X.
+--------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 75*)
 

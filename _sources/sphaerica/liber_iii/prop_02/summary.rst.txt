@@ -9,10 +9,10 @@
 .. _sphaerica-iii-2-summary:
 .. _sphaerica-iii-2-3-summary:
 
-Analytical Summary: The Spherical Law of Sines
-==============================================
+Proposition III.2 — Summary
+===========================
 
-.. rubric:: *Deductive Decomposition of Proposition III.2 (Halley 1758, pp. 86–87)*
+.. rubric:: *The Spherical Law of Sines — Deductive Decomposition (Halley 1758, pp. 86–87)*
 
 1. **Enunciation & Converse**:
    Two spherical triangles :math:`\triangle AB\Gamma` and :math:`\triangle \Delta EZ` with :math:`\angle A = \angle \Delta` and :math:`\angle \Gamma = \angle Z` (or :math:`\angle \Gamma + \angle Z = \pi`) satisfy :math:`\sin \widehat{AB} : \sin \widehat{B\Gamma} = \sin \widehat{\Delta E} : \sin \widehat{EZ}`, and conversely.

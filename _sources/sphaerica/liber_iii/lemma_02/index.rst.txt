@@ -10,8 +10,8 @@
 .. _liber-iii-lemma-02:
 .. _sphaerica-iii-lemma-2:
 
-Lemma II — The Chord-Sine Projection Lemma
-==========================================
+Lemma II
+========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma II (Halley 1758, pp. 83–84)*
 

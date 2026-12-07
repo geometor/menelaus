@@ -1,7 +1,7 @@
 :layout: book
 :order: 5
 :canonical_id: I.5
-:breadcrumb_title: Proposition I.5 (Latin)
+:breadcrumb_title: Prop. V. Theor.
 :folio: halley_1758_menelai_sphaericorum:0022
 :folios: halley_1758_menelai_sphaericorum:0022, halley_1758_menelai_sphaericorum:0023
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-i-5-la:
 .. _liber-i-prop-05-la:
 
-Prop. V. Theor. (*Halley 1758, pp. 6–7*)
-========================================
+Prop. V. Theor.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. V. Theor. (Halley 1758, pp. 6–7)*
 

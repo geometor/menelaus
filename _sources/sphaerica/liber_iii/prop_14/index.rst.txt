@@ -10,8 +10,8 @@
 .. _liber-iii-prop-14:
 .. _sphaerica-iii-14:
 
-Proposition III.14 — Theorem: General Oblique-Ascension Comparisons
-===================================================================
+Proposition III.14 — Theorem
+============================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XIV. Theor. (Halley 1758, pp. 104–107)*
 

@@ -1,17 +1,17 @@
 :layout: book
 :order: 2
 :canonical_id: I.Def
-:breadcrumb_title: Definitiones I–VI (Notes)
+:breadcrumb_title: Definitions (Notes)
 :folio: halley_1758_menelai_sphaericorum:0017
 :folios: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _definitiones-lib-i-notes:
 
-Scholarly & GEOMETOR Notes: Intrinsic Sphere Representation
-===========================================================
+Definitions — Notes
+===================
 
-.. rubric:: *Exact Vector Representation on the Unit Sphere S^2 in geometor.model*
+.. rubric:: *Intrinsic Sphere Representation — Exact Vector Representation on the Unit Sphere S² in geometor.model*
 
 1. Great Circles as Planes Through the Origin
 ---------------------------------------------

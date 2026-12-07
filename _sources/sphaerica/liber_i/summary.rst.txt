@@ -8,10 +8,10 @@
 
 .. _liber-i-summary:
 
-Analytical Summary: Book I — Intrinsic Spherical Triangles & Curvature
-======================================================================
+Book I — Summary
+================
 
-.. rubric:: *From Polar Angle Transfer to Spherical Excess and AAA Congruence (Halley 1758, pp. [i]–[viii], 1–47)*
+.. rubric:: *Intrinsic Spherical Triangles, Congruence, Curvature & Excess (Halley 1758, pp. [i]–[viii], 1–47)*
 
 Book I of Menelaus's *Sphaerica* reconstructs the foundations of geometry intrinsically on the two-sphere :math:`S^2`, systematically isolating which theorems of :person:`Euclid <euclid>`'s *Elements* Book I survive on a positively curved surface and which break down at the semicircle threshold :math:`\pi`.
 

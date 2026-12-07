@@ -1,7 +1,7 @@
 :layout: book
 :order: 7
 :canonical_id: III.3
-:breadcrumb_title: Proposition III.3 (Latin)
+:breadcrumb_title: Prop. III. Theor.
 :folio: halley_1758_menelai_sphaericorum:0103
 :folios: halley_1758_menelai_sphaericorum:0103, halley_1758_menelai_sphaericorum:0104
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-iii-3-la:
 .. _liber-iii-prop-03-la:
 
-Prop. III. Theor. (*Halley 1758, pp. 87–88*)
-============================================
+Prop. III. Theor.
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. III. Theor. (Halley 1758, pp. 87–88)*
 

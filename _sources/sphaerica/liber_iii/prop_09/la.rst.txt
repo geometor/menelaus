@@ -1,23 +1,20 @@
 :layout: book
 :order: 10
 :canonical_id: III.9
-:breadcrumb_title: Proposition III.9 (Latin)
+:breadcrumb_title: Prop. IX. Theor.
 :folio: halley_1758_menelai_sphaericorum:0111
 :folios: halley_1758_menelai_sphaericorum:0111
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-9-la:
 
-Proposition III.9 — De Concursu Bisectorum (Latin)
-==================================================
+Prop. IX. Theor.
+================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. IX. Theor. (Halley 1758, p. 95)*
 
 .. picture:: 0111.g1.svg
    :alt: Calibrated vector diagram for folio 0111.g1
-
-Prop. IX. Theor. (*Halley 1758, p. 95*)
----------------------------------------
 
 .. admonition:: Enuntiatio & Corollarium (*Halley 1758, p. 95*)
 

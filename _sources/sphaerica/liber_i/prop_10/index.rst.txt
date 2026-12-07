@@ -10,8 +10,8 @@
 .. _liber-i-prop-10:
 .. _sphaerica-i-10:
 
-Proposition I.10 — Theorem: Semicircle Exterior-Angle Criterion
-===============================================================
+Proposition I.10 — Theorem
+==========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. X. Theor. (Halley 1758, pp. 9–10)*
 

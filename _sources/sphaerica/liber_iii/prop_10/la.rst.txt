@@ -1,20 +1,17 @@
 :layout: book
 :order: 11
 :canonical_id: III.10
-:breadcrumb_title: Proposition III.10 (Latin)
+:breadcrumb_title: Prop. X. Theor.
 :folio: halley_1758_menelai_sphaericorum:0111
 :folios: halley_1758_menelai_sphaericorum:0111, halley_1758_menelai_sphaericorum:0112
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-10-la:
 
-Proposition III.10 — De Concursu Perpendicularium (Latin)
-=========================================================
+Prop. X. Theor.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. X. Theor. (Halley 1758, pp. 95–97)*
-
-Prop. X. Theor. (*Halley 1758, pp. 95–97*)
-------------------------------------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 95*)
 

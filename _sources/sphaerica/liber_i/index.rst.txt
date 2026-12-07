@@ -2,7 +2,7 @@
 :order: 1
 :nav_title: Book I
 :breadcrumb_title: Book I
-:title: Book I: Intrinsic Spherical Triangles, Congruence & Excess
+:title: Book I
 :folios: halley_1758_menelai_sphaericorum:0017
 :folio: halley_1758_menelai_sphaericorum:0017
 :excerpt: Intrinsic axiomatic geometry of spherical triangles on S^2, spherical congruence theorems (SAS, SSS, ASA, AAA), and the discovery of positive spherical excess.
@@ -16,10 +16,10 @@
 .. _liber-i:
 .. _liber-i-index:
 
-Book I: Intrinsic Spherical Triangles, Congruence & Excess
-==========================================================
+Book I
+======
 
-.. rubric:: *Menelai Alexandrini Sphaericorum Liber Primus* — Edmond Halley (1758, pp. [i]–[viii], 1–47)
+.. rubric:: *Menelai Alexandrini Sphaericorum Lib. I* — Intrinsic Spherical Triangles, Congruence & Excess (Halley 1758, pp. [i]–[viii], 1–47)
 
 In Book I, :person:`Menelaus of Alexandria <menelaus>` creates the intrinsic axiomatic science of spherical geometry on :math:`S^2`. Moving decisively beyond the three-dimensional solid-geometry and plane-slicing methods of :person:`Theodosius of Bithynia <theodosius>`, Menelaus defines a **spherical triangle** (:term:`triangulum sphaericum <triangulum-sphaericum>`) directly upon the curved surface of the sphere as a space enclosed by three arcs of great circles, each strictly less than a semicircle (:term:`circulus magnus <circulus-magnus>`).
 

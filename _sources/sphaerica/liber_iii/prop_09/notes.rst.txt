@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-9-notes:
 
-Scholarly & GEOMETOR Notes: Spherical Incenter and Ceva's Concurrency
-=====================================================================
+Proposition III.9 — Notes
+=========================
 
-.. rubric:: *From Menelaus III.9 to Ceva's Concurrency Criterion*
+.. rubric:: *Spherical Incenter and Ceva's Concurrency — From Menelaus III.9 to Ceva's Concurrency Criterion*
 
 1. Antecedent of Ceva's Concurrency
 -----------------------------------

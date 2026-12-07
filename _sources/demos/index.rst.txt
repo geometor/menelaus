@@ -91,8 +91,8 @@ In :func:`~geometor.menelaus.planar_transversal.construct_monge_exsimilicenters`
 4. Unit-Sphere Intrinsic Geometry, Spherical Menelaus & Cross-Ratio Pencil
 --------------------------------------------------------------------------
 
-4.1 Spherical Excess (:math:`A+B+C > \pi`) & Polar Triangle AAA Congruence (*Sphaerica* I.11 & I.17)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4.1 Spherical Excess (A + B + C > π) & Polar Triangle AAA Congruence (*Sphaerica* I.11 & I.17)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Via :func:`~geometor.menelaus.spherical.polar_triangle`, spherical triangle :g:`A`, :g:`B`, :g:`C` (:g:`AB </ A B />`, :g:`BC </ B C />`, :g:`CA </ C A />`) and its supplementary polar triangle :g:`A*`, :g:`B*`, :g:`C*` satisfy :math:`\cos a^* = -\cos A`, confirming that three dihedral angles uniquely determine all three arc lengths on :math:`S^2` (*Sphaerica* Prop. I.17).
 

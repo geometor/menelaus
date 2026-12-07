@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :canonical_id: III.scholion
-:breadcrumb_title: Halley's Scholion
+:breadcrumb_title: Scholion
 :folio: halley_1758_menelai_sphaericorum:0098
 :folios: halley_1758_menelai_sphaericorum:0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,13 +10,10 @@
 .. _liber-iii-scholion:
 .. _sphaerica-iii-scholion:
 
-Halley's Historical Scholion — Chords, Sines & *Figura Catha*
-=============================================================
+Scholion
+========
 
-.. rubric:: *Scholion Clarissimi Editoris Edmundi Halleii (Oxford 1758, p. 82)*
-
-Translation of Halley's Scholion (p. 82)
-----------------------------------------
+.. rubric:: *Edmond Halley's Historical Scholion on Chords, Sines & Figura Catha (Oxford 1758, p. 82)*
 
 **[§3.3 · Halley 1758, p. 82]**
 

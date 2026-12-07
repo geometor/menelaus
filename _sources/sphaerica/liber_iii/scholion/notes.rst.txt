@@ -1,17 +1,17 @@
 :layout: book
 :order: 2
 :canonical_id: III.scholion
-:breadcrumb_title: Halley's Scholion (Notes)
+:breadcrumb_title: Scholion (Notes)
 :folio: halley_1758_menelai_sphaericorum:0098
 :folios: halley_1758_menelai_sphaericorum:0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-scholion-notes:
 
-Scholarly & GEOMETOR Notes: Simon Bredon and the Bodleian Manuscripts
-=====================================================================
+Scholion — Notes
+================
 
-.. rubric:: *Historical & Stemmatic Context of Halley's 1758 Scholion*
+.. rubric:: *Simon Bredon and the Bodleian Manuscripts — Historical & Stemmatic Context of Halley's 1758 Scholion*
 
 1. Simon Bredon and Merton College Oxford (c. 1350)
 ---------------------------------------------------

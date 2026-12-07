@@ -10,8 +10,8 @@
 .. _liber-iii-prop-12:
 .. _sphaerica-iii-12:
 
-Proposition III.12 — Theorem: Right-Angled Triangle Side & Base Ratios
-======================================================================
+Proposition III.12
+==================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XII (Halley 1758, pp. 99–101)*
 

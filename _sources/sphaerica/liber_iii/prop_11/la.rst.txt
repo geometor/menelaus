@@ -1,7 +1,7 @@
 :layout: book
 :order: 12
 :canonical_id: III.11
-:breadcrumb_title: Proposition III.11 (Latin)
+:breadcrumb_title: Prop. XI. Theor.
 :folio: halley_1758_menelai_sphaericorum:0113
 :folios: halley_1758_menelai_sphaericorum:0113, halley_1758_menelai_sphaericorum:0114, halley_1758_menelai_sphaericorum:0115
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +10,8 @@
 .. _sphaerica-iii-11-la:
 .. _liber-iii-prop-11-la:
 
-Prop. XI. Theor. (*Halley 1758, pp. 97–99*)
-===========================================
+Prop. XI. Theor.
+================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XI. Theor. (Halley 1758, pp. 97–99)*
 

@@ -1,20 +1,17 @@
 :layout: book
 :order: 5
 :canonical_id: Ptolemy I.13
-:breadcrumb_title: Ptolemy Almagest I.13 (Greek)
+:breadcrumb_title: ιγ΄. Προλαμβανόμενα
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
 :folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:tracks: English: index | Greek: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-ptolemy-i-13-la:
 
-Cl. Ptolemaei Syntaxis Mathematica I.13 (Greek, Heiberg 1898)
-=============================================================
-
-.. rubric:: *Testimonium Graecum: Claudii Ptolemaei Syntaxis Mathematica I.13 (ed. J. L. Heiberg, Leipzig 1898, pp. 68–76)*
-
 ιγ΄. Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις.
------------------------------------------------
+==============================================
+
+.. rubric:: *Κλαυδίου Πτολεμαίου Μαθηματικῆς Συντάξεως α΄.ιγ΄ (ed. J. L. Heiberg, Lipsiae 1898, pp. 68–76)*
 
 Ἀκολούθου δ’ ὄντος ἀποδεῖξαι καὶ τὰς κατὰ μέρος γινομένας πηλικότητας τῶν ἀπολαμβανομένων περιφερειῶν μεταξὺ τοῦ τε ἰσημερινοῦ καὶ τοῦ διὰ μέσων τῶν ζῳδίων κύκλου τῶν γραφομένων μεγίστων κύκλων διὰ τῶν τοῦ ἰσημερινοῦ πόλων προεκθησόμεθα λημμάτια βραχέα καὶ εὔχρηστα, δι’ ὧν τὰς πλείστας σχεδὸν δείξεις τῶν σφαιρικῶς θεωρουμένων, ὡς ἔνι μάλιστα, ἁπλούστερον καὶ μεθοδικώτερον ποιησόμεθα.
 

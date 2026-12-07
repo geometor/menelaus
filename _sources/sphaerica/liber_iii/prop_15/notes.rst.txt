@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-15-notes:
 
-Scholarly & GEOMETOR Notes: Apollonius's Lost Treatise & Arabic III.21–25
-=========================================================================
+Proposition III.15 — Notes
+==========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *Apollonius's Lost Treatise & Arabic III.21–25 — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Reference to Apollonius (*Liber הכללי*) & Theodosius III.11
 ---------------------------------------------------------------

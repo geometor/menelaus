@@ -10,10 +10,10 @@
 .. _sphaerica-iii-lemma-1-summary:
 .. _liber-iii-lemma-01-summary:
 
-Analytical Summary: Planar Menelaus Transversal Theorem
-=======================================================
+Lemma I — Summary
+=================
 
-.. rubric:: *Deductive Decomposition of Book III Lemma I (Halley 1758, p. 83)*
+.. rubric:: *The Planar Menelaus Transversal Theorem — Deductive Decomposition (Halley 1758, p. 83)*
 
 1. **Deductive Function**:
    Lemma I establishes the Planar Menelaus Transversal Theorem for a complete quadrilateral in the Euclidean plane. By drawing a single auxiliary parallel line through :math:`A` (:math:`AH \parallel BE`) for division (*katà diaíresin*), or through :math:`E` (:math:`E\Theta \parallel \Gamma\Delta`) for composition (*katà sýnthesin*), Euclid *Elements* VI.4 similar triangles immediately compound the two segment ratios across an intermediate mean term :math:`Z\Delta`.

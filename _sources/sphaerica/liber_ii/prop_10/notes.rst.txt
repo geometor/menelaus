@@ -8,10 +8,10 @@
 
 .. _sphaerica-ii-10-notes:
 
-Scholarly & GEOMETOR Notes: Theodosius III.5, 6, 9 & the Arabic Transmission
-=============================================================================
+Proposition II.10 — Notes
+=========================
 
-.. rubric:: *Philological & Historical Context of Menelaus II.10*
+.. rubric:: *Theodosius III.5, 6, 9 & the Arabic Transmission — Philological & Historical Context of Menelaus II.10*
 
 1. Halley's Editorial Annotation
 --------------------------------

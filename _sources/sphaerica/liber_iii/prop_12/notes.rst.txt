@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-12-notes:
 
-Scholarly & GEOMETOR Notes: Halley's Scholion on the Lost Treatise
-==================================================================
+Proposition III.12 — Notes
+==========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *Halley's Scholion on the Lost Treatise — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Halley's Critical Scholion (p. 101)
 --------------------------------------
