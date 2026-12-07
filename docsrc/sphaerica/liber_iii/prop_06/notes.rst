@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-6-notes:
 
-Scholarly & GEOMETOR Notes: External Bisector Axis & Trilinear Polarity
-=======================================================================
+Proposition III.6 — Notes
+=========================
 
-.. rubric:: *Planar and Spherical Connections in geometor.menelaus*
+.. rubric:: *External Bisector Axis & Trilinear Polarity — Planar and Spherical Connections in geometor.menelaus*
 
 1. Planar Counterpart: External Angle-Bisector Axis
 ---------------------------------------------------

@@ -1,7 +1,7 @@
 :layout: book
 :order: 6
 :canonical_id: I.8
-:breadcrumb_title: Proposition I.8 (Latin)
+:breadcrumb_title: Prop. VIII. Theor.
 :folio: halley_1758_menelai_sphaericorum:0024
 :folios: halley_1758_menelai_sphaericorum:0024, halley_1758_menelai_sphaericorum:0025
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-i-8-la:
 .. _liber-i-prop-08-la:
 
-Prop. VIII. Theor. (*Halley 1758, pp. 8–9*)
-===========================================
+Prop. VIII. Theor.
+==================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. VIII. Theor. (Halley 1758, pp. 8–9)*
 

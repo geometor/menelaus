@@ -1,15 +1,15 @@
 :layout: book
 :order: 3
 :canonical_id: I.1
-:breadcrumb_title: Proposition I.1 (Latin)
+:breadcrumb_title: Prop. I. Probl.
 :folio: halley_1758_menelai_sphaericorum:0018
 :folios: halley_1758_menelai_sphaericorum:0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-i-1-la:
 
-Prop. I. Probl. (*Halley 1758, p. 2*)
-=====================================
+Prop. I. Probl.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. I (Halley 1758, p. 2)*
 

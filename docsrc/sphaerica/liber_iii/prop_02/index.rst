@@ -12,8 +12,8 @@
 .. _liber-iii-prop-02:
 .. _sphaerica-iii-2:
 
-Proposition III.2 — Theorem: The Spherical Law of Sines
-=======================================================
+Proposition III.2 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. II. Theor. (Halley 1758, pp. 86–87)*
 

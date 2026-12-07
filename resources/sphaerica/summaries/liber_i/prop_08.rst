@@ -8,10 +8,10 @@
 .. _sphaerica-i-8-summary:
 .. _sphaerica-i-8-10-summary:
 
-Analytical Summary: Spherical Hinge Theorem & Direct Converse
-=============================================================
+Proposition I.8 — Summary
+=========================
 
-.. rubric:: *Deductive Decomposition of Proposition I.8 (Halley 1758, pp. 8–9)*
+.. rubric:: *Spherical Hinge Theorem, Greater Base & Direct Converse — Deductive Decomposition (Halley 1758, pp. 8–9)*
 
 1. **Enunciation & Scope**:
    Proposition I.8 is the spherical counterpart of Euclid's Hinge Theorem (*Elements* I.24 and I.25): in two spherical triangles with two pairs of sides equal, the greater included angle subtends the greater third side, and conversely.

@@ -11,8 +11,8 @@
 .. _liber-iii-prop-11:
 .. _sphaerica-iii-11:
 
-Proposition III.11 — Theorem: Base Arc Differences & Ratio Bounds
-=================================================================
+Proposition III.11 — Theorem
+============================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XI. Theor. (Halley 1758, pp. 97–99)*
 

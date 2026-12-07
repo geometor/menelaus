@@ -1,23 +1,20 @@
 :layout: book
 :order: 8
 :canonical_id: III.6
-:breadcrumb_title: Proposition III.6 (Latin)
+:breadcrumb_title: Prop. VI. Theor.
 :folio: halley_1758_menelai_sphaericorum:0107
 :folios: halley_1758_menelai_sphaericorum:0107
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-6-la:
 
-Proposition III.6 — De Bisectione Anguli Sphaerici (Latin)
-==========================================================
+Prop. VI. Theor.
+================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VI. Theor. (Halley 1758, pp. 91–92)*
 
 .. picture:: 0107.g1.svg
    :alt: Calibrated vector diagram for folio 0107.g1
-
-Prop. VI. Theor. (*Halley 1758, p. 91*)
----------------------------------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 91*)
 

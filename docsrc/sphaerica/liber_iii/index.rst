@@ -2,7 +2,7 @@
 :order: 3
 :nav_title: Book III
 :breadcrumb_title: Book III
-:title: Book III: The Transversal Theorem, Sines & Harmonic Pencils
+:title: Book III
 :folios: halley_1758_menelai_sphaericorum:0096
 :folio: halley_1758_menelai_sphaericorum:0096
 :excerpt: The foundational quantitative treatise of spherical trigonometry: the Menelaus Transversal Theorem (Figura Catha), the Spherical Law of Sines, harmonic cross-ratio pencils, and the concurrency of spherical altitudes.
@@ -21,10 +21,10 @@
 .. _liber-iii:
 .. _liber-iii-index:
 
-Book III: The Transversal Theorem, Sines & Harmonic Pencils
-===========================================================
+Book III
+========
 
-.. rubric:: *Menelai Alexandrini Sphaericorum Liber Tertius* — Edmond Halley (1758, pp. 80–112) & Claudius Ptolemy (1898, pp. 68–76)
+.. rubric:: *Menelai Alexandrini Sphaericorum Lib. III* — The Transversal Theorem, Sines & Harmonic Pencils (Halley 1758, pp. 80–112; Heiberg 1898, pp. 68–76)
 
 Book III is the mathematical pinnacle of the *Sphaerica* and the foundational cornerstone of spherical trigonometry in world mathematics. Where Books I and II establish the synthetic geometry of spherical triangles and rising-time inequalities, Book III develops the **exact quantitative chord/sine metric**:
 

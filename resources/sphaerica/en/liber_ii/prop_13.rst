@@ -9,8 +9,8 @@
 .. _liber-ii-prop-13:
 .. _sphaerica-ii-13:
 
-Proposition II.13 — Theorem: Oblique Arcs Touching a Larger Parallel
-====================================================================
+Proposition II.13
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XIII (Halley 1758, pp. 78–79)*
 

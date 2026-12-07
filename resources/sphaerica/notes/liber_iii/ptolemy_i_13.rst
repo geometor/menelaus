@@ -1,17 +1,17 @@
 :layout: book
 :order: 5
 :canonical_id: Ptolemy I.13
-:breadcrumb_title: Ptolemy Almagest I.13 (Notes)
+:breadcrumb_title: Syntaxis I.13 (Notes)
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
 :folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:tracks: English: index | Greek: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-ptolemy-i-13-notes:
 
-Scholarly & GEOMETOR Notes: The Menelaus–Ptolemy Chronology & Witness
-=====================================================================
+Syntaxis I.13 — Notes
+=====================
 
-.. rubric:: *Philological Context of the Almagest I.13 Witness*
+.. rubric:: *The Menelaus–Ptolemy Chronology & Witness — Philological Context of the Almagest I.13 Witness*
 
 1. Historical Witness and Relative Chronology
 ---------------------------------------------

@@ -8,8 +8,8 @@
 :kind: body
 :status: verified
 
-Prop. VIII. Theor. (*Halley 1758, pp. 93–95*)
----------------------------------------------
+PROP. VIII. THEOR.
+------------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 93*)
 

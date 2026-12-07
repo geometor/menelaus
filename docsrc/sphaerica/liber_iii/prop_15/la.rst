@@ -1,7 +1,7 @@
 :layout: book
 :order: 16
 :canonical_id: III.15
-:breadcrumb_title: Proposition III.15 (Latin)
+:breadcrumb_title: Prop. XV. Theor.
 :folio: halley_1758_menelai_sphaericorum:0123
 :folios: halley_1758_menelai_sphaericorum:0123, halley_1758_menelai_sphaericorum:0124, halley_1758_menelai_sphaericorum:0125, halley_1758_menelai_sphaericorum:0126, halley_1758_menelai_sphaericorum:0127, halley_1758_menelai_sphaericorum:0128
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-iii-15-la:
 .. _liber-iii-prop-15-la:
 
-Prop. XV. Theor. (*Halley 1758, pp. 107–112*)
-=============================================
+Prop. XV. Theor.
+================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XV. Theor. (Halley 1758, pp. 107–112)*
 

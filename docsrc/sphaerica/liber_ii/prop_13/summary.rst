@@ -9,10 +9,10 @@
 .. _sphaerica-ii-13-summary:
 .. _liber-ii-prop-13-summary:
 
-Analytical Summary: Oblique Horizons Touching a Larger Parallel & Conclusion of Book II
-=======================================================================================
+Proposition II.13 — Summary
+===========================
 
-.. rubric:: *Deductive Decomposition of Proposition II.13 (Halley 1758, pp. 78–79)*
+.. rubric:: *Oblique Arcs & Horizons Touching a Larger Parallel & Conclusion of Book II (Halley 1758, pp. 78–79)*
 
 1. **Geometric Scope**:
    Proposition II.13 completes Book II by reversing the latitude relation of Proposition II.12: the oblique horizons touch a parallel circle **larger** than the tropic :math:`A\Delta E` (lower terrestrial latitude), without requiring the inclination to lie on the same side.

@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :canonical_id: I.Def
-:breadcrumb_title: Definitiones I–VI
+:breadcrumb_title: Definitions
 :folio: halley_1758_menelai_sphaericorum:0017
 :folios: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +10,8 @@
 .. _liber-i-definitiones:
 .. _definitiones-lib-i:
 
-Book I — Definitions (*Definitiones I–VI*)
-===========================================
+Definitions
+===========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I — Definitiones (Halley 1758, p. 1)*
 

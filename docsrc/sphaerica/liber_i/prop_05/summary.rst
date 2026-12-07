@@ -9,10 +9,10 @@
 .. _sphaerica-i-5-summary:
 .. _liber-i-prop-05-summary:
 
-Analytical Summary: Spherical Triangle Inequality
-=================================================
+Proposition I.5 — Summary
+=========================
 
-.. rubric:: *Deductive Decomposition of Proposition I.5 (Halley 1758, pp. 6–7)*
+.. rubric:: *Spherical Triangle Inequality — Deductive Decomposition (Halley 1758, pp. 6–7)*
 
 1. **Enunciation & Scope**:
    Proposition I.5 proves the spherical triangle inequality: for any spherical triangle :math:`\triangle AB\Gamma`, any two great-circle sides taken together exceed the remaining side (:math:`\widehat{BA} + \widehat{A\Gamma} > \widehat{B\Gamma}`).

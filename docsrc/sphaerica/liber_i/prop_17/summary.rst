@@ -8,10 +8,10 @@
 
 .. _sphaerica-i-17-summary:
 
-Analytical Summary: AAA Congruence & Scale Invariance Failure
-=============================================================
+Proposition I.17 — Summary
+==========================
 
-.. rubric:: *Deductive Architecture of Proposition I.17*
+.. rubric:: *AAA Spherical Congruence & Scale Invariance Failure (Halley 1758, pp. 18–19)*
 
 1. **Failure of Planar Similarity** (Contrast :ref:`Euclid Elements VI.4 <euclid:vi.4>`):
    In Euclidean planar geometry, two equiangular triangles are similar (:math:`\triangle ABC \sim \triangle DEF`), but not necessarily congruent: their sides are merely proportional, allowing arbitrary scale magnification or dilation by a continuous parameter :math:`k \in \mathbb{R}_{> 0}`. On the sphere :math:`S^2`, scale invariance fails completely: two equiangular triangles must be strictly congruent!

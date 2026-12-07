@@ -1,7 +1,7 @@
 :layout: book
 :order: 5
 :canonical_id: II.13
-:breadcrumb_title: Proposition II.13 (Latin)
+:breadcrumb_title: Prop. XIII.
 :folio: halley_1758_menelai_sphaericorum:0094
 :folios: halley_1758_menelai_sphaericorum:0094, halley_1758_menelai_sphaericorum:0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-ii-13-la:
 .. _liber-ii-prop-13-la:
 
-Prop. XIII. (*Halley 1758, pp. 78–79*)
-======================================
+Prop. XIII.
+===========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XIII (Halley 1758, pp. 78–79)*
 

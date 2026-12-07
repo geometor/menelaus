@@ -9,8 +9,8 @@
 .. _liber-i-prop-11:
 .. _sphaerica-i-11:
 
-Proposition I.11 — Theorem: Spherical Angle-Sum Excess
-======================================================
+Proposition I.11 — Theorem
+==========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. XI (Halley 1758, p. 11)*
 

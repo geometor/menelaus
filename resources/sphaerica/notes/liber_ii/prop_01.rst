@@ -7,10 +7,10 @@
 
 .. _sphaerica-ii-1-notes:
 
-Scholarly & GEOMETOR Notes: Book II Numbering & Stemmatics
-==========================================================
+Proposition II.1 — Notes
+========================
 
-.. rubric:: *Philological Notes on Book II Propositions*
+.. rubric:: *Book II Numbering & Stemmatics — Philological Notes on Book II Propositions*
 
 1. Medieval Proposition Numbering
 ---------------------------------

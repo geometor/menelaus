@@ -8,10 +8,10 @@
 .. _sphaerica-ii-12-notes:
 .. _sphaerica-ii-11-12-notes:
 
-Scholarly & GEOMETOR Notes: Superseding Theodosius III.7–8
-==========================================================
+Proposition II.12 — Notes
+=========================
 
-.. rubric:: *Witness Collation across Halley (1758), Theodosius & Ptolemy*
+.. rubric:: *Superseding Theodosius III.7–8 — Witness Collation across Halley (1758), Theodosius & Ptolemy*
 
 1. Unifying Theodosius *Sphaerica* III.7 and III.8
 ---------------------------------------------------

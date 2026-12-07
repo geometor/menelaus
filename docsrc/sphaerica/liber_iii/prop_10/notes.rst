@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-10-notes:
 
-Scholarly & GEOMETOR Notes: Orthocenter Concurrency & Projective Duality
-========================================================================
+Proposition III.10 — Notes
+==========================
 
-.. rubric:: *Exact Vector Proofs, Collinearities & Trilinear Polarity*
+.. rubric:: *Spherical Orthocenter Concurrency & Projective Duality — Exact Vector Proofs, Collinearities & Trilinear Polarity*
 
 1. Exact Symbolic Proof of Spherical Orthocenter Concurrency
 -------------------------------------------------------------

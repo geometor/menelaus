@@ -9,10 +9,10 @@
 .. _sphaerica-iii-3-notes:
 .. _liber-iii-prop-03-notes:
 
-Scholarly & GEOMETOR Notes: The Rule of Tangents in Spherical Astronomy
-=======================================================================
+Proposition III.3 — Notes
+=========================
 
-.. rubric:: *Astronomical Applications & Polar-Complement Formulation*
+.. rubric:: *The Rule of Tangents in Spherical Astronomy — Astronomical Applications & Polar-Complement Formulation*
 
 1. Polar-Complement Formulation of Tangent
 ------------------------------------------

@@ -1,7 +1,7 @@
 :layout: book
 :order: 15
 :canonical_id: III.14
-:breadcrumb_title: Proposition III.14 (Latin)
+:breadcrumb_title: Prop. XIV. Theor.
 :folio: halley_1758_menelai_sphaericorum:0120
 :folios: halley_1758_menelai_sphaericorum:0120, halley_1758_menelai_sphaericorum:0121, halley_1758_menelai_sphaericorum:0122, halley_1758_menelai_sphaericorum:0123
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-iii-14-la:
 .. _liber-iii-prop-14-la:
 
-Prop. XIV. Theor. (*Halley 1758, pp. 104–107*)
-==============================================
+Prop. XIV. Theor.
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XIV. Theor. (Halley 1758, pp. 104–107)*
 

@@ -7,10 +7,10 @@
 
 .. _sphaerica-i-11-notes:
 
-Scholarly & GEOMETOR Notes: Exact Rational Excess
-=================================================
+Proposition I.11 — Notes
+========================
 
-.. rubric:: *Exact Algebraic Proof via Euler–Eriksson Formula in geometor.model*
+.. rubric:: *Exact Rational Spherical Excess — Algebraic Proof via Euler–Eriksson Formula in geometor.model*
 
 1. Exact Rational Spherical Excess
 ----------------------------------

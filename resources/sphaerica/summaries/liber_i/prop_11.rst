@@ -7,10 +7,10 @@
 
 .. _sphaerica-i-11-summary:
 
-Analytical Summary: Spherical Angle-Sum Excess
-==============================================
+Proposition I.11 — Summary
+==========================
 
-.. rubric:: *Deductive Significance of Proposition I.11*
+.. rubric:: *Spherical Angle-Sum Excess — Deductive Significance (Halley 1758, p. 11)*
 
 1. **Overturning** :ref:`Euclid Elements I.32 <euclid:i.32>`:
    In Euclidean plane geometry, the sum of the three angles of any triangle equals exactly two right angles (:math:`A + B + C = \pi`). Menelaus proves the foundational theorem of elliptic/spherical non-Euclidean geometry: on a sphere, the interior angle sum strictly exceeds two right angles (:math:`A + B + C > \pi`).

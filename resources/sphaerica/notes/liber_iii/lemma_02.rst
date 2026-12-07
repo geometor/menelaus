@@ -8,10 +8,10 @@
 .. _sphaerica-iii-lemma-2-notes:
 .. _liber-iii-lemma-02-notes:
 
-Scholarly & GEOMETOR Notes: Chord-Sine Equivalence & Ptolemy's Almagest I.13
-============================================================================
+Lemma II — Notes
+================
 
-.. rubric:: *Witness Collation across Halley (1758), Ptolemy (1898) & Björnbo (1902)*
+.. rubric:: *Chord-Sine Equivalence & Ptolemy's Almagest I.13 — Witness Collation across Halley (1758), Ptolemy (1898) & Björnbo (1902)*
 
 1. Internal & External Ray Division
 -----------------------------------

@@ -1,20 +1,17 @@
 :layout: book
 :order: 9
 :canonical_id: III.8
-:breadcrumb_title: Proposition III.8 (Latin)
+:breadcrumb_title: Prop. VIII. Theor.
 :folio: halley_1758_menelai_sphaericorum:0109
 :folios: halley_1758_menelai_sphaericorum:0109, halley_1758_menelai_sphaericorum:0110
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-8-la:
 
-Proposition III.8 — De Sectione Harmonica Sphaerica (Latin)
-===========================================================
+Prop. VIII. Theor.
+==================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VIII. Theor. (Halley 1758, pp. 93–95)*
-
-Prop. VIII. Theor. (*Halley 1758, pp. 93–95*)
----------------------------------------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 93*)
 

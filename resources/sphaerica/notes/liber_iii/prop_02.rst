@@ -8,10 +8,10 @@
 .. _sphaerica-iii-2-notes:
 .. _sphaerica-iii-2-3-notes:
 
-Scholarly & GEOMETOR Notes: Abū Naṣr Manṣūr & Halley's Corollaries
-==================================================================
+Proposition III.2 — Notes
+=========================
 
-.. rubric:: *Historical Emergence of the Sine Rule from Menelaus III.2*
+.. rubric:: *Abū Naṣr Manṣūr & Halley's Corollaries — Historical Emergence of the Spherical Law of Sines from Menelaus III.2*
 
 1. Right-Angled Reductions (Halley p. 86, Prop. I Coroll. 2)
 ------------------------------------------------------------

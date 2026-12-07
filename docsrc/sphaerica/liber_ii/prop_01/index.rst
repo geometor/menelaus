@@ -10,10 +10,10 @@
 .. _liber-ii-prop-1:
 .. _sphaerica-ii-1:
 
-Proposition II.1 — Problem: Oblique Spherical Angle Construction
-================================================================
+Proposition II.1 — Problem
+==========================
 
-.. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. I (Halley 1758, p. 48)*
+.. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. I (Halley 1758, pp. 48–49)*
 
 .. picture:: 0064.g1.svg
    :alt: Calibrated vector diagram for folio 0064.g1

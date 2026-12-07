@@ -11,9 +11,6 @@
 .. picture:: 0111.g1.svg
    :alt: Calibrated vector diagram for folio 0111.g1
 
-Prop. IX. Theor. (*Halley 1758, p. 95*)
----------------------------------------
-
 .. admonition:: Enuntiatio & Corollarium (*Halley 1758, p. 95*)
 
    *Si duo quilibet anguli trianguli Sphaerici ductis arcubus dividantur bifariam, & è puncto concursus duorum arcuum ducatur arcus tertius ad angulum reliquum: dividet ille arcus angulum reliquum bifariam.*
@@ -25,8 +22,8 @@ Producatur arcus ``ΒΔ`` ad ``Ε``: & quoniam anguli qui sunt ad ``Α`` & ``Γ`
 
 .. unit-break:: sphaerica/liber_iii/prop_10
 
-Prop. X. Theor. (*Halley 1758, pp. 95–97*)
-------------------------------------------
+PROP. X. THEOR.
+---------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 95*)
 

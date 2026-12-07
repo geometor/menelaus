@@ -11,8 +11,8 @@
 .. _liber-iii-lemma-01:
 .. _sphaerica-iii-lemma-1:
 
-Lemma I — The Planar Menelaus Transversal Theorem
-=================================================
+Lemma I
+=======
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*
 

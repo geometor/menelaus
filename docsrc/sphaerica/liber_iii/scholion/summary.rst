@@ -1,17 +1,17 @@
 :layout: book
 :order: 2
 :canonical_id: III.scholion
-:breadcrumb_title: Halley's Scholion (Summary)
+:breadcrumb_title: Scholion (Summary)
 :folio: halley_1758_menelai_sphaericorum:0098
 :folios: halley_1758_menelai_sphaericorum:0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-scholion-summary:
 
-Analytical Summary: The Philological Arc from Chord to Sine & Figura Catha
-===========================================================================
+Scholion — Summary
+==================
 
-.. rubric:: *Deductive & Terminological Evolution of Proposition III.1*
+.. rubric:: *Halley's Historical Scholion — The Philological Arc from Chord to Sine & Figura Catha (Oxford 1758, p. 82)*
 
 1. Chords of Double Arcs vs. Sines
 ----------------------------------

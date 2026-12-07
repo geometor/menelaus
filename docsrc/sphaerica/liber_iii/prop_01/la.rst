@@ -1,23 +1,20 @@
 :layout: book
 :order: 1
 :canonical_id: III.1
-:breadcrumb_title: Proposition III.1 (Latin)
+:breadcrumb_title: Prop. I. Theor.
 :folio: halley_1758_menelai_sphaericorum:0096
 :folios: halley_1758_menelai_sphaericorum:0096, halley_1758_menelai_sphaericorum:0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-iii-1-la:
 
-Proposition III.1 — Prop. I. Theor. (Latin, Halley 1758)
-========================================================
+Prop. I. Theor.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. I. Theor. (Halley 1758, pp. 80–82)*
 
 .. picture:: 0096.g1.svg
    :alt: Calibrated vector diagram for folio 0096.g1
-
-Prop. I. Theor. (*Halley 1758, pp. 80–82*)
-------------------------------------------
 
 .. admonition:: Enuntiatio (*Halley 1758, p. 80*)
 

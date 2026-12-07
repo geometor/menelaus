@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-13-notes:
 
-Scholarly & GEOMETOR Notes: Acute/Obtuse Horizon Cases & Halley's Scholion
-==========================================================================
+Proposition III.13 — Notes
+==========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *Acute/Obtuse Horizon Cases & Halley's Scholion — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Textual Structure (Halley pp. 101–104)
 -----------------------------------------

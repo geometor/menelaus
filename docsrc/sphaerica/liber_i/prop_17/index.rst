@@ -10,8 +10,8 @@
 .. _liber-i-prop-17:
 .. _sphaerica-i-17:
 
-Proposition I.17 — Theorem: AAA Spherical Congruence
-====================================================
+Proposition I.17 — Theorem
+==========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. XVII (Halley 1758, pp. 18–19)*
 

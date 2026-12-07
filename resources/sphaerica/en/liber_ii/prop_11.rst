@@ -10,8 +10,8 @@
 .. _liber-ii-prop-11:
 .. _sphaerica-ii-11:
 
-Proposition II.11 — Theorem: Symmetry of Polar Interceptions
-============================================================
+Proposition II.11
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XI (Halley 1758, pp. 76–77)*
 

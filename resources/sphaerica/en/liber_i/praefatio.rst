@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :canonical_id: Praefatio
-:breadcrumb_title: Praefatio
+:breadcrumb_title: Preface
 :folio: halley_1758_menelai_sphaericorum:0009
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: George Costard's 1758 Oxford preface recounting Edmond Halley's collation of Bodleian Hebrew and Arabic manuscripts to restore Menelaus's Sphaerica.
@@ -9,8 +9,8 @@
 .. _liber-i-praefatio:
 .. _praefatio-costardi:
 
-Preface to the Kind Reader (*Praefatio Costardi*)
-=================================================
+To the Kind Reader
+==================
 
 .. rubric:: *George Costard's Preface to Edmond Halley's Edition of Menelaus's Sphaerica (Oxford, 1758, pp. [i]–[viii])*
 

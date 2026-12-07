@@ -9,8 +9,8 @@
 
 .. _sphaerica-summary:
 
-Analytical Summary: Menelaus's *Sphaerica*
-==========================================
+Spherics — Summary
+==================
 
 .. rubric:: *Architectural Overview of Books I–III & the Founding of Intrinsic Spherical Geometry*
 

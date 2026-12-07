@@ -2,7 +2,7 @@
 :order: 2
 :nav_title: Book II
 :breadcrumb_title: Book II
-:title: Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities
+:title: Book II
 :folios: halley_1758_menelai_sphaericorum:0064
 :folio: halley_1758_menelai_sphaericorum:0064
 :excerpt: Cevian transversals across spherical triangles, monotonic arc-difference inequalities, and the universal critique and supersession of Theodosius's Sphaerica Book III.
@@ -16,10 +16,10 @@
 .. _liber-ii:
 .. _liber-ii-index:
 
-Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities
-=================================================================
+Book II
+=======
 
-.. rubric:: *Menelai Alexandrini Sphaericorum Liber Secundus* — Edmond Halley (1758, pp. 48–79)
+.. rubric:: *Menelai Alexandrini Sphaericorum Lib. II* — Spherical Arcs, Great Circles & Rising-Time Inequalities (Halley 1758, pp. 48–79)
 
 .. epigraph::
 

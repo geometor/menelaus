@@ -8,10 +8,10 @@
 .. _sphaerica-iii-11-notes:
 .. _sphaerica-iii-11-25-notes:
 
-Scholarly & GEOMETOR Notes: The Book of Cyclical Lemmas & Numbering Concordance
-===============================================================================
+Proposition III.11 — Notes
+==========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *The Book of Cyclical Lemmas & Numbering Concordance — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Reference to the *Liber Lemmatum Cyclicorum*
 -----------------------------------------------

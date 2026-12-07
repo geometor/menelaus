@@ -7,10 +7,10 @@
 
 .. _sphaerica-i-1-notes:
 
-Scholarly & GEOMETOR Notes: Angle Transfer on S^2
-=================================================
+Proposition I.1 — Notes
+=======================
 
-.. rubric:: *Constructive Mechanics in geometor.model & Relation to Euclid I.23*
+.. rubric:: *Angle Transfer on S² — Constructive Mechanics in geometor.model & Relation to Euclid I.23*
 
 1. Elimination of Extrinsic Superposition
 -----------------------------------------

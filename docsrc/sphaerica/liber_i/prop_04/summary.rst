@@ -9,10 +9,10 @@
 .. _sphaerica-i-4-summary:
 .. _sphaerica-i-4-5-summary:
 
-Analytical Summary: SAS Spherical Congruence Without Superposition
-====================================================================
+Proposition I.4 — Summary
+=========================
 
-.. rubric:: *Deductive Decomposition of Proposition I.4 (Halley 1758, pp. 5–6)*
+.. rubric:: *SAS Spherical Congruence Without Superposition — Deductive Decomposition (Halley 1758, pp. 5–6)*
 
 1. **Enunciation & Scope**:
    Proposition I.4 establishes both the direct **Side-Angle-Side (SAS)** congruence theorem for spherical triangles and its immediate **Side-Side-Side (SSS)** angle converse.

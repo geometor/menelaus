@@ -9,16 +9,13 @@
 .. _liber-iii-prop-06:
 .. _sphaerica-iii-6:
 
-Proposition III.6 — Spherical Internal & External Angle Bisectors
-=================================================================
+Proposition III.6 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VI. Theor. (Halley 1758, pp. 91–92)*
 
 .. picture:: 0107.g1.svg
    :alt: Calibrated vector diagram for folio 0107.g1
-
-Proposition III.6 — Theorem: Spherical Angle Bisectors (p. 91)
---------------------------------------------------------------
 
 .. admonition:: Enunciation (*Halley 1758, p. 91*)
 

@@ -9,10 +9,10 @@
 .. _sphaerica-ii-11-notes:
 .. _liber-ii-prop-11-notes:
 
-Scholarly & GEOMETOR Notes: Equinoctial Symmetry & Theodosius III.13
-====================================================================
+Proposition II.11 — Notes
+=========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Theodosius (Sphaerica III.13)*
+.. rubric:: *Equinoctial Symmetry & Theodosius III.13 — Witness Collation across Halley (1758) & Theodosius*
 
 1. Superseding Theodosius *Sphaerica* III.13
 --------------------------------------------

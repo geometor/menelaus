@@ -69,7 +69,7 @@
     },
     {
       "path": "liber_i",
-      "title": "Book I: Intrinsic Spherical Triangles, Congruence & Excess",
+      "title": "Book I",
       "anchors": [
         "unit-1",
         "unit-1-en",
@@ -84,13 +84,13 @@
         "order": "1",
         "canonical_id": "Book I",
         "breadcrumb_title": "Book I",
-        "title": "Book I: Intrinsic Spherical Triangles, Congruence & Excess",
+        "title": "Book I",
         "nav_title": "Book I",
         "folio": "halley_1758_menelai_sphaericorum:0017",
         "folios": "halley_1758_menelai_sphaericorum:0017",
         "excerpt": "Intrinsic axiomatic geometry of spherical triangles on S^2, spherical congruence theorems (SAS, SSS, ASA, AAA), and the discovery of positive spherical excess."
       },
-      "rubric": "*Menelai Alexandrini Sphaericorum Liber Primus* — Edmond Halley (1758, pp. [i]–[viii], 1–47)",
+      "rubric": "*Menelai Alexandrini Sphaericorum Lib. I* — Intrinsic Spherical Triangles, Congruence & Excess (Halley 1758, pp. [i]–[viii], 1–47)",
       "intro": [
         "In Book I, :person:`Menelaus of Alexandria <menelaus>` creates the intrinsic axiomatic science of spherical geometry on :math:`S^2`. Moving decisively beyond the three-dimensional solid-geometry and plane-slicing methods of :person:`Theodosius of Bithynia <theodosius>`, Menelaus defines a **spherical triangle** (:term:`triangulum sphaericum <triangulum-sphaericum>`) directly upon the curved surface of the sphere as a space enclosed by three arcs of great circles, each strictly less than a semicircle (:term:`circulus magnus <circulus-magnus>`).",
         "Through a rigorous sequence of direct polar-circle constructions—eliminating bodily superposition and avoiding *reductio ad absurdum* wherever possible—Book I establishes spherical angle transfer, SAS congruence, the spherical triangle inequality, the direct converse Hinge Theorem, the semicircle exterior-angle trichotomy, the historic demonstration of positive spherical angle-sum excess (:math:`A + B + C > \\pi`), and AAA spherical congruence."
@@ -103,7 +103,7 @@
     },
     {
       "path": "liber_ii",
-      "title": "Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities",
+      "title": "Book II",
       "anchors": [
         "unit-2",
         "unit-2-en",
@@ -118,13 +118,13 @@
         "order": "2",
         "canonical_id": "Book II",
         "breadcrumb_title": "Book II",
-        "title": "Book II: Spherical Arcs, Great Circles & Rising-Time Inequalities",
+        "title": "Book II",
         "nav_title": "Book II",
         "folio": "halley_1758_menelai_sphaericorum:0064",
         "folios": "halley_1758_menelai_sphaericorum:0064",
         "excerpt": "Cevian transversals across spherical triangles, monotonic arc-difference inequalities, and the universal critique and supersession of Theodosius's Sphaerica Book III."
       },
-      "rubric": "*Menelai Alexandrini Sphaericorum Liber Secundus* — Edmond Halley (1758, pp. 48–79)",
+      "rubric": "*Menelai Alexandrini Sphaericorum Lib. II* — Spherical Arcs, Great Circles & Rising-Time Inequalities (Halley 1758, pp. 48–79)",
       "epigraph": {
         "quotes": [
           "*\"Having therefore premised these demonstrations, we have subjoined what follows in order to verify the propositions contained in the book of Theodosius On the Sphere, together with their converses—yet in a manner more universal and such as compels assent, both for establishing the first principles and for demonstrating the things written previously, some of which indeed scarcely appear sufficiently firm.\"*"
@@ -142,7 +142,7 @@
     },
     {
       "path": "liber_iii",
-      "title": "Book III: The Transversal Theorem, Sines & Harmonic Pencils",
+      "title": "Book III",
       "anchors": [
         "unit-3",
         "unit-3-en",
@@ -162,13 +162,13 @@
         "order": "3",
         "canonical_id": "Book III",
         "breadcrumb_title": "Book III",
-        "title": "Book III: The Transversal Theorem, Sines & Harmonic Pencils",
+        "title": "Book III",
         "nav_title": "Book III",
         "folio": "halley_1758_menelai_sphaericorum:0096",
         "folios": "halley_1758_menelai_sphaericorum:0096",
         "excerpt": "The foundational quantitative treatise of spherical trigonometry: the Menelaus Transversal Theorem (Figura Catha), the Spherical Law of Sines, harmonic cross-ratio pencils, and the concurrency of spherical altitudes."
       },
-      "rubric": "*Menelai Alexandrini Sphaericorum Liber Tertius* — Edmond Halley (1758, pp. 80–112) & Claudius Ptolemy (1898, pp. 68–76)",
+      "rubric": "*Menelai Alexandrini Sphaericorum Lib. III* — The Transversal Theorem, Sines & Harmonic Pencils (Halley 1758, pp. 80–112; Heiberg 1898, pp. 68–76)",
       "intro": [
         "Book III is the mathematical pinnacle of the *Sphaerica* and the foundational cornerstone of spherical trigonometry in world mathematics. Where Books I and II establish the synthetic geometry of spherical triangles and rising-time inequalities, Book III develops the **exact quantitative chord/sine metric**:",
         "1. **The Menelaus Transversal Theorem (*Theorema Menelai* / *Figura Catha*, Prop. III.1, Halley pp. 80–82)**: Transfers the six-segment complete quadrilateral ratio across great circles via central gnomonic projection from the sphere center to planar chord triangles.\n2. **Foundations of Trigonometry (Lemmata I–II, Ptolemy *Almagest* I.13 & Props. III.2–III.3)**: Establishes the Planar Menelaus Theorem, the Chord-Sine projection lemma, the **Spherical Law of Sines**, and the right-spherical-triangle canon.\n3. **Harmonic Pencils & Concurrencies (Props. III.6, III.8–III.10)**: Proves the internal and external angle-bisector theorem in sines, spherical harmonic division and 4-ray cross-ratio pencil invariance, the concurrence of angle bisectors (incenter), and the crowning three-transversal proof of the **concurrency of spherical altitudes** (orthocenter) fifteen centuries before Ceva and Poncelet.\n4. **Astronomical Rising Times (Props. III.11–III.15)**: Concludes with exact arc-difference ratio bounds and small-circle extremum inequalities (numbered III.11–III.25 in Abū Naṣr Manṣūr's Arabic redaction) governing ancient and medieval spherical astronomy."
@@ -187,8 +187,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 1,
       "canonical_id": "Praefatio",
-      "la_breadcrumb_title": "Praefatio (Latin)",
-      "la_title": "Benevolo Lectori (*Praefatio Costardi*, Halley 1758)",
+      "la_breadcrumb_title": "Benevolo Lectori",
+      "la_title": "Benevolo Lectori",
       "la_rubric": "*Ex Praefatione Georgii Costardi, A.M. (Oxonii: Sumptibus Academicis, 1758, pp. [i]–[viii])*",
       "la_anchors": [
         "praefatio-costardi-la"
@@ -215,8 +215,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 2,
       "canonical_id": "I.Def",
-      "la_breadcrumb_title": "Definitiones I–VI (Latin)",
-      "la_title": "Lib. I — Definitiones (*Halley 1758, p. 1*)",
+      "la_breadcrumb_title": "Definitiones",
+      "la_title": "Definitiones",
       "la_rubric": "*Textus Diplomaticus ex Editione Halleii (Oxonii, 1758, p. 1)*",
       "la_anchors": [
         "definitiones-lib-i-la"
@@ -236,8 +236,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 3,
       "canonical_id": "I.1",
-      "la_breadcrumb_title": "Proposition I.1 (Latin)",
-      "la_title": "Prop. I. Probl. (*Halley 1758, p. 2*)",
+      "la_breadcrumb_title": "Prop. I. Probl.",
+      "la_title": "Prop. I. Probl.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. I (Halley 1758, p. 2)*",
       "la_anchors": [
         "sphaerica-i-1-la"
@@ -257,8 +257,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 4,
       "canonical_id": "I.4",
-      "la_breadcrumb_title": "Proposition I.4 (Latin)",
-      "la_title": "Prop. IV. Theor. (*Halley 1758, pp. 5–6*)",
+      "la_breadcrumb_title": "Prop. IV. Theor.",
+      "la_title": "Prop. IV. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. IV. Theor. (Halley 1758, pp. 5–6)*",
       "la_anchors": [
         "sphaerica-i-4-la",
@@ -281,8 +281,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 5,
       "canonical_id": "I.5",
-      "la_breadcrumb_title": "Proposition I.5 (Latin)",
-      "la_title": "Prop. V. Theor. (*Halley 1758, pp. 6–7*)",
+      "la_breadcrumb_title": "Prop. V. Theor.",
+      "la_title": "Prop. V. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. V. Theor. (Halley 1758, pp. 6–7)*",
       "la_anchors": [
         "sphaerica-i-5-la",
@@ -304,8 +304,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 6,
       "canonical_id": "I.8",
-      "la_breadcrumb_title": "Proposition I.8 (Latin)",
-      "la_title": "Prop. VIII. Theor. (*Halley 1758, pp. 8–9*)",
+      "la_breadcrumb_title": "Prop. VIII. Theor.",
+      "la_title": "Prop. VIII. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. VIII. Theor. (Halley 1758, pp. 8–9)*",
       "la_anchors": [
         "sphaerica-i-8-la",
@@ -328,8 +328,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 7,
       "canonical_id": "I.9",
-      "la_breadcrumb_title": "Proposition I.9 (Latin)",
-      "la_title": "Prop. IX. Theor. (*Halley 1758, p. 9*)",
+      "la_breadcrumb_title": "Prop. IX. Theor.",
+      "la_title": "Prop. IX. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. IX. Theor. (Halley 1758, p. 9)*",
       "la_anchors": [
         "sphaerica-i-9-la",
@@ -350,8 +350,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 8,
       "canonical_id": "I.10",
-      "la_breadcrumb_title": "Proposition I.10 (Latin)",
-      "la_title": "Prop. X. Theor. (*Halley 1758, pp. 9–10*)",
+      "la_breadcrumb_title": "Prop. X. Theor.",
+      "la_title": "Prop. X. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. X. Theor. (Halley 1758, pp. 9–10)*",
       "la_anchors": [
         "sphaerica-i-10-la",
@@ -373,8 +373,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 9,
       "canonical_id": "I.11",
-      "la_breadcrumb_title": "Proposition I.11 (Latin)",
-      "la_title": "Prop. XI. Theor. — De Excessu Trium Angulorum (*Halley 1758, p. 11*)",
+      "la_breadcrumb_title": "Prop. XI. Theor.",
+      "la_title": "Prop. XI. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. XI (Halley 1758, p. 11)*",
       "la_anchors": [
         "sphaerica-i-11-la"
@@ -394,8 +394,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 10,
       "canonical_id": "I.17",
-      "la_breadcrumb_title": "Proposition I.17 (Latin)",
-      "la_title": "Prop. XVII. Theor. — De Aequalitate Triangulorum Aequiangulorum (*Halley 1758, pp. 18–19*)",
+      "la_breadcrumb_title": "Prop. XVII. Theor.",
+      "la_title": "Prop. XVII. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. I Prop. XVII (Halley 1758, pp. 18–19)*",
       "la_anchors": [
         "sphaerica-i-17-la"
@@ -416,8 +416,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 1,
       "canonical_id": "II.1",
-      "la_breadcrumb_title": "Proposition II.1 (Latin)",
-      "la_title": "Prop. I. Probl. (*Halley 1758, pp. 48–49*)",
+      "la_breadcrumb_title": "Prop. I. Probl.",
+      "la_title": "Prop. I. Probl.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. I (Halley 1758, pp. 48–49)*",
       "la_anchors": [
         "sphaerica-ii-1-la"
@@ -438,8 +438,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 2,
       "canonical_id": "II.10",
-      "la_breadcrumb_title": "Proposition II.10 (Latin)",
-      "la_title": "Proposition II.10 — Censura Theodosii & Theorema Universale (Latin)",
+      "la_breadcrumb_title": "Prop. X.",
+      "la_title": "Prop. X.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. X & Censura Theodosii (Halley 1758, pp. 75–76)*",
       "la_anchors": [
         "sphaerica-ii-10-la"
@@ -460,8 +460,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 3,
       "canonical_id": "II.11",
-      "la_breadcrumb_title": "Proposition II.11 (Latin)",
-      "la_title": "Prop. XI. (*Halley 1758, pp. 76–77*)",
+      "la_breadcrumb_title": "Prop. XI.",
+      "la_title": "Prop. XI.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XI (Halley 1758, pp. 76–77)*",
       "la_anchors": [
         "sphaerica-ii-11-la",
@@ -484,8 +484,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 4,
       "canonical_id": "II.12",
-      "la_breadcrumb_title": "Proposition II.12 (Latin)",
-      "la_title": "Prop. XII. (*Halley 1758, pp. 77–78*)",
+      "la_breadcrumb_title": "Prop. XII.",
+      "la_title": "Prop. XII.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XII (Halley 1758, pp. 77–78)*",
       "la_anchors": [
         "sphaerica-ii-12-la",
@@ -509,8 +509,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 5,
       "canonical_id": "II.13",
-      "la_breadcrumb_title": "Proposition II.13 (Latin)",
-      "la_title": "Prop. XIII. (*Halley 1758, pp. 78–79*)",
+      "la_breadcrumb_title": "Prop. XIII.",
+      "la_title": "Prop. XIII.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. II Prop. XIII (Halley 1758, pp. 78–79)*",
       "la_anchors": [
         "sphaerica-ii-13-la",
@@ -532,8 +532,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 1,
       "canonical_id": "III.1",
-      "la_breadcrumb_title": "Proposition III.1 (Latin)",
-      "la_title": "Proposition III.1 — Prop. I. Theor. (Latin, Halley 1758)",
+      "la_breadcrumb_title": "Prop. I. Theor.",
+      "la_title": "Prop. I. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. I. Theor. (Halley 1758, pp. 80–82)*",
       "la_anchors": [
         "sphaerica-iii-1-la"
@@ -554,9 +554,9 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 2,
       "canonical_id": "III.scholion",
-      "la_breadcrumb_title": "Halley's Scholion (Latin)",
-      "la_title": "Scholion Edm. Halleii — De Vocibus Sinus, Nekhohoth & Figura Catha (Latin)",
-      "la_rubric": "*Scholion Clarissimi Editoris Edmundi Halleii (Oxford 1758, p. 82)*",
+      "la_breadcrumb_title": "Scholion",
+      "la_title": "Scholion",
+      "la_rubric": "*Scholion Clarissimi Editoris Edmundi Halleii (Oxonii, 1758, p. 82)*",
       "la_anchors": [
         "sphaerica-iii-scholion-la"
       ],
@@ -575,8 +575,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 3,
       "canonical_id": "III.Lemma.1",
-      "la_breadcrumb_title": "Lemma I (Latin)",
-      "la_title": "Lemma I. (*Halley 1758, p. 83*)",
+      "la_breadcrumb_title": "Lemma I.",
+      "la_title": "Lemma I.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*",
       "la_anchors": [
         "sphaerica-iii-lemmata-la",
@@ -600,8 +600,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 4,
       "canonical_id": "III.Lemma.2",
-      "la_breadcrumb_title": "Lemma II (Latin)",
-      "la_title": "Lemma II. (*Halley 1758, pp. 83–84*)",
+      "la_breadcrumb_title": "Lemma II.",
+      "la_title": "Lemma II.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Lemma II (Halley 1758, pp. 83–84)*",
       "la_anchors": [
         "sphaerica-iii-lemma-2-la",
@@ -623,9 +623,9 @@
       "edition": "ptolemy_1898_syntaxis_vol1_pt1",
       "order": 5,
       "canonical_id": "Ptolemy I.13",
-      "la_breadcrumb_title": "Ptolemy Almagest I.13 (Greek)",
-      "la_title": "Cl. Ptolemaei Syntaxis Mathematica I.13 (Greek, Heiberg 1898)",
-      "la_rubric": "*Testimonium Graecum: Claudii Ptolemaei Syntaxis Mathematica I.13 (ed. J. L. Heiberg, Leipzig 1898, pp. 68–76)*",
+      "la_breadcrumb_title": "ιγ΄. Προλαμβανόμενα",
+      "la_title": "ιγ΄. Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις.",
+      "la_rubric": "*Κλαυδίου Πτολεμαίου Μαθηματικῆς Συντάξεως α΄.ιγ΄ (ed. J. L. Heiberg, Lipsiae 1898, pp. 68–76)*",
       "la_anchors": [
         "sphaerica-iii-ptolemy-i-13-la"
       ],
@@ -652,8 +652,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 6,
       "canonical_id": "III.2",
-      "la_breadcrumb_title": "Proposition III.2 (Latin)",
-      "la_title": "Prop. II. Theor. (*Halley 1758, pp. 86–87*)",
+      "la_breadcrumb_title": "Prop. II. Theor.",
+      "la_title": "Prop. II. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. II. Theor. (Halley 1758, pp. 86–87)*",
       "la_anchors": [
         "sphaerica-iii-2-3-la",
@@ -678,8 +678,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 7,
       "canonical_id": "III.3",
-      "la_breadcrumb_title": "Proposition III.3 (Latin)",
-      "la_title": "Prop. III. Theor. (*Halley 1758, pp. 87–88*)",
+      "la_breadcrumb_title": "Prop. III. Theor.",
+      "la_title": "Prop. III. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. III. Theor. (Halley 1758, pp. 87–88)*",
       "la_anchors": [
         "sphaerica-iii-3-la",
@@ -701,8 +701,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 8,
       "canonical_id": "III.6",
-      "la_breadcrumb_title": "Proposition III.6 (Latin)",
-      "la_title": "Proposition III.6 — De Bisectione Anguli Sphaerici (Latin)",
+      "la_breadcrumb_title": "Prop. VI. Theor.",
+      "la_title": "Prop. VI. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. VI. Theor. (Halley 1758, pp. 91–92)*",
       "la_anchors": [
         "sphaerica-iii-6-la"
@@ -722,8 +722,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 9,
       "canonical_id": "III.8",
-      "la_breadcrumb_title": "Proposition III.8 (Latin)",
-      "la_title": "Proposition III.8 — De Sectione Harmonica Sphaerica (Latin)",
+      "la_breadcrumb_title": "Prop. VIII. Theor.",
+      "la_title": "Prop. VIII. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. VIII. Theor. (Halley 1758, pp. 93–95)*",
       "la_anchors": [
         "sphaerica-iii-8-la"
@@ -744,8 +744,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 10,
       "canonical_id": "III.9",
-      "la_breadcrumb_title": "Proposition III.9 (Latin)",
-      "la_title": "Proposition III.9 — De Concursu Bisectorum (Latin)",
+      "la_breadcrumb_title": "Prop. IX. Theor.",
+      "la_title": "Prop. IX. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. IX. Theor. (Halley 1758, p. 95)*",
       "la_anchors": [
         "sphaerica-iii-9-la"
@@ -765,8 +765,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 11,
       "canonical_id": "III.10",
-      "la_breadcrumb_title": "Proposition III.10 (Latin)",
-      "la_title": "Proposition III.10 — De Concursu Perpendicularium (Latin)",
+      "la_breadcrumb_title": "Prop. X. Theor.",
+      "la_title": "Prop. X. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. X. Theor. (Halley 1758, pp. 95–97)*",
       "la_anchors": [
         "sphaerica-iii-10-la"
@@ -787,8 +787,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 12,
       "canonical_id": "III.11",
-      "la_breadcrumb_title": "Proposition III.11 (Latin)",
-      "la_title": "Prop. XI. Theor. (*Halley 1758, pp. 97–99*)",
+      "la_breadcrumb_title": "Prop. XI. Theor.",
+      "la_title": "Prop. XI. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XI. Theor. (Halley 1758, pp. 97–99)*",
       "la_anchors": [
         "sphaerica-iii-11-25-la",
@@ -814,8 +814,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 13,
       "canonical_id": "III.12",
-      "la_breadcrumb_title": "Proposition III.12 (Latin)",
-      "la_title": "Prop. XII. (*Halley 1758, pp. 99–101*)",
+      "la_breadcrumb_title": "Prop. XII.",
+      "la_title": "Prop. XII.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XII (Halley 1758, pp. 99–101)*",
       "la_anchors": [
         "sphaerica-iii-12-la",
@@ -838,8 +838,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 14,
       "canonical_id": "III.13",
-      "la_breadcrumb_title": "Proposition III.13 (Latin)",
-      "la_title": "Prop. XIII. (*Halley 1758, pp. 101–104*)",
+      "la_breadcrumb_title": "Prop. XIII.",
+      "la_title": "Prop. XIII.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XIII (Halley 1758, pp. 101–104)*",
       "la_anchors": [
         "sphaerica-iii-13-la",
@@ -863,8 +863,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 15,
       "canonical_id": "III.14",
-      "la_breadcrumb_title": "Proposition III.14 (Latin)",
-      "la_title": "Prop. XIV. Theor. (*Halley 1758, pp. 104–107*)",
+      "la_breadcrumb_title": "Prop. XIV. Theor.",
+      "la_title": "Prop. XIV. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XIV. Theor. (Halley 1758, pp. 104–107)*",
       "la_anchors": [
         "sphaerica-iii-14-la",
@@ -888,8 +888,8 @@
       "edition": "halley_1758_menelai_sphaericorum",
       "order": 16,
       "canonical_id": "III.15",
-      "la_breadcrumb_title": "Proposition III.15 (Latin)",
-      "la_title": "Prop. XV. Theor. (*Halley 1758, pp. 107–112*)",
+      "la_breadcrumb_title": "Prop. XV. Theor.",
+      "la_title": "Prop. XV. Theor.",
       "la_rubric": "*Menelai Alexandrini Sphaericorum Lib. III Prop. XV. Theor. (Halley 1758, pp. 107–112)*",
       "la_anchors": [
         "sphaerica-iii-15-la",

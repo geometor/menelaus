@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-6-summary:
 
-Analytical Summary: Spherical Angle Bisectors & Harmonic Pairs
-==============================================================
+Proposition III.6 — Summary
+===========================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.6*
+.. rubric:: *Spherical Internal & External Angle Bisectors & Harmonic Pairs (Halley 1758, pp. 91–92)*
 
 1. Synthetic Analysis of Proposition III.6
 ------------------------------------------

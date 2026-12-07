@@ -1,16 +1,16 @@
 :layout: book
 :order: 2
 :canonical_id: I.Def
-:breadcrumb_title: Definitiones I–VI (Summary)
+:breadcrumb_title: Definitions (Summary)
 :folio: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _definitiones-lib-i-summary:
 
-Analytical Summary: The Intrinsic Axiomatic Shift
-=================================================
+Definitions — Summary
+=====================
 
-.. rubric:: *Axiomatic Foundations of Menelaus's Sphaerica*
+.. rubric:: *The Intrinsic Axiomatic Shift — Foundations of Menelaus's Sphaerica (Halley 1758, p. 1)*
 
 1. **Intrinsic vs. Extrinsic Geometry**:
    Before Menelaus, Greek treatises on the sphere—notably Autolycus of Pitane (*On the Moving Sphere*) and Theodosius of Bithynia (*Sphaerica*)—treated geometric configurations on a sphere purely from an extrinsic three-dimensional viewpoint, slicing the solid sphere by Euclidean planes and examining straight chords and solid angles. Menelaus takes the revolutionary conceptual step of treating the spherical surface :math:`S^2` as a two-dimensional geometric arena endowed with its own intrinsic geodesic lines (arcs of great circles).

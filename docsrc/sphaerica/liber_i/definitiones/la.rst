@@ -1,15 +1,15 @@
 :layout: book
 :order: 2
 :canonical_id: I.Def
-:breadcrumb_title: Definitiones I–VI (Latin)
+:breadcrumb_title: Definitiones
 :folio: halley_1758_menelai_sphaericorum:0017
 :folios: halley_1758_menelai_sphaericorum:0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _definitiones-lib-i-la:
 
-Lib. I — Definitiones (*Halley 1758, p. 1*)
-===========================================
+Definitiones
+============
 
 .. rubric:: *Textus Diplomaticus ex Editione Halleii (Oxonii, 1758, p. 1)*
 

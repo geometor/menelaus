@@ -8,10 +8,10 @@
 .. _sphaerica-i-9-summary:
 .. _liber-i-prop-09-summary:
 
-Analytical Summary: Greater Side Subtends Greater Angle
-=======================================================
+Proposition I.9 — Summary
+=========================
 
-.. rubric:: *Deductive Decomposition of Proposition I.9 (Halley 1758, p. 9)*
+.. rubric:: *Greater Side Subtends Greater Angle — Deductive Decomposition (Halley 1758, p. 9)*
 
 1. **Enunciation & Scope**:
    Proposition I.9 proves the spherical counterpart of :ref:`Euclid Elements I.18 <euclid:i.18>`: in any spherical triangle, the greater side subtends the greater angle.
