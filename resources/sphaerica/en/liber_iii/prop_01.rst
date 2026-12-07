@@ -9,16 +9,13 @@
 .. _liber-iii-prop-01:
 .. _sphaerica-iii-1:
 
-Proposition III.1 — The Spherical Menelaus Transversal Theorem
-==============================================================
+Proposition III.1 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. I. Theor. (Halley 1758, pp. 80–82)*
 
 .. picture:: 0096.g1.svg
    :alt: Calibrated vector diagram for folio 0096.g1
-
-Proposition III.1 — Theorem: *Theorema Menelai* / *Figura Catha* (pp. 80–82)
-----------------------------------------------------------------------------
 
 .. admonition:: Enunciation (*Halley 1758, p. 80*)
 

@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-14-notes:
 
-Scholarly & GEOMETOR Notes: Astronomical Horizons & Fluxional Commentary
-========================================================================
+Proposition III.14 — Notes
+==========================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *Astronomical Horizons & Fluxional Commentary — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Geographical Latitude Interpretation
 ---------------------------------------

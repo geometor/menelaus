@@ -7,10 +7,10 @@
 
 .. _sphaerica-ii-10-summary:
 
-Analytical Summary: Universal Rising-Time Theorem & Theodosian Critique
-========================================================================
+Proposition II.10 — Summary
+===========================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition II.10*
+.. rubric:: *Universal Rising-Time Theorem Superseding Theodosius III & Theodosian Critique (Halley 1758, pp. 75–76)*
 
 1. The Epistemological Break
 ----------------------------

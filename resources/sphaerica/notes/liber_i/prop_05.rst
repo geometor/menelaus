@@ -8,10 +8,10 @@
 .. _sphaerica-i-5-notes:
 .. _liber-i-prop-05-notes:
 
-Scholarly & GEOMETOR Notes: Geodesic Metric Space on S^2
-========================================================
+Proposition I.5 — Notes
+=======================
 
-.. rubric:: *Metric Space Triangle Inequality & Euclidean Parallels*
+.. rubric:: *Geodesic Metric Space on S² — Metric Space Triangle Inequality & Euclidean Parallels*
 
 1. Geodesic Metric Space on S^2
 -------------------------------

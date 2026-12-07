@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: II.11
-:breadcrumb_title: Proposition II.11 (Latin)
+:breadcrumb_title: Prop. XI.
 :folio: halley_1758_menelai_sphaericorum:0092
 :folios: halley_1758_menelai_sphaericorum:0092, halley_1758_menelai_sphaericorum:0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-ii-11-la:
 .. _liber-ii-prop-11-la:
 
-Prop. XI. (*Halley 1758, pp. 76–77*)
-====================================
+Prop. XI.
+=========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XI (Halley 1758, pp. 76–77)*
 

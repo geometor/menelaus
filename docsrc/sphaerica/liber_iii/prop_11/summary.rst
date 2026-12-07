@@ -9,10 +9,10 @@
 .. _sphaerica-iii-11-summary:
 .. _sphaerica-iii-11-25-summary:
 
-Analytical Summary: Arc-Difference Bounds & Sine-Ratio Monotonicity
-===================================================================
+Proposition III.11 — Summary
+============================
 
-.. rubric:: *Deductive Decomposition of Proposition III.11 (Halley 1758, pp. 97–99)*
+.. rubric:: *Base Arc Differences, Ratio Bounds & Sine-Ratio Monotonicity (Halley 1758, pp. 97–99)*
 
 1. **Shift from Triangle Centers to Monotonic Sine Bounds**:
    After establishing the concurrency of spherical angle bisectors (Prop. III.9) and altitudes (Prop. III.10), Proposition III.11 initiates the closing astronomical section of Book III (Halley III.11–15, corresponding to Arabic/Björnbo III.11–25).

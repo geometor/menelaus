@@ -8,10 +8,10 @@
 .. _sphaerica-i-9-notes:
 .. _liber-i-prop-09-notes:
 
-Scholarly & GEOMETOR Notes: Avoiding the Exterior Angle Theorem
-===============================================================
+Proposition I.9 — Notes
+=======================
 
-.. rubric:: *Why Menelaus Postpones the Exterior Angle Theorem*
+.. rubric:: *Avoiding the Exterior Angle Theorem — Why Menelaus Postpones the Exterior Angle Theorem*
 
 1. Architectural Significance
 -----------------------------

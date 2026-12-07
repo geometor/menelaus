@@ -9,8 +9,8 @@
 .. _liber-iii-prop-03:
 .. _sphaerica-iii-3:
 
-Proposition III.3 — Theorem: Rule of Four Quantities & Tangents
-===============================================================
+Proposition III.3 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. III. Theor. (Halley 1758, pp. 87–88)*
 

@@ -22,9 +22,9 @@ Semantic Assembly & Graphics
 Specimen Pages
 --------------
 
-* :doc:`Proposition I.1 — Problem: Constructing an Equal Spherical Angle </sphaerica/liber_i/prop_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Book I — Definitions (*Definitiones I–VI*) </sphaerica/liber_i/definitiones/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Preface to the Kind Reader (*Praefatio Costardi*) </sphaerica/liber_i/praefatio/index>` — Synchronized parallel reading unit.
+* :doc:`Proposition I.1 — Problem </sphaerica/liber_i/prop_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
+* :doc:`Definitions </sphaerica/liber_i/definitiones/index>` — Opening unit of the compiled Book Codex.
+* :doc:`To the Kind Reader </sphaerica/liber_i/praefatio/index>` — Synchronized parallel reading unit.
 
 Apparatus Scope
 ---------------

@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-1-summary:
 
-Analytical Summary: Gnomonic Reduction & the Transversal Metric
-===============================================================
+Proposition III.1 — Summary
+===========================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.1*
+.. rubric:: *Menelaus's Spherical Transversal Theorem (Figura Catha) — Gnomonic Reduction & Transversal Metric (Halley 1758, pp. 80–82)*
 
 1. Synthetic Architecture
 -------------------------

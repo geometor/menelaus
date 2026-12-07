@@ -9,10 +9,10 @@
 .. _sphaerica-i-4-notes:
 .. _sphaerica-i-4-5-notes:
 
-Scholarly & GEOMETOR Notes: Polar-Circle Congruence & Theodosius II.11–12
-=========================================================================
+Proposition I.4 — Notes
+=======================
 
-.. rubric:: *Witness Collation across Halley (1758) & Björnbo (1902)*
+.. rubric:: *Polar-Circle SAS Congruence & Theodosius II.11–12 — Witness Collation across Halley (1758) & Björnbo (1902)*
 
 1. Polar-Circle Proof vs. Trihedral Superposition
 -------------------------------------------------

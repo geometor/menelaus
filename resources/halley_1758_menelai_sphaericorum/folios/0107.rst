@@ -11,9 +11,6 @@
 .. picture:: 0107.g1.svg
    :alt: Calibrated vector diagram for folio 0107.g1
 
-Prop. VI. Theor. (*Halley 1758, p. 91*)
----------------------------------------
-
 .. admonition:: Enuntiatio (*Halley 1758, p. 91*)
 
    *Si dividatur angulus aliquis trianguli Sphaerici bifariam, erunt sinus duorum laterum ad sinus duorum segmentorum basis in eadem ratione: & conversim & permutatim.*

@@ -1,7 +1,7 @@
 :layout: book
 :order: 7
 :canonical_id: I.9
-:breadcrumb_title: Proposition I.9 (Latin)
+:breadcrumb_title: Prop. IX. Theor.
 :folio: halley_1758_menelai_sphaericorum:0025
 :folios: halley_1758_menelai_sphaericorum:0025
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-i-9-la:
 .. _liber-i-prop-09-la:
 
-Prop. IX. Theor. (*Halley 1758, p. 9*)
-======================================
+Prop. IX. Theor.
+================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. IX. Theor. (Halley 1758, p. 9)*
 

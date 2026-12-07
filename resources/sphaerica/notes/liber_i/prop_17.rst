@@ -7,10 +7,10 @@
 
 .. _sphaerica-i-17-notes:
 
-Scholarly & GEOMETOR Notes: Absolute Unit of Length
-===================================================
+Proposition I.17 — Notes
+========================
 
-.. rubric:: *Polar Triangle Duality vs. Menelaus's Direct Demonstration*
+.. rubric:: *Absolute Unit of Length & AAA Congruence — Polar Triangle Duality vs. Menelaus's Direct Demonstration*
 
 1. Modern Proof via Polar Duality
 ---------------------------------

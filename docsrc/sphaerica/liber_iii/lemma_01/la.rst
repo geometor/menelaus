@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: III.Lemma.1
-:breadcrumb_title: Lemma I (Latin)
+:breadcrumb_title: Lemma I.
 :folio: halley_1758_menelai_sphaericorum:0099
 :folios: halley_1758_menelai_sphaericorum:0099
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +10,8 @@
 .. _sphaerica-iii-lemma-1-la:
 .. _liber-iii-lemma-01-la:
 
-Lemma I. (*Halley 1758, p. 83*)
-===============================
+Lemma I.
+========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Lemma I (Halley 1758, p. 83)*
 

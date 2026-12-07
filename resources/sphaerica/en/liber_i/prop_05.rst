@@ -9,8 +9,8 @@
 .. _liber-i-prop-05:
 .. _sphaerica-i-5:
 
-Proposition I.5 — Theorem: Spherical Triangle Inequality
-========================================================
+Proposition I.5 — Theorem
+=========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. V. Theor. (Halley 1758, pp. 6–7)*
 

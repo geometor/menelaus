@@ -1,7 +1,7 @@
 :layout: book
 :order: 8
 :canonical_id: I.10
-:breadcrumb_title: Proposition I.10 (Latin)
+:breadcrumb_title: Prop. X. Theor.
 :folio: halley_1758_menelai_sphaericorum:0025
 :folios: halley_1758_menelai_sphaericorum:0025, halley_1758_menelai_sphaericorum:0026
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,8 +9,8 @@
 .. _sphaerica-i-10-la:
 .. _liber-i-prop-10-la:
 
-Prop. X. Theor. (*Halley 1758, pp. 9–10*)
-=========================================
+Prop. X. Theor.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. X. Theor. (Halley 1758, pp. 9–10)*
 

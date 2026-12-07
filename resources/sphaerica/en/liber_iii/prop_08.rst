@@ -9,13 +9,10 @@
 .. _liber-iii-prop-08:
 .. _sphaerica-iii-8:
 
-Proposition III.8 — Spherical Harmonic Division & Pencils
-=========================================================
+Proposition III.8 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. VIII. Theor. (Halley 1758, pp. 93–95)*
-
-Proposition III.8 — Theorem: Spherical Harmonic Division (pp. 93–94)
---------------------------------------------------------------------
 
 .. admonition:: Enunciation (*Halley 1758, p. 93*)
 

@@ -8,10 +8,10 @@
 .. _sphaerica-iii-lemma-2-summary:
 .. _liber-iii-lemma-02-summary:
 
-Analytical Summary: Chord-Sine Projection Lemma
-===============================================
+Lemma II — Summary
+==================
 
-.. rubric:: *Deductive Decomposition of Book III Lemma II (Halley 1758, pp. 83–84)*
+.. rubric:: *The Chord-Sine Projection Lemma — Deductive Decomposition (Halley 1758, pp. 83–84)*
 
 1. **Chord-to-Sine Bridge**:
    Lemma II translates any internal or external division of a chord :math:`A\Gamma` by a central ray :math:`\Delta B` into the exact ratio of the perpendicular sines dropped onto that ray from the arc endpoints:

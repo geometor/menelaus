@@ -11,9 +11,6 @@
 .. picture:: 0096.g1.svg
    :alt: Calibrated vector diagram for folio 0096.g1
 
-Prop. I. Theor. (*Halley 1758, pp. 80–82*)
-------------------------------------------
-
 .. admonition:: Enuntiatio (*Halley 1758, p. 80*)
 
    *Sint in superficie Sphaerae duo arcus circulorum magnorum,* ``ΝΜΕ``, ``ΝΑΛ`` *inter quos ducantur alii duo arcus* ``ΕΘΑ``, ``ΛΘΜ`` *occurrentes invicem in puncto* ``Θ``: *dico* :term:`sinum <sinus>` *arcus* ``ΑΝ`` *esse ad sinum arcus* ``ΑΛ`` *in* :term:`ratione composita <ratio-composita>` *ex ea quam habet sinus arcus* ``ΝΕ`` *ad sinum arcus* ``ΕΜ``, *& ex ea quam habet sinus arcus* ``ΜΘ`` *ad sinum arcus* ``ΘΛ``.

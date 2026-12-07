@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-14-summary:
 
-Analytical Summary: Oblique Ascensions Across Latitudes
-=======================================================
+Proposition III.14 — Summary
+============================
 
-.. rubric:: *Deductive Decomposition of Proposition III.14 (Halley 1758, pp. 104–107)*
+.. rubric:: *General Oblique-Ascension Comparisons Across Latitudes (Halley 1758, pp. 104–107)*
 
 1. **Generalization Beyond Right Triangles**:
    While Prop. III.12 compares right ascensions against ecliptic longitudes and Prop. III.13 compares oblique ascensions against right ascensions, Proposition III.14 generalizes directly to **two oblique horizons** making angles :math:`\angle \mathrm{A}` and :math:`\angle \mathrm{\Delta}` with the equator :math:`\mathrm{AB}`:

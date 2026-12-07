@@ -9,10 +9,10 @@
 .. _sphaerica-ii-13-notes:
 .. _liber-ii-prop-13-notes:
 
-Scholarly & GEOMETOR Notes: Closure of Book II & Manuscript Witnesses
-=====================================================================
+Proposition II.13 — Notes
+=========================
 
-.. rubric:: *Philological Notes on Proposition II.13 (Halley 1758, pp. 78–79)*
+.. rubric:: *Closure of Book II & Manuscript Witnesses — Philological Notes on Proposition II.13 (Halley 1758, pp. 78–79)*
 
 1. Numbering & Transition to Book III
 -------------------------------------

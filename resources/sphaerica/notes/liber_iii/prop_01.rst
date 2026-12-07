@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-1-notes:
 
-Scholarly & GEOMETOR Notes: Exact 3D S² Verification & Radical Cancellation
-===========================================================================
+Proposition III.1 — Notes
+=========================
 
-.. rubric:: *Exact SymPy Verification in geometor.menelaus.spherical*
+.. rubric:: *Menelaus's Spherical Transversal Theorem — Exact 3D S² Verification & Radical Cancellation in geometor.menelaus.spherical*
 
 1. Gnomonic Projection and Tangent Plane Mechanics
 --------------------------------------------------

@@ -1,20 +1,17 @@
 :layout: book
 :order: 1
 :canonical_id: II.1
-:breadcrumb_title: Proposition II.1 (Latin)
+:breadcrumb_title: Prop. I. Probl.
 :folio: halley_1758_menelai_sphaericorum:0064
 :folios: halley_1758_menelai_sphaericorum:0064, halley_1758_menelai_sphaericorum:0065
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _sphaerica-ii-1-la:
 
-Prop. I. Probl. (*Halley 1758, pp. 48–49*)
-==========================================
+Prop. I. Probl.
+===============
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. I (Halley 1758, pp. 48–49)*
-
-PROP. I. PROBL.
----------------
 
 *A sumpto puncto in latere trianguli Sphaerici obtusanguli, angulo obtuso opposito; ducere arcum circuli magni, qui cum altero ex arcubus, obtusum angulum continentibus, comprehendat angulum eidem obtuso angulo aequalem.*
 

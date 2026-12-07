@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-9-summary:
 
-Analytical Summary: Incenter Concurrency & Incircle Existence on S²
-===================================================================
+Proposition III.9 — Summary
+===========================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.9*
+.. rubric:: *Concurrency of Spherical Angle Bisectors — Incenter & Incircle Existence on S² (Halley 1758, p. 95)*
 
 1. Synthetic Analysis of Angle Bisector Concurrency
 ---------------------------------------------------

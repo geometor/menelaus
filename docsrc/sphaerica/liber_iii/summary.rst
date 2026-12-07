@@ -8,10 +8,10 @@
 
 .. _liber-iii-summary:
 
-Analytical Summary: Book III — The Transversal Theorem & Spherical Trigonometry
-===============================================================================
+Book III — Summary
+==================
 
-.. rubric:: *The Rule of Six Quantities, Law of Sines, Harmonic Pencils & Concurrency (Halley 1758, pp. 80–112; Heiberg 1898, pp. 68–76)*
+.. rubric:: *The Menelaus Transversal Theorem, Law of Sines, Harmonic Pencils & Concurrency (Halley 1758, pp. 80–112; Heiberg 1898, pp. 68–76)*
 
 Book III of the *Sphaerica* creates quantitative spherical trigonometry and initiates projective geometry sixteen centuries before Desargues, Ceva, and Poncelet. Every quantitative identity in Book III flows from a single six-arc compound ratio relation.
 

@@ -10,8 +10,8 @@
 .. _sphaerica-ii-12:
 .. _sphaerica-ii-11-12:
 
-Proposition II.12 — Theorem: Oblique Arcs Touching a Smaller Parallel
-=====================================================================
+Proposition II.12
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XII (Halley 1758, pp. 77–78)*
 

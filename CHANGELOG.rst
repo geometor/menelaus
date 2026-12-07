@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 31 units and 4 containers directly against 300-DPI Halley 1758 and Heiberg 1898 scans, stripping embedded ``(*Halley 1758, ...*)`` bibliographic citations and ``(Latin)`` suffixes from ``la.rst``, restoring Heiberg's exact Greek heading (``ιγ΄. Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις.``) and ``Greek: la`` track label on *Almagest* I.13, aligning English headings strictly to Halley's printed structural designations (``Proposition I.1 — Problem``, ``Proposition I.4 — Theorem``, bare ``Proposition II.10``–``II.13``), and moving all scannable mathematical topics into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Updated ``src/geometor/menelaus/assemble.py`` to prevent duplicate leading H2 headings on ``la.rst``, use ``render_provenance_colophon`` cleanly without ``_stats.rst.inc``, and added ``tests/test_title_parity.py`` (6 tests).
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (317/317 badges resolved), ``pytest`` (33 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-05)
 ------------------
 

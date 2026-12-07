@@ -11,8 +11,8 @@
 .. _liber-i-prop-04:
 .. _sphaerica-i-4:
 
-Proposition I.4 — Theorem: SAS Spherical Congruence
-===================================================
+Proposition I.4 — Theorem
+=========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. IV. Theor. (Halley 1758, pp. 5–6)*
 

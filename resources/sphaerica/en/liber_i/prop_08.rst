@@ -10,8 +10,8 @@
 .. _liber-i-prop-08:
 .. _sphaerica-i-8:
 
-Proposition I.8 — Theorem: Spherical Hinge & Greater Base
-=========================================================
+Proposition I.8 — Theorem
+=========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. VIII. Theor. (Halley 1758, pp. 8–9)*
 

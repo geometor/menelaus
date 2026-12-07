@@ -9,10 +9,10 @@
 .. _sphaerica-i-8-notes:
 .. _sphaerica-i-8-10-notes:
 
-Scholarly & GEOMETOR Notes: Proclus on Menelaus's Direct Proof
-===============================================================
+Proposition I.8 — Notes
+=======================
 
-.. rubric:: *Elimination of Reductio ad Absurdum & Proclus's Commentary*
+.. rubric:: *Proclus on Menelaus's Direct Proof — Elimination of Reductio ad Absurdum & Proclus's Commentary*
 
 1. Menelaus's Direct Demonstration of the Converse Hinge Theorem
 ----------------------------------------------------------------

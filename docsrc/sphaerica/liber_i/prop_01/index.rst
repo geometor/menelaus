@@ -10,8 +10,8 @@
 .. _liber-i-prop-1:
 .. _sphaerica-i-1:
 
-Proposition I.1 — Problem: Constructing an Equal Spherical Angle
-================================================================
+Proposition I.1 — Problem
+=========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. I (Halley 1758, p. 2)*
 

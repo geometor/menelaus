@@ -9,8 +9,8 @@
 .. _liber-iii-prop-13:
 .. _sphaerica-iii-13:
 
-Proposition III.13 — Theorem: Oblique-Ascension Differences
-===========================================================
+Proposition III.13
+==================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XIII (Halley 1758, pp. 101–104)*
 

@@ -10,16 +10,13 @@
 .. _liber-ii-prop-10:
 .. _sphaerica-ii-10:
 
-Proposition II.10 — Universal Theorem Superseding Theodosius III
-================================================================
+Proposition II.10
+=================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. X & Censura Theodosii (Halley 1758, pp. 75–76)*
 
 .. picture:: 0091.g1.svg
    :alt: Calibrated vector diagram for folio 0091.g1
-
-Menelaus's Programmatic Critique of Theodosius (p. 75)
-------------------------------------------------------
 
 .. epigraph::
 
@@ -29,8 +26,8 @@ Menelaus's Programmatic Critique of Theodosius (p. 75)
 
 ----
 
-Proposition II.10 — Universal Rising-Time Theorem
--------------------------------------------------
+Proposition II.10
+-----------------
 
 .. admonition:: Enunciation (*Halley 1758, p. 75*)
 

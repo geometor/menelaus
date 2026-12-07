@@ -8,8 +8,8 @@
 :kind: body
 :status: verified
 
-Scholion Halleii (*Halley 1758, p. 82*)
----------------------------------------
+SCHOLION.
+---------
 
 **[§3.3 · Halley 1758, p. 82]** *Vocem* ``נכחות``, *qua significat Hebraeus Interpres* (:person:`Jacob ben Machir <jacob-ben-machir>`) :term:`subtensam dupli arcus <subtensa-dupli-arcus>`, *sive* ``τὴν ὑπὸ τὴν διπλῆν τῆς περιφερείας`` *apud* :person:`Ptolemaeum <ptolemy>`, *ubique Sinum reddimus, nostri aevi Mathematicis morem gerentes, & exemplo usi Traductoris Arabis semper vocem* ``جيب``, *hoc est Sinum, adhibentis. Rationes enim eaedem sunt sinuum quae subtensarum duplorum arcuum inter se.*
 

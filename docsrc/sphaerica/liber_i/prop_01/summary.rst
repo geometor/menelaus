@@ -8,10 +8,10 @@
 
 .. _sphaerica-i-1-summary:
 
-Analytical Summary: Constructive Spherical Angle Transfer
-=========================================================
+Proposition I.1 — Summary
+=========================
 
-.. rubric:: *Deductive Decomposition of Proposition I.1*
+.. rubric:: *Constructing an Equal Spherical Angle — Constructive Spherical Angle Transfer (Halley 1758, p. 2)*
 
 1. **Enunciation & Classical Parallel**:
    Proposition I.1 provides the spherical constructive analogue of :ref:`Euclid Elements I.23 <euclid:i.23>` (*At a given point on a given straight line, to construct a rectilinear angle equal to a given rectilinear angle*).

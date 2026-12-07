@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-10-summary:
 
-Analytical Summary: The Orthic Axis & Triple Menelaus Proof
-===========================================================
+Proposition III.10 — Summary
+============================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.10*
+.. rubric:: *Concurrency of Spherical Altitudes — The Orthic Axis & Triple Menelaus Proof (Halley 1758, pp. 95–97)*
 
 1. Deductive Architecture of Menelaus's Masterpiece
 ---------------------------------------------------

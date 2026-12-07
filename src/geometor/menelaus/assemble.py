@@ -362,6 +362,19 @@ def _is_h1_heading(block: str) -> bool:
     return len(lines) == 2 and bool(_H1_UNDERLINE_RE.match(lines[1].strip()))
 
 
+def _normalize_heading_key(text: str) -> str:
+    """Normalize a heading string for duplicate-title detection across case/punctuation."""
+    return re.sub(r"[\s.]+", " ", text).strip().casefold()
+
+
+def _is_duplicate_unit_heading(block: str, title: str) -> bool:
+    """Return True if ``block`` is a 2-line RST heading duplicating ``title``."""
+    lines = [ln.rstrip() for ln in block.strip().splitlines() if ln.strip()]
+    if len(lines) != 2 or not re.match(r"^[=\-~^]{3,}\s*$", lines[1].strip()):
+        return False
+    return _normalize_heading_key(lines[0]) == _normalize_heading_key(title)
+
+
 def _demote_h1_heading(block: str) -> str:
     """Demote an ``=``-underlined heading inside a body to an H2 ``-`` heading."""
     lines = block.rstrip().splitlines()
@@ -385,6 +398,8 @@ def compile_unit_witness_rst(
     }
     folio_ids = [str(f) for f in unit_spec.get("folios") or [r.folio_id for r in folios]]
     qualified_folios = [f"{edition_slug}:{fid}" for fid in dict.fromkeys(folio_ids)]
+    ed_lang = str(EDITIONS.get(edition_slug, {}).get("language") or "la")
+    witness_label = "Greek" if ed_lang == "el" else "Latin"
 
     fm_rows: list[tuple[str, str]] = [
         ("layout", "book"),
@@ -393,14 +408,15 @@ def compile_unit_witness_rst(
         ("breadcrumb_title", str(unit_spec["la_breadcrumb_title"])),
         ("folio", qualified_folios[0]),
         ("folios", ", ".join(qualified_folios)),
-        ("tracks", "English: index | Latin: la | Summary: summary | Notes: notes"),
+        ("tracks", f"English: index | {witness_label}: la | Summary: summary | Notes: notes"),
     ]
 
     out_parts: list[str] = [_format_frontmatter(fm_rows)]
     anchors = [str(a).strip() for a in unit_spec.get("la_anchors") or [] if str(a).strip()]
     if anchors:
         out_parts.append("\n".join(f".. _{anc}:" for anc in anchors))
-    out_parts.append(_rst_heading(str(unit_spec["la_title"]), "="))
+    la_title = str(unit_spec["la_title"])
+    out_parts.append(_rst_heading(la_title, "="))
     rubric = str(unit_spec.get("la_rubric") or "").strip()
     if rubric:
         out_parts.append(f".. rubric:: {rubric}")
@@ -416,7 +432,10 @@ def compile_unit_witness_rst(
         all_footnotes.extend(rec.footnote_blocks)
 
         if f_idx == 0:
-            while blocks and _is_h1_heading(blocks[0]):
+            while blocks and (
+                _is_h1_heading(blocks[0])
+                or _is_duplicate_unit_heading(blocks[0], la_title)
+            ):
                 blocks.pop(0)
         blocks = [_demote_h1_heading(b) for b in blocks]
 

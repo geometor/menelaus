@@ -1,19 +1,19 @@
 :layout: book
 :order: 5
 :canonical_id: Ptolemy I.13
-:breadcrumb_title: Ptolemy Almagest I.13
+:breadcrumb_title: Syntaxis I.13
 :folio: ptolemy_1898_syntaxis_vol1_pt1:0078
 :folios: ptolemy_1898_syntaxis_vol1_pt1:0078, ptolemy_1898_syntaxis_vol1_pt1:0079, ptolemy_1898_syntaxis_vol1_pt1:0080, ptolemy_1898_syntaxis_vol1_pt1:0081, ptolemy_1898_syntaxis_vol1_pt1:0082, ptolemy_1898_syntaxis_vol1_pt1:0083, ptolemy_1898_syntaxis_vol1_pt1:0084, ptolemy_1898_syntaxis_vol1_pt1:0085, ptolemy_1898_syntaxis_vol1_pt1:0086
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:tracks: English: index | Greek: la | Summary: summary | Notes: notes
 :excerpt: Claudius Ptolemy's Almagest I.13 (Heiberg 1898 Greek text): the oldest surviving Greek demonstration of planar and spherical Menelaus in chords of double arcs.
 
 .. _liber-iii-ptolemy-i-13:
 .. _ptolemy-syntaxis-i-13:
 
-Ptolemy's Almagest I.13 — The Surviving Greek Witness
-======================================================
+Syntaxis I.13 — Preliminaries to Spherical Proofs
+=================================================
 
-.. rubric:: *Claudius Ptolemy, Syntaxis Mathematica Lib. I Cap. 13 (ed. J. L. Heiberg, 1898, pp. 68–75)*
+.. rubric:: *Claudius Ptolemy, Syntaxis Mathematica Lib. I Cap. 13 (ed. J. L. Heiberg, 1898, pp. 68–76)*
 
 .. picture:: 0079.g1.svg
    :alt: Calibrated vector diagram for folio 0079.g1
@@ -27,13 +27,10 @@ Ptolemy's Almagest I.13 — The Surviving Greek Witness
 .. picture:: 0081.g1.svg
    :alt: Calibrated vector diagram for folio 0081.g1
 
-Preliminaries to Spherical Proofs (pp. 68–75)
----------------------------------------------
-
 **[§3.5 · Original Translation from Heiberg's Greek Text, pp. 68–69, 74–75]**
 
-The Planar Transversal Lemma (Heiberg pp. 68–69)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The Planar Transversal Lemma
+----------------------------
 
 .. epigraph::
 
@@ -45,8 +42,8 @@ The Planar Transversal Lemma (Heiberg pp. 68–69)
 
 ----
 
-The Spherical Theorem (Heiberg pp. 74–75)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The Spherical Theorem
+---------------------
 
 .. picture:: 0085.g1.svg
    :alt: Calibrated vector diagram for folio 0085.g1

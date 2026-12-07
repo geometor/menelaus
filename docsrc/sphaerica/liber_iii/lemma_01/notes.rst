@@ -10,10 +10,10 @@
 .. _sphaerica-iii-lemma-1-notes:
 .. _liber-iii-lemma-01-notes:
 
-Scholarly & GEOMETOR Notes: Planar Transversal & Rational Trigonometry
-======================================================================
+Lemma I — Notes
+===============
 
-.. rubric:: *Exact SymPy Verification & Wildberger Rational Trigonometry*
+.. rubric:: *Planar Transversal & Rational Trigonometry — Exact SymPy Verification & Wildberger Rational Trigonometry*
 
 1. Exact Symbolic Verification of Planar Menelaus & Its Converse
 ----------------------------------------------------------------

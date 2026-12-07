@@ -8,10 +8,10 @@
 
 .. _liber-ii-summary:
 
-Analytical Summary: Book II — Spherical Arcs & Rising-Time Inequalities
-=======================================================================
+Book II — Summary
+=================
 
-.. rubric:: *Universal Synthetic Critique and Supersession of Theodosius Book III (Halley 1758, pp. 48–79)*
+.. rubric:: *Spherical Arcs, Great Circles & Rising-Time Inequalities — Superseding Theodosius Book III (Halley 1758, pp. 48–79)*
 
 Book II bridges the pure intrinsic triangle geometry of Book I and the quantitative chord/sine trigonometry of Book III. Its central astronomical problem is determining monotonic inequalities among arcs of the celestial equator (right ascension / rising times) cut off by families of great circles passing through equal arcs of the ecliptic.
 

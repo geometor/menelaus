@@ -7,10 +7,10 @@
 
 .. _sphaerica-ii-1-summary:
 
-Analytical Summary: Cevian Transversals in Obtuse Spherical Triangles
-=====================================================================
+Proposition II.1 — Summary
+==========================
 
-.. rubric:: *Deductive Significance of Proposition II.1*
+.. rubric:: *Oblique Spherical Angle Construction & Cevian Transversals in Obtuse Spherical Triangles (Halley 1758, pp. 48–49)*
 
 1. **The Transversal Gateway**:
    Book II bridges the metric properties of a single triangle (Book I) and the quantitative six-arc transversal product of Book III. Proposition II.1 opens this transition by constructing a great-circle arc through an arbitrary base point :math:`\Delta` making a specified inclination with the containing sides.

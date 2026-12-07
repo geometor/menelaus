@@ -9,16 +9,13 @@
 .. _liber-iii-prop-09:
 .. _sphaerica-iii-9:
 
-Proposition III.9 — Concurrency of Spherical Angle Bisectors
-============================================================
+Proposition III.9 — Theorem
+===========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. IX. Theor. (Halley 1758, p. 95)*
 
 .. picture:: 0111.g1.svg
    :alt: Calibrated vector diagram for folio 0111.g1
-
-Proposition III.9 — Theorem & Corollary: Spherical Incenter (p. 95)
--------------------------------------------------------------------
 
 .. admonition:: Enunciation & Corollary (*Halley 1758, p. 95*)
 

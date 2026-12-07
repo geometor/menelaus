@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-12-summary:
 
-Analytical Summary: Right-Ascension vs. Ecliptic-Longitude Ratios
-=================================================================
+Proposition III.12 — Summary
+============================
 
-.. rubric:: *Deductive Decomposition of Proposition III.12 (Halley 1758, pp. 99–101)*
+.. rubric:: *Right-Angled Triangle Side & Base Ratios — Right-Ascension vs. Ecliptic-Longitude Ratios (Halley 1758, pp. 99–101)*
 
 1. **Astronomical Meaning**:
    When base :math:`\mathrm{AB}` is the celestial equator, hypotenuse :math:`\mathrm{B\Gamma}` is the ecliptic (up to :math:`90^\circ`), and the perpendiculars :math:`\mathrm{\Delta E}, \mathrm{ZH}, \mathrm{\Theta K}` are declination circles meeting at the celestial pole :math:`\mathrm{\Lambda}`, Proposition III.12 compares differences in right ascension (:math:`\mathrm{AE}, \mathrm{HK}`) with differences in ecliptic longitude (:math:`\mathrm{\Gamma\Delta}, \mathrm{Z\Theta}`):

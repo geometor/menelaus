@@ -1,7 +1,7 @@
 :layout: book
 :order: 4
 :canonical_id: II.12
-:breadcrumb_title: Proposition II.12 (Latin)
+:breadcrumb_title: Prop. XII.
 :folio: halley_1758_menelai_sphaericorum:0093
 :folios: halley_1758_menelai_sphaericorum:0093, halley_1758_menelai_sphaericorum:0094
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +10,8 @@
 .. _liber-ii-prop-12-la:
 .. _sphaerica-ii-11-12-la:
 
-Prop. XII. (*Halley 1758, pp. 77–78*)
-=====================================
+Prop. XII.
+==========
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. II Prop. XII (Halley 1758, pp. 77–78)*
 

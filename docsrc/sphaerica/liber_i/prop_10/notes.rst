@@ -8,10 +8,10 @@
 
 .. _sphaerica-i-10-notes:
 
-Scholarly & GEOMETOR Notes: Neutral Geometry Boundaries
-=======================================================
+Proposition I.10 — Notes
+========================
 
-.. rubric:: *Hilbert's Axiom System & Spherical Lune Topology*
+.. rubric:: *Neutral Geometry Boundaries — Hilbert's Axiom System & Spherical Lune Topology*
 
 1. Overturning Neutral Geometry
 -------------------------------

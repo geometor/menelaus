@@ -9,13 +9,10 @@
 .. _liber-iii-prop-10:
 .. _sphaerica-iii-10:
 
-Proposition III.10 — Concurrency of Spherical Altitudes
-=======================================================
+Proposition III.10 — Theorem
+============================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. X. Theor. (Halley 1758, pp. 95–97)*
-
-Proposition III.10 — Theorem: Spherical Orthocenter Concurrency (pp. 95–97)
----------------------------------------------------------------------------
 
 .. admonition:: Enunciation (*Halley 1758, p. 95*)
 

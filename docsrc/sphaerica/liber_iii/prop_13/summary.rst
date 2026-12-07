@@ -8,10 +8,10 @@
 
 .. _sphaerica-iii-13-summary:
 
-Analytical Summary: Oblique vs. Right Ascension Differences
-===========================================================
+Proposition III.13 — Summary
+============================
 
-.. rubric:: *Deductive Decomposition of Proposition III.13 (Halley 1758, pp. 101–104)*
+.. rubric:: *Oblique-Ascension Differences — Oblique vs. Right Ascension Bounds (Halley 1758, pp. 101–104)*
 
 1. **Geometric Reduction via Prop. III.4**:
    Given triangle :math:`\triangle \mathrm{AB\Gamma}` with side :math:`\widehat{\mathrm{A\Gamma}} > \widehat{\mathrm{\Gamma B}}` (neither exceeding a quadrant), cevians :math:`\mathrm{\Delta E}, \mathrm{ZH}` parallel in equal base inclination (:math:`\angle \mathrm{E} = \angle \mathrm{H} = \angle \mathrm{A}`), and altitudes :math:`\mathrm{\Gamma\Theta}, \mathrm{\Delta K}, \mathrm{Z\Lambda}`, Prop. III.4 yields constant sine ratios along the perpendicular projections on base :math:`\mathrm{AB}`:

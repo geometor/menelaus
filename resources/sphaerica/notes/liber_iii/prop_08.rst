@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-8-notes:
 
-Scholarly & GEOMETOR Notes: Pappus's Cross-Ratio Invariance & Modern Projective Geometry
-========================================================================================
+Proposition III.8 — Notes
+=========================
 
-.. rubric:: *From Menelaus III.8 to Pappus Synagoge VII and Modern S² Cross-Ratios*
+.. rubric:: *Pappus's Cross-Ratio Invariance & Modern Projective Geometry — From Menelaus III.8 to Pappus Synagoge VII and S² Cross-Ratios*
 
 1. Pappus of Alexandria's Generalization
 ----------------------------------------

@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-8-summary:
 
-Analytical Summary: Spherical Harmonic Division & Projective Invariance
-========================================================================
+Proposition III.8 — Summary
+===========================
 
-.. rubric:: *Modern Elements-2.0 Decomposition of Proposition III.8*
+.. rubric:: *Spherical Harmonic Division, Four-Ray Pencils & Projective Invariance (Halley 1758, pp. 93–95)*
 
 1. Geometric Architecture of Harmonic Division on S²
 -----------------------------------------------------

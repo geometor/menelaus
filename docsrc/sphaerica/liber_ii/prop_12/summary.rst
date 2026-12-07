@@ -9,10 +9,10 @@
 .. _sphaerica-ii-12-summary:
 .. _sphaerica-ii-11-12-summary:
 
-Analytical Summary: Oblique Horizons Touching a Smaller Parallel
-================================================================
+Proposition II.12 — Summary
+===========================
 
-.. rubric:: *Deductive Decomposition of Proposition II.12 (Halley 1758, pp. 77–78)*
+.. rubric:: *Oblique Arcs & Horizons Touching a Smaller Parallel — Deductive Decomposition (Halley 1758, pp. 77–78)*
 
 1. **Geometric Scope**:
    Proposition II.12 generalizes Proposition II.10 from right ascensions (meridian circles through the equator's poles) to oblique horizons touching a parallel circle **smaller** than the tropic :math:`A\Delta E` (higher terrestrial latitude), inclined toward the same side of the equator.

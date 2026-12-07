@@ -9,8 +9,8 @@
 .. _liber-i-prop-09:
 .. _sphaerica-i-9:
 
-Proposition I.9 — Theorem: Greater Side Subtends Greater Angle
-==============================================================
+Proposition I.9 — Theorem
+=========================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. I Prop. IX. Theor. (Halley 1758, p. 9)*
 

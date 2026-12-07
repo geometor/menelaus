@@ -7,10 +7,10 @@
 
 .. _sphaerica-iii-15-summary:
 
-Analytical Summary: Exact Sine-Difference Formula & Apollonian Extremum
-=======================================================================
+Proposition III.15 — Summary
+============================
 
-.. rubric:: *Deductive Decomposition of Proposition III.15 (Halley 1758, pp. 107–112)*
+.. rubric:: *Final Arc-Sine & Small-Circle Bounds — Exact Sine-Difference Formula & Apollonian Extremum (Halley 1758, pp. 107–112)*
 
 1. **Exact Sine-to-Sine Product Ratio (Part I, p. 108)**:
    For ecliptic arc :math:`\widehat{\mathrm{\Delta E}}` projecting orthogonally via declination circles from pole :math:`\mathrm{Z}` onto equatorial arc :math:`\widehat{\mathrm{\Gamma H}}`:

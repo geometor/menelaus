@@ -9,8 +9,8 @@
 .. _liber-iii-prop-15:
 .. _sphaerica-iii-15:
 
-Proposition III.15 — Theorem: Final Arc-Sine & Small-Circle Bounds (*Finis*)
-============================================================================
+Proposition III.15 — Theorem
+============================
 
 .. rubric:: *Menelai Alexandrini Sphaericorum Lib. III Prop. XV. Theor. (Halley 1758, pp. 107–112)*
 
